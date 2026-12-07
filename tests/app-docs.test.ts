@@ -7,7 +7,7 @@ import {
   type AppDocMeta,
 } from "../src/lib/appDocs/check.ts";
 import { readOperator } from "../src/lib/appDocs/operator.ts";
-import { assignSectionIds } from "../src/lib/appDocs/sectionIds.ts";
+import { readSections } from "../src/lib/appDocs/sections.ts";
 
 const SECTIONS = ["on-device", "purchases", "contact"];
 
@@ -111,43 +111,44 @@ test("運営者の情報が欠けるか空なら、欠けた名前を示して�
   );
 });
 
-type Node = {
-  type: string;
-  tagName?: string;
-  properties?: Record<string, unknown>;
-  children?: Node[];
-  value?: string;
-};
-
-function h2(text: string, id?: string): Node {
-  return {
-    type: "element",
-    tagName: "h2",
-    properties: id ? { id } : {},
-    children: [{ type: "text", value: text }],
-  };
-}
-
-test("h2 に、出てくる順に節の識別子を付ける", () => {
-  const tree: Node = {
-    type: "root",
-    children: [
-      h2("端末の中", "端末の中"),
-      { type: "element", tagName: "p", children: [] },
-      { type: "element", tagName: "h3", properties: {}, children: [] },
-      h2("購入"),
-    ],
-  };
-  assignSectionIds(tree, ["on-device", "purchases"]);
-  const ids = (tree.children ?? [])
-    .filter((node) => node.tagName === "h2")
-    .map((node) => node.properties?.id);
-  assert.deepEqual(ids, ["on-device", "purchases"]);
+test("節の印から、節の識別子と見出しの数を読む", () => {
+  const body = [
+    "前書き",
+    "",
+    '<span id="restore"></span>',
+    "",
+    "## 購入を復元するには",
+    "",
+    "本文 ## は行の途中なので見出しではない",
+    "",
+    "### 小見出し",
+    "",
+    '<span id="contact"></span>',
+    "## お問い合わせ",
+  ].join("\n");
+  assert.deepEqual(readSections(body), {
+    sections: ["restore", "contact"],
+    h2Count: 2,
+    problems: [],
+  });
 });
 
-test("h2 の数が節の数と違えば失敗する", () => {
-  const tree: Node = { type: "root", children: [h2("端末の中")] };
-  assert.throws(() => assignSectionIds(tree, ["on-device", "purchases"]), {
-    message: "見出し（h2）が1つで、節（sections）の2つと合いません",
+test("節の印の次が見出し（h2）でなければ示す", () => {
+  const body = ['<span id="restore"></span>', "", "本文", "## 見出し"].join(
+    "\n",
+  );
+  assert.deepEqual(readSections(body).problems, [
+    "節の印 restore の次の行が見出し（h2）ではありません",
+  ]);
+});
+
+test("印の無い見出しも数えるので、節の数と合わなくなる", () => {
+  const body = ['<span id="restore"></span>', "## 一つ目", "## 二つ目"].join(
+    "\n",
+  );
+  assert.deepEqual(readSections(body), {
+    sections: ["restore"],
+    h2Count: 2,
+    problems: [],
   });
 });
