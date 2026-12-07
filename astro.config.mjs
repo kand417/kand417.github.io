@@ -9,7 +9,12 @@ export default defineConfig({
   site: "https://kand417.com",
   // Astro 7 defaults to "jsx", which drops spaces between inline elements
   compressHTML: true,
-  integrations: [sitemap(), mdx(), pagefind()],
+  integrations: [
+    // アプリの文書（/apps/）は App Store とアプリから開く単独のページなので、サイトマップに載せない
+    sitemap({ filter: (page) => !new URL(page).pathname.startsWith("/apps/") }),
+    mdx(),
+    pagefind(),
+  ],
   vite: {
     plugins: [tailwindcss()],
     build: {

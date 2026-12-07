@@ -1,0 +1,43 @@
+---
+title: Assistance Habit Stamps
+description: Questions fréquentes sur Habit Stamps et comment nous contacter.
+lang: fr
+updated: 2026-12-07
+sourceUpdated: 2026-12-07
+---
+
+<span id="restore"></span>
+
+## Comment restaurer mon achat ?
+
+Dans l’app, ouvrez Réglages et touchez « Restaurer les achats ». Vous devez être connecté avec le même Compte Apple que celui utilisé pour l’achat. Si « Aucun achat à restaurer » s’affiche, vérifiez quel Compte Apple est connecté à l’App Store.
+
+<span id="notifications"></span>
+
+## Les rappels n’arrivent pas
+
+1. Dans les Réglages de l’app, sous « Notifications », vérifiez que « Rappel quotidien » est activé et que l’heure est correcte.
+2. Dans l’app Réglages de l’iPhone, allez dans Notifications → Habit Stamps et vérifiez que les notifications sont autorisées. Les rappels peuvent ne pas s’afficher lorsqu’un mode de concentration est activé.
+3. Les rappels sont programmés sur votre iPhone. Si vous n’ouvrez pas l’app pendant plus de 30 jours, les rappels peuvent s’arrêter. Ouvrir l’app les programme de nouveau.
+
+<span id="widget"></span>
+
+## Le widget ne se met pas à jour
+
+Le widget affiche ce que vous enregistrez dans l’app. Quand vous enregistrez une journée ou changez votre objectif dans l’app, le widget se met aussi à jour. Il se met également à jour automatiquement au changement de date. C’est iOS qui décide quand les widgets se rafraîchissent, il peut donc y avoir un léger retard. Si le widget reste à l’ancienne date, ouvrez l’app une fois, ou retirez le widget et ajoutez-le de nouveau. Il n’est pas possible pour le moment d’enregistrer directement depuis le widget.
+
+<span id="new-iphone"></span>
+
+## Comment transférer mes données vers un nouvel iPhone ?
+
+Vos enregistrements, votre objectif et vos réglages de récompenses sont stockés uniquement sur votre iPhone. Ils ne sont pas stockés sur les serveurs du développeur. Pour les transférer, restaurez le nouvel iPhone à partir d’une sauvegarde iCloud ou d’une sauvegarde sur ordinateur, ou utilisez Démarrage rapide. Si vous supprimez l’app, vos enregistrements sont aussi supprimés et le développeur ne peut pas les récupérer. Pour utiliser Habit Stamps Premium sur le nouvel iPhone, touchez « Restaurer les achats ».
+
+<span id="contact"></span>
+
+## Nous contacter
+
+Envoyez vos questions et signalements de bugs par e-mail. Nous répondons en japonais ou en anglais. La réponse peut prendre quelques jours. Indiquez si possible le nom de l’app, le modèle de votre iPhone, la version d’iOS et ce que vous faisiez lorsque le problème est survenu.
+
+<p data-email data-email-user="contact" data-email-domain="kand417.com" data-email-label="Envoyer un e-mail"><noscript>contact ＠ kand417.com (Pour éviter le spam, l’adresse utilise un « ＠ » pleine chasse. Remplacez-le par un « @ » normal.)</noscript></p>
+
+Pour savoir comment nous traitons les informations que vous nous envoyez, consultez la [Politique de confidentialité](/apps/gohoubistamp/privacy/fr/).

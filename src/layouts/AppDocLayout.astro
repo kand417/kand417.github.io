@@ -1,0 +1,80 @@
+---
+import "../styles/global.css";
+import "@fontsource/geist-sans/400.css";
+import "@fontsource/geist-sans/500.css";
+import "@fontsource/geist-sans/600.css";
+import "@fontsource/geist-sans/700.css";
+import "@fontsource/m-plus-rounded-1c/700.css";
+
+type Alternate = { hreflang: string; href: string };
+
+type Props = {
+  title: string;
+  description: string;
+  htmlLang: string;
+  alternates: Alternate[];
+};
+
+const { title, description, htmlLang, alternates } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang={htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- App Store とアプリから開く単独のページ。検索エンジンに載せない -->
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="canonical" href={canonicalURL} />
+    {
+      alternates.map((alternate) => (
+        <link
+          rel="alternate"
+          hreflang={alternate.hreflang}
+          href={new URL(alternate.href, Astro.site)}
+        />
+      ))
+    }
+    <title>{title}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body data-pagefind-ignore="all">
+    <main class="mx-auto w-full max-w-3xl px-5 py-12 sm:px-6 sm:py-16">
+      <slot />
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  /* 日本語以外は、見出しに日本語の丸ゴシックを使わない（下の中国語・韓国語の指定が後から上書きする） */
+  :root:not(:lang(ja)) {
+    --font-display: Geist Sans, ui-sans-serif, system-ui, sans-serif;
+  }
+  /* 日本語の Web フォントや欧文のフォントより先に、その言語のシステムのフォントを使う（見出しと全角の句読点も含める） */
+  :root:lang(zh-Hans) {
+    --font-sans:
+      "PingFang SC", "Noto Sans SC", "Microsoft YaHei", Geist Sans,
+      ui-sans-serif, system-ui, sans-serif;
+    --font-display:
+      "PingFang SC", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif,
+      system-ui, sans-serif;
+  }
+  :root:lang(zh-Hant) {
+    --font-sans:
+      "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", Geist Sans,
+      ui-sans-serif, system-ui, sans-serif;
+    --font-display:
+      "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", ui-sans-serif,
+      system-ui, sans-serif;
+  }
+  :root:lang(ko) {
+    --font-sans:
+      "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", Geist Sans,
+      ui-sans-serif, system-ui, sans-serif;
+    --font-display:
+      "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", ui-sans-serif,
+      system-ui, sans-serif;
+  }
+</style>
