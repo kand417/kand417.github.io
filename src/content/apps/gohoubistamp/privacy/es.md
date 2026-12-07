@@ -33,7 +33,7 @@ La App envía información a RevenueCat solo en estos casos:
 - Cuando abre la App o vuelve a ella, si ya compró o tiene una compra pendiente, por ejemplo, en espera de aprobación
 - Cuando vuelve a la App después de que se haya conectado en alguno de los casos anteriores, hasta que la App se cierra (para comprobar el estado de su compra)
 
-Si no ha comprado ni tiene compras pendientes, la App no envía nada a RevenueCat mientras no abra la pantalla de compra después de iniciar la App.
+Si no ha comprado ni tiene compras pendientes, la App no envía nada a RevenueCat mientras, después de iniciar la App, no abra la pantalla de compra ni restaure compras.
 
 La información enviada es:
 
@@ -76,7 +76,7 @@ El responsable está en Japón. La información anterior se transfiere al extran
 - Cuándo y cómo: Se envía por una conexión cifrada en los casos descritos en “Información enviada para las compras”.
 - Datos: Los cuatro elementos de “Información enviada para las compras”
 - Finalidad: Procesar compras, restaurar compras, comprobar el estado de la compra y mostrar la pantalla de compra
-- Conservación: Mientras el responsable use RevenueCat. Cuando el responsable deje de usar RevenueCat, se elimina conforme a nuestro contrato de encargo con RevenueCat: de los sistemas de producción de RevenueCat en un plazo de 60 días tras un período de exportación de 30 días y, después, de las copias de seguridad, por lo general, en un plazo de 90 días, salvo que la ley exija conservarla. Incluso antes, la eliminaremos si lo solicita y podemos identificar el registro (vea “Conservación y eliminación”).
+- Conservación: Mientras el responsable use RevenueCat. Cuando termine nuestro contrato con RevenueCat, se elimina conforme a nuestro contrato de encargo con RevenueCat: de los sistemas de producción de RevenueCat en un plazo de 60 días tras un período de exportación de 30 días y, después, de las copias de seguridad, por lo general, en un plazo de 90 días, salvo que la ley exija conservarla. Incluso antes, la eliminaremos si lo solicita y podemos identificar el registro (vea “Conservación y eliminación”).
 
 **Cloudflare, Inc.**
 
@@ -96,9 +96,9 @@ El responsable está en Japón. La información anterior se transfiere al extran
 - Finalidad: Guardar los correos y responder
 - Conservación: Un año después de terminar de atender su consulta
 
-Para las transferencias a RevenueCat, nuestro contrato de encargo con RevenueCat aplica las cláusulas contractuales tipo de la Decisión 2021/914 de la Comisión Europea a las transferencias desde el Espacio Económico Europeo (EEE), y esas mismas cláusulas junto con el Anexo de Transferencia Internacional de Datos del Reino Unido a las transferencias desde el Reino Unido. Las garantías de las transferencias a Cloudflare y a Google se describen en la política de privacidad de cada empresa. Las empresas a las que RevenueCat encarga a su vez el tratamiento figuran en la [lista de subencargados de RevenueCat](https://www.revenuecat.com/subprocessors/).
+Para las transferencias a RevenueCat que requieren garantías según la normativa de protección de datos, nuestro contrato de encargo con RevenueCat aplica las cláusulas contractuales tipo de la Decisión 2021/914 de la Comisión Europea a las transferencias desde el Espacio Económico Europeo (EEE), y esas mismas cláusulas junto con el Anexo de Transferencia Internacional de Datos del Reino Unido a las transferencias desde el Reino Unido. Las garantías de las transferencias a Cloudflare y a Google se describen en la política de privacidad de cada empresa. Las empresas a las que RevenueCat encarga a su vez el tratamiento figuran en la [lista de subencargados de RevenueCat](https://www.revenuecat.com/subprocessors/).
 
-Si no desea que su información se transfiera: si no ha comprado ni tiene compras pendientes, no se envía nada a RevenueCat mientras no abra la pantalla de compra después de iniciar la App. Sin embargo, en ese caso no podrá comprar ni usar Habit Stamps Premium. Si ya compró o tiene una compra pendiente, la información también se envía, por ejemplo, al abrir la App (vea “Información enviada para las compras”). Si no nos escribe, no se transfiere nada a Cloudflare ni a Google.
+Si no desea que su información se transfiera: si no ha comprado ni tiene compras pendientes, no se envía nada a RevenueCat mientras, después de iniciar la App, no abra la pantalla de compra ni restaure compras. Sin embargo, en ese caso no podrá comprar ni usar Habit Stamps Premium. Si ya compró o tiene una compra pendiente, la información también se envía, por ejemplo, al abrir la App (vea “Información enviada para las compras”). Si no nos escribe, no se transfiere nada a Cloudflare ni a Google.
 
 <span id="retention"></span>
 

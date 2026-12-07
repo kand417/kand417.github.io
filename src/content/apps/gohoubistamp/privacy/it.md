@@ -33,7 +33,7 @@ L’App invia informazioni a RevenueCat solo:
 - Quando avvia l’App o vi ritorna, se ha già acquistato o ha un acquisto in sospeso, ad esempio in attesa di approvazione
 - Quando ritorna nell’App dopo che si è collegata in uno dei casi precedenti, finché l’App non viene chiusa (per verificare lo stato dell’acquisto)
 
-Se non ha acquistato e non ha acquisti in sospeso, l’App non invia nulla a RevenueCat finché, dopo l’avvio dell’App, Lei non apre la schermata di acquisto.
+Se non ha acquistato e non ha acquisti in sospeso, l’App non invia nulla a RevenueCat finché, dopo l’avvio dell’App, Lei non apre la schermata di acquisto né ripristina gli acquisti.
 
 Le informazioni inviate sono:
 
@@ -76,7 +76,7 @@ Il titolare del trattamento si trova in Giappone. Le informazioni sopra indicate
 - Quando e come: Inviate tramite una connessione cifrata nei momenti descritti in « Informazioni inviate per gli acquisti ».
 - Dati: I quattro elementi di « Informazioni inviate per gli acquisti »
 - Finalità: Gestire gli acquisti, ripristinarli, verificarne lo stato e mostrare la schermata di acquisto
-- Conservazione: Finché il titolare del trattamento usa RevenueCat. Quando il titolare del trattamento smette di usare RevenueCat, le informazioni vengono cancellate in base al nostro accordo sul trattamento dei dati con RevenueCat: dai sistemi di produzione di RevenueCat entro 60 giorni dopo un periodo di esportazione di 30 giorni e poi dai backup, di norma entro 90 giorni, salvo che la legge ne imponga la conservazione. Anche prima, le cancelleremo se lo richiede e riusciamo a identificare il record (si veda « Conservazione e cancellazione »).
+- Conservazione: Finché il titolare del trattamento usa RevenueCat. Al termine del nostro contratto con RevenueCat, le informazioni vengono cancellate in base al nostro accordo sul trattamento dei dati con RevenueCat: dai sistemi di produzione di RevenueCat entro 60 giorni dopo un periodo di esportazione di 30 giorni e poi dai backup, di norma entro 90 giorni, salvo che la legge ne imponga la conservazione. Anche prima, le cancelleremo se lo richiede e riusciamo a identificare il record (si veda « Conservazione e cancellazione »).
 
 **Cloudflare, Inc.**
 
@@ -96,9 +96,9 @@ Il titolare del trattamento si trova in Giappone. Le informazioni sopra indicate
 - Finalità: Conservare le email e rispondere
 - Conservazione: Un anno dopo aver concluso la gestione della Sua richiesta
 
-Per i trasferimenti a RevenueCat, il nostro accordo sul trattamento dei dati con RevenueCat applica le clausole contrattuali tipo della decisione 2021/914 della Commissione europea ai trasferimenti dallo Spazio economico europeo (SEE), e le stesse clausole con l’addendum del Regno Unito sui trasferimenti internazionali di dati ai trasferimenti dal Regno Unito. Le garanzie per i trasferimenti a Cloudflare e a Google sono descritte nell’informativa sulla privacy di ciascuna società. Le società a cui RevenueCat affida a sua volta il trattamento sono indicate nell’[elenco dei sub-responsabili di RevenueCat](https://www.revenuecat.com/subprocessors/).
+Per i trasferimenti a RevenueCat che richiedono garanzie ai sensi della normativa sulla protezione dei dati, il nostro accordo sul trattamento dei dati con RevenueCat applica le clausole contrattuali tipo della decisione 2021/914 della Commissione europea ai trasferimenti dallo Spazio economico europeo (SEE), e le stesse clausole con l’addendum del Regno Unito sui trasferimenti internazionali di dati ai trasferimenti dal Regno Unito. Le garanzie per i trasferimenti a Cloudflare e a Google sono descritte nell’informativa sulla privacy di ciascuna società. Le società a cui RevenueCat affida a sua volta il trattamento sono indicate nell’[elenco dei sub-responsabili di RevenueCat](https://www.revenuecat.com/subprocessors/).
 
-Se non desidera che le Sue informazioni vengano trasferite: se non ha acquistato e non ha acquisti in sospeso, a RevenueCat non viene inviato nulla finché, dopo l’avvio dell’App, Lei non apre la schermata di acquisto. In tal caso, però, non potrà acquistare né usare Habit Stamps Premium. Se ha già effettuato un acquisto o ha un acquisto in sospeso, le informazioni vengono inviate anche, ad esempio, all’avvio dell’App (si veda « Informazioni inviate per gli acquisti »). Se non ci scrive, nulla viene trasferito a Cloudflare o a Google.
+Se non desidera che le Sue informazioni vengano trasferite: se non ha acquistato e non ha acquisti in sospeso, a RevenueCat non viene inviato nulla finché, dopo l’avvio dell’App, Lei non apre la schermata di acquisto né ripristina gli acquisti. In tal caso, però, non potrà acquistare né usare Habit Stamps Premium. Se ha già effettuato un acquisto o ha un acquisto in sospeso, le informazioni vengono inviate anche, ad esempio, all’avvio dell’App (si veda « Informazioni inviate per gli acquisti »). Se non ci scrive, nulla viene trasferito a Cloudflare o a Google.
 
 <span id="retention"></span>
 

@@ -33,7 +33,7 @@ L’App envoie des informations à RevenueCat uniquement :
 - lorsque vous ouvrez l’App ou y revenez, si vous avez déjà acheté ou si un achat est en attente, par exemple en attente d’approbation ;
 - lorsque vous revenez dans l’App après qu’elle s’est connectée dans l’un des cas ci-dessus, jusqu’à sa fermeture (pour vérifier l’état de votre achat).
 
-Si vous n’avez rien acheté et n’avez aucun achat en attente, l’App n’envoie rien à RevenueCat tant que vous n’ouvrez pas l’écran d’achat après avoir lancé l’App.
+Si vous n’avez rien acheté et n’avez aucun achat en attente, l’App n’envoie rien à RevenueCat tant que, après avoir lancé l’App, vous n’ouvrez pas l’écran d’achat et ne restaurez pas d’achats.
 
 Les informations envoyées sont :
 
@@ -76,7 +76,7 @@ Le responsable du traitement est établi au Japon. Les informations ci-dessus so
 - Moment et mode : envoyées par une connexion chiffrée aux moments décrits dans « Informations envoyées pour les achats ».
 - Données : les quatre éléments de « Informations envoyées pour les achats »
 - Finalité : traiter les achats, restaurer les achats, vérifier l’état de l’achat et afficher l’écran d’achat
-- Conservation : tant que le responsable du traitement utilise RevenueCat. Lorsque le responsable du traitement cesse d’utiliser RevenueCat, elles sont supprimées conformément à notre contrat de sous-traitance avec RevenueCat : des systèmes de production de RevenueCat dans les 60 jours suivant une période d’exportation de 30 jours, puis des sauvegardes, en général dans les 90 jours, sauf si la loi impose leur conservation. Même avant, nous les supprimerons si vous le demandez et que nous pouvons identifier le dossier (voir « Conservation et suppression »).
+- Conservation : tant que le responsable du traitement utilise RevenueCat. À la fin de notre contrat avec RevenueCat, elles sont supprimées conformément à notre contrat de sous-traitance avec RevenueCat : des systèmes de production de RevenueCat dans les 60 jours suivant une période d’exportation de 30 jours, puis des sauvegardes, en général dans les 90 jours, sauf si la loi impose leur conservation. Même avant, nous les supprimerons si vous le demandez et que nous pouvons identifier le dossier (voir « Conservation et suppression »).
 
 **Cloudflare, Inc.**
 
@@ -96,9 +96,9 @@ Le responsable du traitement est établi au Japon. Les informations ci-dessus so
 - Finalité : conserver les e-mails et y répondre
 - Conservation : un an après la fin du traitement de votre demande
 
-Pour les transferts vers RevenueCat, notre contrat de sous-traitance avec RevenueCat applique les clauses contractuelles types de la décision 2021/914 de la Commission européenne aux transferts depuis l’Espace économique européen (EEE), et ces mêmes clauses avec l’avenant du Royaume-Uni relatif aux transferts internationaux de données aux transferts depuis le Royaume-Uni. Les garanties applicables aux transferts vers Cloudflare et Google sont décrites dans la politique de confidentialité de chaque société. Les sociétés auxquelles RevenueCat confie à son tour le traitement figurent dans la [liste des sous-traitants de RevenueCat](https://www.revenuecat.com/subprocessors/).
+Pour les transferts vers RevenueCat qui exigent des garanties au titre de la législation sur la protection des données, notre contrat de sous-traitance avec RevenueCat applique les clauses contractuelles types de la décision 2021/914 de la Commission européenne aux transferts depuis l’Espace économique européen (EEE), et ces mêmes clauses avec l’avenant du Royaume-Uni relatif aux transferts internationaux de données aux transferts depuis le Royaume-Uni. Les garanties applicables aux transferts vers Cloudflare et Google sont décrites dans la politique de confidentialité de chaque société. Les sociétés auxquelles RevenueCat confie à son tour le traitement figurent dans la [liste des sous-traitants de RevenueCat](https://www.revenuecat.com/subprocessors/).
 
-Si vous ne souhaitez pas que vos informations soient transférées : si vous n’avez rien acheté et n’avez aucun achat en attente, rien n’est envoyé à RevenueCat tant que vous n’ouvrez pas l’écran d’achat après avoir lancé l’App. Dans ce cas, toutefois, vous ne pouvez ni acheter ni utiliser Habit Stamps Premium. Si vous avez déjà effectué un achat ou avez un achat en attente, des informations sont aussi envoyées, par exemple au lancement de l’App (voir « Informations envoyées pour les achats »). Si vous ne nous écrivez pas, rien n’est transféré à Cloudflare ni à Google.
+Si vous ne souhaitez pas que vos informations soient transférées : si vous n’avez rien acheté et n’avez aucun achat en attente, rien n’est envoyé à RevenueCat tant que, après avoir lancé l’App, vous n’ouvrez pas l’écran d’achat et ne restaurez pas d’achats. Dans ce cas, toutefois, vous ne pouvez ni acheter ni utiliser Habit Stamps Premium. Si vous avez déjà effectué un achat ou avez un achat en attente, des informations sont aussi envoyées, par exemple au lancement de l’App (voir « Informations envoyées pour les achats »). Si vous ne nous écrivez pas, rien n’est transféré à Cloudflare ni à Google.
 
 <span id="retention"></span>
 

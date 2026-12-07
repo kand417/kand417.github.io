@@ -33,7 +33,7 @@ Die App sendet nur in diesen Fällen Informationen an RevenueCat:
 - Wenn Sie die App starten oder zu ihr zurückkehren, sofern Sie bereits gekauft haben oder ein Kauf aussteht, zum Beispiel einer, der auf Genehmigung wartet
 - Wenn Sie zur App zurückkehren, nachdem sie sich in einem der obigen Fälle verbunden hat, bis die App beendet wird (um den Kaufstatus zu prüfen)
 
-Wenn Sie nichts gekauft haben und kein Kauf aussteht, sendet die App nichts an RevenueCat, solange Sie den Kaufbildschirm nach dem Start der App nicht öffnen.
+Wenn Sie nichts gekauft haben und kein Kauf aussteht, sendet die App nichts an RevenueCat, solange Sie nach dem Start der App weder den Kaufbildschirm öffnen noch Käufe wiederherstellen.
 
 Gesendet werden:
 
@@ -76,7 +76,7 @@ Der Verantwortliche hat seinen Sitz in Japan. Die oben genannten Informationen w
 - Zeitpunkt und Art: Über eine verschlüsselte Verbindung zu den unter „Für Käufe gesendete Informationen“ beschriebenen Zeitpunkten
 - Daten: Die vier Punkte unter „Für Käufe gesendete Informationen“
 - Zweck: Käufe abwickeln, Käufe wiederherstellen, Kaufstatus prüfen und Kaufbildschirm anzeigen
-- Speicherdauer: Solange der Verantwortliche RevenueCat nutzt. Wenn der Verantwortliche RevenueCat nicht mehr nutzt, werden die Daten nach unserem Auftragsverarbeitungsvertrag mit RevenueCat nach einer Exportfrist von 30 Tagen innerhalb von 60 Tagen aus den Produktivsystemen von RevenueCat und danach in der Regel innerhalb von 90 Tagen aus den Sicherungen gelöscht, sofern keine gesetzliche Aufbewahrungspflicht besteht. Auch vorher löschen wir sie, wenn Sie es wünschen und wir den Datensatz finden können (siehe „Speicherdauer und Löschung“).
+- Speicherdauer: Solange der Verantwortliche RevenueCat nutzt. Nach dem Ende unseres Vertrags mit RevenueCat werden die Daten nach unserem Auftragsverarbeitungsvertrag mit RevenueCat nach einer Exportfrist von 30 Tagen innerhalb von 60 Tagen aus den Produktivsystemen von RevenueCat und danach in der Regel innerhalb von 90 Tagen aus den Sicherungen gelöscht, sofern keine gesetzliche Aufbewahrungspflicht besteht. Auch vorher löschen wir sie, wenn Sie es wünschen und wir den Datensatz finden können (siehe „Speicherdauer und Löschung“).
 
 **Cloudflare, Inc.**
 
@@ -96,9 +96,9 @@ Der Verantwortliche hat seinen Sitz in Japan. Die oben genannten Informationen w
 - Zweck: Speichern der E-Mails und Antworten
 - Speicherdauer: Ein Jahr nach Abschluss der Bearbeitung Ihrer Anfrage
 
-Für Übermittlungen an RevenueCat verwendet unser Auftragsverarbeitungsvertrag mit RevenueCat für Übermittlungen aus dem Europäischen Wirtschaftsraum (EWR) die Standardvertragsklauseln nach dem Durchführungsbeschluss 2021/914 der Europäischen Kommission und für Übermittlungen aus dem Vereinigten Königreich dieselben Klauseln mit dem britischen Nachtrag für internationale Datenübermittlungen. Die Garantien für Übermittlungen an Cloudflare und Google sind in der Datenschutzerklärung des jeweiligen Unternehmens beschrieben. Die Unternehmen, die RevenueCat seinerseits beauftragt, stehen in der [Liste der Unterauftragsverarbeiter von RevenueCat](https://www.revenuecat.com/subprocessors/).
+Für Übermittlungen an RevenueCat, die nach dem Datenschutzrecht Garantien erfordern, verwendet unser Auftragsverarbeitungsvertrag mit RevenueCat für Übermittlungen aus dem Europäischen Wirtschaftsraum (EWR) die Standardvertragsklauseln nach dem Durchführungsbeschluss 2021/914 der Europäischen Kommission und für Übermittlungen aus dem Vereinigten Königreich dieselben Klauseln mit dem britischen Nachtrag für internationale Datenübermittlungen. Die Garantien für Übermittlungen an Cloudflare und Google sind in der Datenschutzerklärung des jeweiligen Unternehmens beschrieben. Die Unternehmen, die RevenueCat seinerseits beauftragt, stehen in der [Liste der Unterauftragsverarbeiter von RevenueCat](https://www.revenuecat.com/subprocessors/).
 
-Wenn Sie keine Übermittlung wünschen: Wenn Sie nichts gekauft haben und kein Kauf aussteht, wird nichts an RevenueCat gesendet, solange Sie den Kaufbildschirm nach dem Start der App nicht öffnen. In diesem Fall können Sie Habit Stamps Premium jedoch nicht kaufen und nicht nutzen. Wenn Sie bereits etwas gekauft haben oder ein Kauf aussteht, werden Informationen auch gesendet, zum Beispiel beim Start der App (siehe „Für Käufe gesendete Informationen“). Wenn Sie uns keine E-Mail senden, wird nichts an Cloudflare oder Google übermittelt.
+Wenn Sie keine Übermittlung wünschen: Wenn Sie nichts gekauft haben und kein Kauf aussteht, wird nichts an RevenueCat gesendet, solange Sie nach dem Start der App weder den Kaufbildschirm öffnen noch Käufe wiederherstellen. In diesem Fall können Sie Habit Stamps Premium jedoch nicht kaufen und nicht nutzen. Wenn Sie bereits etwas gekauft haben oder ein Kauf aussteht, werden Informationen auch gesendet, zum Beispiel beim Start der App (siehe „Für Käufe gesendete Informationen“). Wenn Sie uns keine E-Mail senden, wird nichts an Cloudflare oder Google übermittelt.
 
 <span id="retention"></span>
 
