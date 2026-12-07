@@ -33,7 +33,7 @@ O App envia informações ao RevenueCat somente:
 - Quando você abre o App ou volta a ele, se já comprou ou tem uma compra pendente, por exemplo, aguardando aprovação
 - Quando você volta ao App depois que ele se conectou em algum dos casos acima, até o App ser fechado (para verificar o status da compra)
 
-Se você não comprou e não tem compras pendentes, o App não envia nada ao RevenueCat, a menos que você abra a tela de compra.
+Se você não comprou e não tem compras pendentes, o App não envia nada ao RevenueCat enquanto você não abrir a tela de compra depois de abrir o App.
 
 As informações enviadas são:
 
@@ -61,7 +61,7 @@ Os e-mails que você nos envia são encaminhados por um serviço da Cloudflare, 
 ## Bases legais para o tratamento
 
 - Informações enviadas para comprar, restaurar, verificar o status da compra e exibir a tela de compra: porque é necessário para os procedimentos preliminares ao contrato de compra, a seu pedido, e para a execução desse contrato (art. 7º, inciso V, da Lei Geral de Proteção de Dados Pessoais – LGPD; art. 6º, n.º 1, alínea b, do Regulamento Geral sobre a Proteção de Dados da UE e do RGPD do Reino Unido; e art. 15, parágrafo 1, item 4, da Lei de Proteção de Informações Pessoais da Coreia).
-- E-mails que você nos envia: o legítimo interesse do controlador em responder ao seu contato e investigar e corrigir problemas (art. 7º, inciso IX, da LGPD, e art. 6º, n.º 1, alínea f, do Regulamento Geral sobre a Proteção de Dados da UE e do RGPD do Reino Unido).
+- E-mails que você nos envia: o legítimo interesse do controlador em responder ao seu contato, investigar e corrigir problemas e registrar esse trabalho nos seus registros de desenvolvimento (art. 7º, inciso IX, da LGPD, e art. 6º, n.º 1, alínea f, do Regulamento Geral sobre a Proteção de Dados da UE e do RGPD do Reino Unido).
 
 <span id="transfer"></span>
 
@@ -76,7 +76,7 @@ O controlador está no Japão. As informações acima são transferidas para o e
 - Quando e como: Enviadas por uma conexão criptografada nos momentos descritos em “Informações enviadas para as compras”.
 - Dados: Os quatro itens de “Informações enviadas para as compras”
 - Finalidade: Processar compras, restaurar compras, verificar o status da compra e exibir a tela de compra
-- Retenção: Enquanto o controlador usar o RevenueCat. Quando o controlador deixar de usar o RevenueCat, as informações são apagadas conforme o nosso contrato de tratamento de dados com o RevenueCat: dos sistemas de produção do RevenueCat em até 60 dias e, depois, dos backups, em geral, em até 90 dias. Mesmo antes disso, apagaremos se você pedir e conseguirmos identificar o registro (veja “Retenção e exclusão”).
+- Retenção: Enquanto o controlador usar o RevenueCat. Quando o controlador deixar de usar o RevenueCat, as informações são apagadas conforme o nosso contrato de tratamento de dados com o RevenueCat: dos sistemas de produção do RevenueCat em até 60 dias após um período de exportação de 30 dias e, depois, dos backups, em geral, em até 90 dias, salvo quando a lei exigir a sua guarda. Mesmo antes disso, apagaremos se você pedir e conseguirmos identificar o registro (veja “Retenção e exclusão”).
 
 **Cloudflare, Inc.**
 
@@ -96,9 +96,9 @@ O controlador está no Japão. As informações acima são transferidas para o e
 - Finalidade: Guardar os e-mails e responder
 - Retenção: Um ano depois de concluirmos o atendimento
 
-Nas transferências para o RevenueCat, o nosso contrato de tratamento de dados com o RevenueCat aplica as cláusulas contratuais-padrão da Decisão 2021/914 da Comissão Europeia às transferências a partir da UE, e essas mesmas cláusulas com o Adendo de Transferência Internacional de Dados do Reino Unido às transferências a partir do Reino Unido. As salvaguardas das transferências para a Cloudflare e para o Google estão descritas na política de privacidade de cada empresa. As empresas às quais o RevenueCat confia o tratamento estão na [lista de suboperadores do RevenueCat](https://www.revenuecat.com/subprocessors/).
+Nas transferências para o RevenueCat, o nosso contrato de tratamento de dados com o RevenueCat aplica as cláusulas contratuais-padrão da Decisão 2021/914 da Comissão Europeia às transferências a partir do Espaço Econômico Europeu (EEE), e essas mesmas cláusulas com o Adendo de Transferência Internacional de Dados do Reino Unido às transferências a partir do Reino Unido. As salvaguardas das transferências para a Cloudflare e para o Google estão descritas na política de privacidade de cada empresa. As empresas às quais o RevenueCat confia o tratamento estão na [lista de suboperadores do RevenueCat](https://www.revenuecat.com/subprocessors/).
 
-Se você não quiser que suas informações sejam transferidas: se você não comprou e não tem compras pendentes, nada é enviado ao RevenueCat, a menos que você abra a tela de compra. Nesse caso, porém, você não poderá comprar nem usar o Habit Stamps Premium. Se você já comprou, as informações também são enviadas, por exemplo, quando você abre o App (veja “Informações enviadas para as compras”). Se você não nos enviar e-mail, nada é transferido para a Cloudflare ou para o Google.
+Se você não quiser que suas informações sejam transferidas: se você não comprou e não tem compras pendentes, nada é enviado ao RevenueCat enquanto você não abrir a tela de compra depois de abrir o App. Nesse caso, porém, você não poderá comprar nem usar o Habit Stamps Premium. Se você já comprou ou tem uma compra pendente, as informações também são enviadas, por exemplo, quando você abre o App (veja “Informações enviadas para as compras”). Se você não nos enviar e-mail, nada é transferido para a Cloudflare ou para o Google.
 
 <span id="retention"></span>
 
@@ -118,7 +118,7 @@ De acordo com as leis do seu país ou região, você pode pedir para acessar, re
 
 ## Uso por crianças
 
-O App foi pensado para que as crianças o usem junto com os pais ou responsáveis. O App não pede que crianças informem o nome ou dados de contato. Os e-mails sobre uma criança menor de 13 anos devem ser enviados pelos pais ou responsáveis. As compras são feitas pela App Store e, com o recurso Pedir para Comprar do Compartilhamento Familiar, exigem a aprovação dos pais ou responsáveis. Se uma criança abrir a tela de compra, as informações de “Informações enviadas para as compras” também serão enviadas ao RevenueCat.
+O App foi pensado para que as crianças o usem junto com os pais ou responsáveis. O App não pede que crianças informem o nome ou dados de contato. Os e-mails sobre uma criança menor de 13 anos devem ser enviados pelos pais ou responsáveis. Se soubermos que um e-mail foi enviado por uma criança menor de 13 anos, responderemos uma única vez pedindo que os pais ou responsáveis o enviem e, depois, o apagaremos. As compras são feitas pela App Store e, com o recurso Pedir para Comprar do Compartilhamento Familiar, exigem a aprovação dos pais ou responsáveis. Se uma criança abrir a tela de compra, as informações de “Informações enviadas para as compras” também serão enviadas ao RevenueCat.
 
 Sobre crianças menores de 13 anos nos Estados Unidos (Lei de Proteção da Privacidade Online das Crianças): o ID de usuário e o identificador do dispositivo que o App envia ao RevenueCat são usados somente para apoiar as operações internas do App, ou seja, processar compras, restaurar compras e verificar o status da compra. Eles não são usados para publicidade comportamental, criação de perfis nem para contatar uma pessoa específica. Para garantir isso, não os entregamos a ninguém além do RevenueCat, e o nosso contrato com o RevenueCat exige que ele os trate somente conforme as nossas instruções. Os pais ou responsáveis podem pedir a exclusão das informações enviadas, conforme descrito em “Retenção e exclusão”.
 

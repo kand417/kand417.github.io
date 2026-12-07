@@ -33,7 +33,7 @@ L’App invia informazioni a RevenueCat solo:
 - Quando avvia l’App o vi ritorna, se ha già acquistato o ha un acquisto in sospeso, ad esempio in attesa di approvazione
 - Quando ritorna nell’App dopo che si è collegata in uno dei casi precedenti, finché l’App non viene chiusa (per verificare lo stato dell’acquisto)
 
-Se non ha acquistato e non ha acquisti in sospeso, l’App non invia nulla a RevenueCat, a meno che Lei non apra la schermata di acquisto.
+Se non ha acquistato e non ha acquisti in sospeso, l’App non invia nulla a RevenueCat finché, dopo l’avvio dell’App, Lei non apre la schermata di acquisto.
 
 Le informazioni inviate sono:
 
@@ -61,7 +61,7 @@ Le email che ci invia vengono inoltrate tramite un servizio di Cloudflare, Inc. 
 ## Basi giuridiche del trattamento
 
 - Informazioni inviate per acquistare, ripristinare, verificare lo stato dell’acquisto e mostrare la schermata di acquisto: perché è necessario per eseguire misure precontrattuali adottate su Sua richiesta e per eseguire il contratto di acquisto (articolo 6, paragrafo 1, lettera b, del Regolamento generale sulla protezione dei dati (GDPR) dell’UE e del UK GDPR; articolo 7, punto V, della Legge generale sulla protezione dei dati del Brasile; articolo 15, paragrafo 1, numero 4, della Legge sulla protezione delle informazioni personali della Corea).
-- Email che ci invia: il legittimo interesse del titolare del trattamento a rispondere alla Sua richiesta e ad analizzare e correggere i problemi (articolo 6, paragrafo 1, lettera f, del GDPR dell’UE e del UK GDPR; articolo 7, punto IX, della Legge generale sulla protezione dei dati del Brasile).
+- Email che ci invia: il legittimo interesse del titolare del trattamento a rispondere alla Sua richiesta, ad analizzare e correggere i problemi e a registrare tali attività nei propri registri di sviluppo (articolo 6, paragrafo 1, lettera f, del GDPR dell’UE e del UK GDPR; articolo 7, punto IX, della Legge generale sulla protezione dei dati del Brasile).
 
 <span id="transfer"></span>
 
@@ -76,7 +76,7 @@ Il titolare del trattamento si trova in Giappone. Le informazioni sopra indicate
 - Quando e come: Inviate tramite una connessione cifrata nei momenti descritti in « Informazioni inviate per gli acquisti ».
 - Dati: I quattro elementi di « Informazioni inviate per gli acquisti »
 - Finalità: Gestire gli acquisti, ripristinarli, verificarne lo stato e mostrare la schermata di acquisto
-- Conservazione: Finché il titolare del trattamento usa RevenueCat. Quando il titolare del trattamento smette di usare RevenueCat, le informazioni vengono cancellate in base al nostro accordo sul trattamento dei dati con RevenueCat: dai sistemi di produzione di RevenueCat entro 60 giorni e poi dai backup, di norma entro 90 giorni. Anche prima, le cancelleremo se lo richiede e riusciamo a identificare il record (vedi « Conservazione e cancellazione »).
+- Conservazione: Finché il titolare del trattamento usa RevenueCat. Quando il titolare del trattamento smette di usare RevenueCat, le informazioni vengono cancellate in base al nostro accordo sul trattamento dei dati con RevenueCat: dai sistemi di produzione di RevenueCat entro 60 giorni dopo un periodo di esportazione di 30 giorni e poi dai backup, di norma entro 90 giorni, salvo che la legge ne imponga la conservazione. Anche prima, le cancelleremo se lo richiede e riusciamo a identificare il record (si veda « Conservazione e cancellazione »).
 
 **Cloudflare, Inc.**
 
@@ -96,9 +96,9 @@ Il titolare del trattamento si trova in Giappone. Le informazioni sopra indicate
 - Finalità: Conservare le email e rispondere
 - Conservazione: Un anno dopo aver concluso la gestione della Sua richiesta
 
-Per i trasferimenti a RevenueCat, il nostro accordo sul trattamento dei dati con RevenueCat applica le clausole contrattuali tipo della decisione 2021/914 della Commissione europea ai trasferimenti dall’UE, e le stesse clausole con l’addendum del Regno Unito sui trasferimenti internazionali di dati ai trasferimenti dal Regno Unito. Le garanzie per i trasferimenti a Cloudflare e a Google sono descritte nell’informativa sulla privacy di ciascuna società. Le società a cui RevenueCat affida a sua volta il trattamento sono indicate nell’[elenco dei sub-responsabili di RevenueCat](https://www.revenuecat.com/subprocessors/).
+Per i trasferimenti a RevenueCat, il nostro accordo sul trattamento dei dati con RevenueCat applica le clausole contrattuali tipo della decisione 2021/914 della Commissione europea ai trasferimenti dallo Spazio economico europeo (SEE), e le stesse clausole con l’addendum del Regno Unito sui trasferimenti internazionali di dati ai trasferimenti dal Regno Unito. Le garanzie per i trasferimenti a Cloudflare e a Google sono descritte nell’informativa sulla privacy di ciascuna società. Le società a cui RevenueCat affida a sua volta il trattamento sono indicate nell’[elenco dei sub-responsabili di RevenueCat](https://www.revenuecat.com/subprocessors/).
 
-Se non desidera che le Sue informazioni vengano trasferite: se non ha acquistato e non ha acquisti in sospeso, a RevenueCat non viene inviato nulla, a meno che Lei non apra la schermata di acquisto. In tal caso, però, non potrà acquistare né usare Habit Stamps Premium. Se ha già acquistato, le informazioni vengono inviate anche, ad esempio, all’avvio dell’App (vedi « Informazioni inviate per gli acquisti »). Se non ci scrive, nulla viene trasferito a Cloudflare o a Google.
+Se non desidera che le Sue informazioni vengano trasferite: se non ha acquistato e non ha acquisti in sospeso, a RevenueCat non viene inviato nulla finché, dopo l’avvio dell’App, Lei non apre la schermata di acquisto. In tal caso, però, non potrà acquistare né usare Habit Stamps Premium. Se ha già effettuato un acquisto o ha un acquisto in sospeso, le informazioni vengono inviate anche, ad esempio, all’avvio dell’App (si veda « Informazioni inviate per gli acquisti »). Se non ci scrive, nulla viene trasferito a Cloudflare o a Google.
 
 <span id="retention"></span>
 
@@ -118,7 +118,7 @@ In base alle leggi del Suo paese o della Sua area geografica, può chiedere di a
 
 ## Uso da parte dei bambini
 
-L’App è pensata per essere usata dai bambini insieme ai genitori o a chi ne esercita la responsabilità genitoriale. L’App non chiede ai bambini di inserire il proprio nome o i propri recapiti. Le email relative a bambini di età inferiore a 13 anni devono essere inviate dai genitori o da chi ne esercita la responsabilità genitoriale. Gli acquisti avvengono tramite l’App Store e, se in « In famiglia » è attiva la funzione « Chiedi di acquistare », richiedono l’approvazione dei genitori o di chi ne esercita la responsabilità genitoriale. Se un bambino apre la schermata di acquisto, anche le informazioni di « Informazioni inviate per gli acquisti » vengono inviate a RevenueCat.
+L’App è pensata per essere usata dai bambini insieme ai genitori o a chi ne esercita la responsabilità genitoriale. L’App non chiede ai bambini di inserire il proprio nome o i propri recapiti. Le email relative a bambini di età inferiore a 13 anni devono essere inviate dai genitori o da chi ne esercita la responsabilità genitoriale. Se veniamo a sapere che un’email è stata inviata da un bambino di età inferiore a 13 anni, risponderemo una sola volta chiedendo che sia inviata dai genitori o da chi ne esercita la responsabilità genitoriale, e poi la cancelleremo. Gli acquisti avvengono tramite l’App Store e, se in « In famiglia » è attiva la funzione « Chiedi di acquistare », richiedono l’approvazione dei genitori o di chi ne esercita la responsabilità genitoriale. Se un bambino apre la schermata di acquisto, anche le informazioni di « Informazioni inviate per gli acquisti » vengono inviate a RevenueCat.
 
 Per i bambini di età inferiore a 13 anni negli Stati Uniti (Children’s Online Privacy Protection Act): l’ID utente e l’identificatore del dispositivo che l’App invia a RevenueCat vengono usati solo per supportare le operazioni interne dell’App, cioè gestire gli acquisti, ripristinarli e verificarne lo stato. Non vengono usati per pubblicità comportamentale, profilazione o per contattare una persona specifica. Per garantirlo, non li forniamo a nessuno oltre a RevenueCat, e il nostro accordo con RevenueCat lo obbliga a trattarli solo secondo le nostre istruzioni. I genitori o chi ne esercita la responsabilità genitoriale possono chiedere la cancellazione delle informazioni inviate, come descritto in « Conservazione e cancellazione ».
 

@@ -33,7 +33,7 @@ Die App sendet nur in diesen Fällen Informationen an RevenueCat:
 - Wenn Sie die App starten oder zu ihr zurückkehren, sofern Sie bereits gekauft haben oder ein Kauf aussteht, zum Beispiel einer, der auf Genehmigung wartet
 - Wenn Sie zur App zurückkehren, nachdem sie sich in einem der obigen Fälle verbunden hat, bis die App beendet wird (um den Kaufstatus zu prüfen)
 
-Wenn Sie nichts gekauft haben und kein Kauf aussteht, sendet die App nichts an RevenueCat, solange Sie den Kaufbildschirm nicht öffnen.
+Wenn Sie nichts gekauft haben und kein Kauf aussteht, sendet die App nichts an RevenueCat, solange Sie den Kaufbildschirm nach dem Start der App nicht öffnen.
 
 Gesendet werden:
 
@@ -61,7 +61,7 @@ E-Mails, die Sie uns senden, werden über einen Dienst von Cloudflare, Inc. (USA
 ## Rechtsgrundlagen der Verarbeitung
 
 - Informationen, die für Kauf, Wiederherstellung, Prüfung des Kaufstatus und Anzeige des Kaufbildschirms gesendet werden: erforderlich für vorvertragliche Maßnahmen auf Ihre Anfrage und für die Erfüllung des Kaufvertrags (Art. 6 Abs. 1 lit. b der Datenschutz-Grundverordnung (DSGVO) der EU und der UK GDPR, Art. 7 Nr. V des brasilianischen Allgemeinen Datenschutzgesetzes und Art. 15 Abs. 1 Nr. 4 des koreanischen Gesetzes zum Schutz personenbezogener Informationen).
-- E-Mails, die Sie uns senden: das berechtigte Interesse des Verantwortlichen, Ihre Anfrage zu beantworten und Probleme zu untersuchen und zu beheben (Art. 6 Abs. 1 lit. f der DSGVO und der UK GDPR sowie Art. 7 Nr. IX des brasilianischen Allgemeinen Datenschutzgesetzes).
+- E-Mails, die Sie uns senden: das berechtigte Interesse des Verantwortlichen, Ihre Anfrage zu beantworten, Probleme zu untersuchen und zu beheben und dies in seinen Entwicklungsunterlagen festzuhalten (Art. 6 Abs. 1 lit. f der DSGVO und der UK GDPR sowie Art. 7 Nr. IX des brasilianischen Allgemeinen Datenschutzgesetzes).
 
 <span id="transfer"></span>
 
@@ -76,7 +76,7 @@ Der Verantwortliche hat seinen Sitz in Japan. Die oben genannten Informationen w
 - Zeitpunkt und Art: Über eine verschlüsselte Verbindung zu den unter „Für Käufe gesendete Informationen“ beschriebenen Zeitpunkten
 - Daten: Die vier Punkte unter „Für Käufe gesendete Informationen“
 - Zweck: Käufe abwickeln, Käufe wiederherstellen, Kaufstatus prüfen und Kaufbildschirm anzeigen
-- Speicherdauer: Solange der Verantwortliche RevenueCat nutzt. Wenn der Verantwortliche RevenueCat nicht mehr nutzt, werden die Daten nach unserem Auftragsverarbeitungsvertrag mit RevenueCat innerhalb von 60 Tagen aus den Produktivsystemen von RevenueCat und danach in der Regel innerhalb von 90 Tagen aus den Sicherungen gelöscht. Auch vorher löschen wir sie, wenn Sie es wünschen und wir den Datensatz finden können (siehe „Speicherdauer und Löschung“).
+- Speicherdauer: Solange der Verantwortliche RevenueCat nutzt. Wenn der Verantwortliche RevenueCat nicht mehr nutzt, werden die Daten nach unserem Auftragsverarbeitungsvertrag mit RevenueCat nach einer Exportfrist von 30 Tagen innerhalb von 60 Tagen aus den Produktivsystemen von RevenueCat und danach in der Regel innerhalb von 90 Tagen aus den Sicherungen gelöscht, sofern keine gesetzliche Aufbewahrungspflicht besteht. Auch vorher löschen wir sie, wenn Sie es wünschen und wir den Datensatz finden können (siehe „Speicherdauer und Löschung“).
 
 **Cloudflare, Inc.**
 
@@ -96,9 +96,9 @@ Der Verantwortliche hat seinen Sitz in Japan. Die oben genannten Informationen w
 - Zweck: Speichern der E-Mails und Antworten
 - Speicherdauer: Ein Jahr nach Abschluss der Bearbeitung Ihrer Anfrage
 
-Für Übermittlungen an RevenueCat verwendet unser Auftragsverarbeitungsvertrag mit RevenueCat für Übermittlungen aus der EU die Standardvertragsklauseln nach dem Durchführungsbeschluss 2021/914 der Europäischen Kommission und für Übermittlungen aus dem Vereinigten Königreich dieselben Klauseln mit dem britischen Nachtrag für internationale Datenübermittlungen. Die Garantien für Übermittlungen an Cloudflare und Google sind in der Datenschutzerklärung des jeweiligen Unternehmens beschrieben. Die Unternehmen, die RevenueCat seinerseits beauftragt, stehen in der [Liste der Unterauftragsverarbeiter von RevenueCat](https://www.revenuecat.com/subprocessors/).
+Für Übermittlungen an RevenueCat verwendet unser Auftragsverarbeitungsvertrag mit RevenueCat für Übermittlungen aus dem Europäischen Wirtschaftsraum (EWR) die Standardvertragsklauseln nach dem Durchführungsbeschluss 2021/914 der Europäischen Kommission und für Übermittlungen aus dem Vereinigten Königreich dieselben Klauseln mit dem britischen Nachtrag für internationale Datenübermittlungen. Die Garantien für Übermittlungen an Cloudflare und Google sind in der Datenschutzerklärung des jeweiligen Unternehmens beschrieben. Die Unternehmen, die RevenueCat seinerseits beauftragt, stehen in der [Liste der Unterauftragsverarbeiter von RevenueCat](https://www.revenuecat.com/subprocessors/).
 
-Wenn Sie keine Übermittlung wünschen: Wenn Sie nichts gekauft haben und kein Kauf aussteht, wird nichts an RevenueCat gesendet, solange Sie den Kaufbildschirm nicht öffnen. In diesem Fall können Sie Habit Stamps Premium jedoch nicht kaufen und nicht nutzen. Wenn Sie bereits gekauft haben, werden Informationen auch gesendet, zum Beispiel beim Start der App (siehe „Für Käufe gesendete Informationen“). Wenn Sie uns keine E-Mail senden, wird nichts an Cloudflare oder Google übermittelt.
+Wenn Sie keine Übermittlung wünschen: Wenn Sie nichts gekauft haben und kein Kauf aussteht, wird nichts an RevenueCat gesendet, solange Sie den Kaufbildschirm nach dem Start der App nicht öffnen. In diesem Fall können Sie Habit Stamps Premium jedoch nicht kaufen und nicht nutzen. Wenn Sie bereits etwas gekauft haben oder ein Kauf aussteht, werden Informationen auch gesendet, zum Beispiel beim Start der App (siehe „Für Käufe gesendete Informationen“). Wenn Sie uns keine E-Mail senden, wird nichts an Cloudflare oder Google übermittelt.
 
 <span id="retention"></span>
 
@@ -118,7 +118,7 @@ Je nach den Gesetzen Ihres Landes oder Ihrer Region können Sie Auskunft über d
 
 ## Nutzung durch Kinder
 
-Die App ist dafür gedacht, dass Kinder sie zusammen mit ihren Eltern oder Erziehungsberechtigten verwenden. Die App fordert Kinder nicht auf, ihren Namen oder Kontaktdaten einzugeben. E-Mails zu Kindern unter 13 Jahren senden bitte die Eltern oder Erziehungsberechtigten. Käufe laufen über den App Store, und wenn in der Familienfreigabe „Kaufanfrage“ aktiviert ist, ist für Käufe die Zustimmung der Eltern oder Erziehungsberechtigten nötig. Wenn ein Kind den Kaufbildschirm öffnet, werden ebenfalls die Informationen unter „Für Käufe gesendete Informationen“ an RevenueCat gesendet.
+Die App ist dafür gedacht, dass Kinder sie zusammen mit ihren Eltern oder Erziehungsberechtigten verwenden. Die App fordert Kinder nicht auf, ihren Namen oder Kontaktdaten einzugeben. E-Mails zu Kindern unter 13 Jahren senden bitte die Eltern oder Erziehungsberechtigten. Wenn wir erfahren, dass eine E-Mail von einem Kind unter 13 Jahren stammt, antworten wir einmal mit der Bitte, dass die Eltern oder Erziehungsberechtigten sie senden, und löschen sie danach. Käufe laufen über den App Store, und wenn in der Familienfreigabe „Kaufanfrage“ aktiviert ist, ist für Käufe die Zustimmung der Eltern oder Erziehungsberechtigten nötig. Wenn ein Kind den Kaufbildschirm öffnet, werden ebenfalls die Informationen unter „Für Käufe gesendete Informationen“ an RevenueCat gesendet.
 
 Für Kinder unter 13 Jahren in den USA (Children’s Online Privacy Protection Act): Die Nutzer-ID und die Gerätekennung, die die App an RevenueCat sendet, werden nur zur Unterstützung des internen Betriebs der App verwendet, nämlich um Käufe abzuwickeln, wiederherzustellen und den Kaufstatus zu prüfen. Sie werden nicht für verhaltensbasierte Werbung, Profilbildung oder die Kontaktaufnahme mit einer bestimmten Person verwendet. Dazu geben wir sie an niemanden außer RevenueCat weiter, und unser Vertrag verpflichtet RevenueCat, sie nur nach unseren Weisungen zu verarbeiten. Eltern und Erziehungsberechtigte können die Löschung der gesendeten Informationen wie unter „Speicherdauer und Löschung“ beschrieben verlangen.
 
