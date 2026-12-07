@@ -1,0 +1,43 @@
+---
+title: Habit Stamps Support
+description: Häufige Fragen zu Habit Stamps und wie Sie uns kontaktieren.
+lang: de
+updated: 2026-12-07
+sourceUpdated: 2026-12-07
+---
+
+<span id="restore"></span>
+
+## Wie stelle ich meinen Kauf wieder her?
+
+Öffnen Sie in der App die Einstellungen und tippen Sie auf „Käufe wiederherstellen“. Sie müssen mit demselben Apple Account angemeldet sein, mit dem Sie gekauft haben. Wenn „Keine Käufe zum Wiederherstellen“ erscheint, prüfen Sie, welcher Apple Account im App Store angemeldet ist.
+
+<span id="notifications"></span>
+
+## Mitteilungen kommen nicht an
+
+1. Prüfen Sie in den Einstellungen der App unter „Mitteilungen“, ob „Tägliche Erinnerung“ eingeschaltet und die Uhrzeit richtig ist.
+2. Öffnen Sie auf dem iPhone die Einstellungen, gehen Sie zu Mitteilungen → Habit Stamps und prüfen Sie, ob Mitteilungen erlaubt sind. Während ein Fokus aktiv ist, werden Erinnerungen möglicherweise nicht angezeigt.
+3. Erinnerungen werden auf Ihrem iPhone geplant. Wenn Sie die App mindestens 30 Tage lang nicht öffnen, können die Erinnerungen aufhören. Beim Öffnen der App werden sie erneut geplant.
+
+<span id="widget"></span>
+
+## Das Widget aktualisiert sich nicht
+
+Das Widget zeigt, was Sie in der App erfassen. Wenn Sie einen Tag erfassen oder Ihr Ziel in der App ändern, wird auch das Widget aktualisiert. Beim Datumswechsel aktualisiert es sich ebenfalls automatisch. iOS entscheidet, wann Widgets aktualisiert werden, daher kann es kurz dauern. Bleibt das Widget veraltet, öffnen Sie die App einmal oder entfernen Sie das Widget und fügen Sie es erneut hinzu. Derzeit können Sie Einträge nicht direkt im Widget erfassen.
+
+<span id="new-iphone"></span>
+
+## Wie übertrage ich meine Einträge auf ein neues iPhone?
+
+Ihre Einträge, Ihr Ziel und Ihre Belohnungseinstellungen werden nur auf Ihrem iPhone gespeichert. Sie werden nicht auf Servern des Entwicklers gespeichert. Stellen Sie das neue iPhone aus einem iCloud-Backup oder einem Backup auf dem Computer wieder her, oder verwenden Sie den Schnellstart. Wenn Sie die App löschen, werden auch Ihre Einträge gelöscht, und der Entwickler kann sie nicht wiederherstellen. Wenn Sie Habit Stamps Premium bereits gekauft haben, tippen Sie auf dem neuen iPhone auf „Käufe wiederherstellen“, um es zu nutzen.
+
+<span id="contact"></span>
+
+## Kontakt
+
+Senden Sie Fragen und Fehlermeldungen bitte per E-Mail. Wir antworten auf Japanisch oder Englisch. Eine Antwort kann einige Tage dauern. Hilfreich sind der Name der App, Ihr iPhone-Modell, die iOS-Version und was Sie getan haben, als das Problem auftrat.
+
+<p data-email data-email-user="contact" data-email-domain="kand417.com" data-email-label="E-Mail senden"><noscript>contact＠kand417.com (Zum Schutz vor Spam enthält die Adresse ein „＠“ in voller Breite. Bitte ersetzen Sie es durch ein normales „@“.)</noscript></p>
+
+Wie wir mit den Informationen umgehen, die Sie uns senden, steht in der [Datenschutzerklärung](/apps/gohoubistamp/privacy/de/).

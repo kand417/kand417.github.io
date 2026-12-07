@@ -23,4 +23,10 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - run: pnpm test
       - run: pnpm run build
+        env:
+          # アプリのプライバシーポリシーに出す運営者の情報。リポジトリには置かない
+          GOHOUBISTAMP_OPERATOR_NAME: ${{ secrets.GOHOUBISTAMP_OPERATOR_NAME }}
+          GOHOUBISTAMP_OPERATOR_ADDRESS: ${{ secrets.GOHOUBISTAMP_OPERATOR_ADDRESS }}
+          GOHOUBISTAMP_OPERATOR_PHONE: ${{ secrets.GOHOUBISTAMP_OPERATOR_PHONE }}

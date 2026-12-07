@@ -1,0 +1,147 @@
+---
+title: Informativa sulla privacy di Habit Stamps
+description: Quali informazioni tratta Habit Stamps, come vengono usate, a chi vengono inviate, per quanto tempo vengono conservate e quali sono i Suoi diritti.
+lang: it
+updated: 2026-12-07
+sourceUpdated: 2026-12-07
+---
+
+Questa informativa spiega quali informazioni tratta l’app « Habit Stamps » (l’« App ») e come vengono usate. L’App non prevede la creazione di un account. Non contiene nemmeno strumenti di pubblicità o di analisi dell’utilizzo. Il titolare del trattamento e i suoi recapiti sono indicati alla fine di questa pagina.
+
+<span id="on-device"></span>
+
+## Informazioni salvate sul Suo dispositivo
+
+I Suoi obiettivi, lo storico degli obiettivi raggiunti, le note, le impostazioni delle ricompense e lo storico delle ricompense ottenute, e le impostazioni dell’App sono salvati sul Suo dispositivo. Per mostrarli nel widget della schermata Home, una parte di queste informazioni, come il Suo obiettivo e il numero di giorni consecutivi in cui l’ha raggiunto, è condivisa tra l’App e il widget sul Suo dispositivo. Queste informazioni non lasciano mai il Suo dispositivo e il titolare del trattamento non le riceve mai. Se elimina l’App, vengono eliminate anche queste informazioni.
+
+<span id="notifications"></span>
+
+## Notifiche
+
+Se usa i promemoria, l’App Le chiede il permesso di inviare notifiche. I promemoria vengono programmati sul Suo dispositivo e per essi non viene inviata alcuna informazione all’esterno del dispositivo.
+
+<span id="purchases"></span>
+
+## Informazioni inviate per gli acquisti
+
+Per acquistare, ripristinare e verificare lo stato dell’acquisto in-app (Habit Stamps Premium), l’App usa l’App Store di Apple e RevenueCat (RevenueCat, Inc., Stati Uniti), un servizio che gestisce gli acquisti. L’acquisto vero e proprio è gestito da Apple secondo l’informativa sulla privacy di Apple.
+
+L’App invia informazioni a RevenueCat solo:
+
+- Quando apre la schermata di acquisto
+- Quando effettua un acquisto o ripristina gli acquisti
+- Quando avvia l’App o vi ritorna, se ha già acquistato o ha un acquisto in sospeso, ad esempio in attesa di approvazione
+- Quando ritorna nell’App dopo che si è collegata in uno dei casi precedenti, finché l’App non viene chiusa (per verificare lo stato dell’acquisto)
+
+Se non ha acquistato e non ha acquisti in sospeso, l’App non invia nulla a RevenueCat finché, dopo l’avvio dell’App, Lei non apre la schermata di acquisto né ripristina gli acquisti.
+
+Le informazioni inviate sono:
+
+- Dati di acquisto (il prodotto acquistato e i dettagli della transazione)
+- Un ID utente creato automaticamente da RevenueCat (un ID non collegato al Suo nome o a dati simili)
+- Un identificatore del dispositivo (IDFV)
+- Modello del dispositivo, versione del sistema operativo, lingue preferite, paese o area geografica dell’App Store e versione dell’App
+
+Queste informazioni vengono usate per gestire gli acquisti, ripristinarli, verificarne lo stato e mostrare la schermata di acquisto. Tramite l’ID utente e l’identificatore del dispositivo, sono collegate come provenienti dallo stesso dispositivo. Il Suo nome e il Suo indirizzo email non vengono inviati. Nemmeno il contenuto delle Sue registrazioni (obiettivi, note, ricompense ecc.) viene inviato. Il software di RevenueCat include una funzione che invia dati sul proprio funzionamento (informazioni di diagnostica), ma l’App non la attiva.
+
+Le versioni precedenti dell’App si collegavano a RevenueCat a ogni avvio e, oltre alle informazioni sopra indicate, inviavano dati su come veniva mostrata e usata la schermata informativa sugli acquisti (schermate mostrate, elementi toccati, orari ecc.). L’ultima versione non invia i dati su come viene mostrata e usata la schermata informativa sugli acquisti.
+
+Per sapere come RevenueCat tratta le informazioni, consulti l’[informativa sulla privacy di RevenueCat](https://www.revenuecat.com/privacy/).
+
+<span id="contact-data"></span>
+
+## Informazioni ricevute quando ci contatta
+
+Se ci contatta via email, riceviamo il Suo indirizzo email, il Suo nome (se lo indica), il messaggio, le informazioni sul dispositivo che ci fornisce e le immagini allegate. Usiamo queste informazioni per risponderLe e per analizzare e correggere i problemi. Possiamo conservare una descrizione del problema nei nostri registri di sviluppo, senza il Suo nome, il Suo indirizzo email e le immagini.
+
+Le email che ci invia vengono inoltrate tramite un servizio di Cloudflare, Inc. (Stati Uniti) e recapitate e conservate in Gmail, di Google LLC (Stati Uniti), usato dal titolare del trattamento.
+
+<span id="legal-basis"></span>
+
+## Basi giuridiche del trattamento
+
+- Informazioni inviate per acquistare, ripristinare, verificare lo stato dell’acquisto e mostrare la schermata di acquisto: perché è necessario per eseguire misure precontrattuali adottate su Sua richiesta e per eseguire il contratto di acquisto (articolo 6, paragrafo 1, lettera b, del Regolamento generale sulla protezione dei dati (GDPR) dell’UE e del UK GDPR; articolo 7, punto V, della Legge generale sulla protezione dei dati del Brasile; articolo 15, paragrafo 1, numero 4, della Legge sulla protezione delle informazioni personali della Corea).
+- Email che ci invia: il legittimo interesse del titolare del trattamento a rispondere alla Sua richiesta, ad analizzare e correggere i problemi e a registrare tali attività nei propri registri di sviluppo (articolo 6, paragrafo 1, lettera f, del GDPR dell’UE e del UK GDPR; articolo 7, punto IX, della Legge generale sulla protezione dei dati del Brasile).
+
+<span id="transfer"></span>
+
+## Trasferimenti internazionali
+
+Il titolare del trattamento si trova in Giappone. Le informazioni sopra indicate vengono trasferite all’estero come segue.
+
+**RevenueCat, Inc.**
+
+- Contatto: compliance@revenuecat.com
+- Paese: Stati Uniti (server di Amazon Web Services)
+- Quando e come: Inviate tramite una connessione cifrata nei momenti descritti in « Informazioni inviate per gli acquisti ».
+- Dati: I quattro elementi di « Informazioni inviate per gli acquisti »
+- Finalità: Gestire gli acquisti, ripristinarli, verificarne lo stato e mostrare la schermata di acquisto
+- Conservazione: Finché il titolare del trattamento usa RevenueCat. Al termine del nostro contratto con RevenueCat, le informazioni vengono cancellate in base al nostro accordo sul trattamento dei dati con RevenueCat: dai sistemi di produzione di RevenueCat entro 60 giorni dopo un periodo di esportazione di 30 giorni e poi dai backup, di norma entro 90 giorni, salvo che la legge ne imponga la conservazione. Anche prima, le cancelleremo se lo richiede e riusciamo a identificare il record (si veda « Conservazione e cancellazione »).
+
+**Cloudflare, Inc.**
+
+- Contatto: privacyquestions@cloudflare.com
+- Paese: Stati Uniti
+- Quando e come: Inoltrate via email quando ci scrive.
+- Dati: Le informazioni ricevute quando ci contatta
+- Finalità: Recapitare la Sua email al titolare del trattamento
+- Conservazione: Trattate per l’inoltro. I registri dell’inoltro (come lo stato di consegna) vengono conservati secondo l’informativa sulla privacy di Cloudflare.
+
+**Google LLC**
+
+- Contatto: [richieste sulla privacy a Google](https://support.google.com/policies?p=privpol_privts)
+- Paese: Stati Uniti e altri paesi in cui Google tratta i dati
+- Quando e come: Le email inoltrate vengono ricevute in Gmail.
+- Dati: Le informazioni ricevute quando ci contatta
+- Finalità: Conservare le email e rispondere
+- Conservazione: Un anno dopo aver concluso la gestione della Sua richiesta
+
+Per i trasferimenti a RevenueCat che richiedono garanzie ai sensi della normativa sulla protezione dei dati, il nostro accordo sul trattamento dei dati con RevenueCat applica le clausole contrattuali tipo della decisione 2021/914 della Commissione europea ai trasferimenti dallo Spazio economico europeo (SEE), e le stesse clausole con l’addendum del Regno Unito sui trasferimenti internazionali di dati ai trasferimenti dal Regno Unito. Le garanzie per i trasferimenti a Cloudflare e a Google sono descritte nell’informativa sulla privacy di ciascuna società. Le società a cui RevenueCat affida a sua volta il trattamento sono indicate nell’[elenco dei sub-responsabili di RevenueCat](https://www.revenuecat.com/subprocessors/).
+
+Se non desidera che le Sue informazioni vengano trasferite: se non ha acquistato e non ha acquisti in sospeso, a RevenueCat non viene inviato nulla finché, dopo l’avvio dell’App, Lei non apre la schermata di acquisto né ripristina gli acquisti. In tal caso, però, non potrà acquistare né usare Habit Stamps Premium. Se ha già effettuato un acquisto o ha un acquisto in sospeso, le informazioni vengono inviate anche, ad esempio, all’avvio dell’App (si veda « Informazioni inviate per gli acquisti »). Se non ci scrive, nulla viene trasferito a Cloudflare o a Google.
+
+<span id="retention"></span>
+
+## Conservazione e cancellazione
+
+- **Informazioni sul Suo dispositivo:** Vengono eliminate quando elimina l’App. Il titolare del trattamento non le possiede, quindi non può cancellarle né recuperarle.
+- **Informazioni inviate a RevenueCat:** Vengono conservate per il periodo indicato in « Trasferimenti internazionali ». Per chiederne la cancellazione, scriva via email al titolare del trattamento. Poiché l’App non mostra il Suo ID utente, Le chiederemo il numero d’ordine (Order ID) presente nell’email di ricevuta d’acquisto dell’App Store, troveremo il Suo record a partire da quell’acquisto e lo cancelleremo. La cancellazione rimuove anche i dati di acquisto conservati da RevenueCat, che però verranno creati di nuovo se ripristina gli acquisti. Se non ha acquistato, potremmo non riuscire a cancellarle, perché non c’è nulla con cui identificarle.
+- **Email che ci invia:** Vengono cancellate un anno dopo aver concluso la gestione della Sua richiesta. Se lo richiede, le cancelleremo prima.
+
+<span id="rights"></span>
+
+## I Suoi diritti
+
+In base alle leggi del Suo paese o della Sua area geografica, può chiedere di accedere alle informazioni che il titolare del trattamento ha su di Lei, di riceverne una copia, di rettificarle, di cancellarle o di limitarne il trattamento, e di opporsi al trattamento. Per farlo, scriva via email al titolare del trattamento. Per verificare che la richiesta provenga da Lei, potremmo chiederLe dati come il numero d’ordine. Di norma risponderemo entro un mese. Può inoltre presentare un reclamo all’autorità per la protezione dei dati del Suo paese o della Sua area geografica.
+
+<span id="children"></span>
+
+## Uso da parte dei bambini
+
+L’App è pensata per essere usata dai bambini insieme ai genitori o a chi ne esercita la responsabilità genitoriale. L’App non chiede ai bambini di inserire il proprio nome o i propri recapiti. Le email relative a bambini di età inferiore a 13 anni devono essere inviate dai genitori o da chi ne esercita la responsabilità genitoriale. Se veniamo a sapere che un’email è stata inviata da un bambino di età inferiore a 13 anni, risponderemo una sola volta chiedendo che sia inviata dai genitori o da chi ne esercita la responsabilità genitoriale, e poi la cancelleremo. Gli acquisti avvengono tramite l’App Store e, se in « In famiglia » è attiva la funzione « Chiedi di acquistare », richiedono l’approvazione dei genitori o di chi ne esercita la responsabilità genitoriale. Se un bambino apre la schermata di acquisto, anche le informazioni di « Informazioni inviate per gli acquisti » vengono inviate a RevenueCat.
+
+Per i bambini di età inferiore a 13 anni negli Stati Uniti (Children’s Online Privacy Protection Act): l’ID utente e l’identificatore del dispositivo che l’App invia a RevenueCat vengono usati solo per supportare le operazioni interne dell’App, cioè gestire gli acquisti, ripristinarli e verificarne lo stato. Non vengono usati per pubblicità comportamentale, profilazione o per contattare una persona specifica. Per garantirlo, non li forniamo a nessuno oltre a RevenueCat, e il nostro accordo con RevenueCat lo obbliga a trattarli solo secondo le nostre istruzioni. I genitori o chi ne esercita la responsabilità genitoriale possono chiedere la cancellazione delle informazioni inviate, come descritto in « Conservazione e cancellazione ».
+
+<span id="ads-tracking"></span>
+
+## Pubblicità e tracciamento
+
+L’App non mostra pubblicità. Non usa l’identificatore pubblicitario (IDFA). Le informazioni dell’App non vengono collegate a informazioni di app o siti web di altre aziende per la pubblicità o per misurarne l’efficacia (tracciamento). Non vendiamo informazioni.
+
+<span id="links"></span>
+
+## Richieste di valutazione e pagine esterne
+
+L’App può mostrare una schermata che Le chiede di valutarla sull’App Store. Questa schermata è mostrata da iOS e l’App non riceve la Sua valutazione. Le pagine esterne aperte dall’App (questa pagina e il contratto di licenza di Apple dalla schermata di acquisto, e la pagina delle recensioni dell’App Store dalle impostazioni dell’App) sono soggette alle politiche dei rispettivi siti. L’App non inserisce le Sue informazioni negli indirizzi delle pagine che apre.
+
+<span id="changes"></span>
+
+## Modifiche a questa informativa
+
+Se cambiamo il modo in cui le informazioni vengono trattate, aggiorneremo questa pagina e la data dell’ultimo aggiornamento.
+
+<span id="contact"></span>
+
+## Contatti
+
+Invii domande e richieste sulle Sue informazioni all’indirizzo email del titolare del trattamento, indicato in « Titolare del trattamento » più sotto. Rispondiamo in giapponese o in inglese.

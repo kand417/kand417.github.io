@@ -1,0 +1,232 @@
+---
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import AppDocLayout from "@layouts/AppDocLayout.astro";
+import { APP_DOC_LANGS, checkAppDocSet } from "@lib/appDocs/check.ts";
+import { readOperator, type Operator } from "@lib/appDocs/operator.ts";
+import { readSections } from "@lib/appDocs/sections.ts";
+import { UI } from "@lib/appDocs/ui.ts";
+import { SITE } from "@consts";
+
+type Entry = CollectionEntry<"appDocs">;
+type Props =
+  | { kind: "doc"; entry: Entry; group: Entry[]; operator?: Operator }
+  | { kind: "list"; group: Entry[] };
+
+export async function getStaticPaths() {
+  // getStaticPaths はページのほかの部分と切り離して実行されるので、使う関数は中に置く
+  const isoDate = (date: Date) => date.toISOString().slice(0, 10);
+  const entries = await getCollection("appDocs");
+  // id は「アプリ/文書/言語」。アプリと文書ごとにまとめる
+  const groups = new Map<string, Entry[]>();
+  for (const entry of entries) {
+    const key = entry.id.split("/").slice(0, 2).join("/");
+    groups.set(key, [...(groups.get(key) ?? []), entry]);
+  }
+
+  const problems: string[] = [];
+  for (const [key, group] of groups) {
+    const metas = group.map((entry) => {
+      const read = readSections(entry.body ?? "");
+      problems.push(
+        ...read.problems.map((problem) => `${entry.id}: ${problem}`),
+      );
+      return {
+        lang: entry.data.lang,
+        updated: isoDate(entry.data.updated),
+        sourceUpdated: entry.data.sourceUpdated
+          ? isoDate(entry.data.sourceUpdated)
+          : undefined,
+        sections: read.sections,
+        h2Count: read.h2Count,
+      };
+    });
+    problems.push(...checkAppDocSet(key, metas));
+    for (const entry of group) {
+      if (entry.id !== `${key}/${entry.data.lang}`) {
+        problems.push(
+          `${entry.id}: ファイル名と lang（${entry.data.lang}）が合いません`,
+        );
+      }
+    }
+  }
+  if (problems.length > 0) {
+    throw new Error(
+      `アプリの文書の検査に失敗しました:\n${problems.join("\n")}`,
+    );
+  }
+
+  // プライバシーポリシーには運営者を示す。値はビルドの時に環境変数から読む
+  const needsOperator = [...groups.keys()].some((key) =>
+    key.endsWith("/privacy"),
+  );
+  const operator = needsOperator
+    ? readOperator({ ...import.meta.env, ...process.env })
+    : undefined;
+
+  return [...groups].flatMap(([key, group]) => {
+    const sorted = APP_DOC_LANGS.map((lang) =>
+      group.find((entry) => entry.data.lang === lang),
+    ).filter((entry): entry is Entry => entry !== undefined);
+    return [
+      {
+        params: { slug: key },
+        props: { kind: "list" as const, group: sorted },
+      },
+      ...sorted.map((entry) => ({
+        params: { slug: entry.id },
+        props: {
+          kind: "doc" as const,
+          entry,
+          group: sorted,
+          operator: key.endsWith("/privacy") ? operator : undefined,
+        },
+      })),
+    ];
+  });
+}
+
+const props = Astro.props;
+const group = props.group;
+const alternates = group.map((entry) => ({
+  hreflang: UI[entry.data.lang].htmlLang,
+  href: `/apps/${entry.id}/`,
+}));
+const japanese = group.find((entry) => entry.data.lang === "ja");
+const listTitle = [
+  ...new Set(
+    group
+      .filter((entry) => entry.data.lang === "ja" || entry.data.lang === "en")
+      .map((entry) => entry.data.title),
+  ),
+].join(" / ");
+
+const doc = props.kind === "doc" ? props.entry : undefined;
+const ui = doc ? UI[doc.data.lang] : UI.en;
+const rendered = doc ? await render(doc) : undefined;
+const Content = rendered?.Content;
+const dateFormat = (date: Date) =>
+  date.toLocaleDateString(ui.htmlLang, {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+---
+
+{
+  doc && Content ? (
+    <AppDocLayout
+      title={doc.data.title}
+      description={doc.data.description}
+      htmlLang={ui.htmlLang}
+      alternates={alternates}
+    >
+      <nav aria-label={ui.languages} class="text-sm">
+        <ul class="flex flex-wrap gap-x-3 gap-y-1">
+          {group.map((entry) => (
+            <li>
+              {entry.id === doc.id ? (
+                <span class="font-semibold text-slate-800" aria-current="page">
+                  {UI[entry.data.lang].languageName}
+                </span>
+              ) : (
+                <a
+                  class="text-brand-700 underline decoration-brand-200 underline-offset-[3px] hover:decoration-brand-500"
+                  href={`/apps/${entry.id}/`}
+                  lang={UI[entry.data.lang].htmlLang}
+                  hreflang={UI[entry.data.lang].htmlLang}
+                >
+                  {UI[entry.data.lang].languageName}
+                </a>
+              )}
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <h1 class="mt-10 page-title">{doc.data.title}</h1>
+      <p class="mt-3 text-sm text-slate-500">
+        {ui.updated}: {dateFormat(doc.data.updated)}
+      </p>
+      {doc.data.lang !== "ja" && japanese && (
+        <p class="mt-4 rounded-2xl border border-brand-100 bg-brand-50 px-4 py-3 text-sm leading-7 text-slate-700">
+          {ui.translationNote}{" "}
+          <a
+            class="text-brand-700 underline decoration-brand-200 underline-offset-[3px] hover:decoration-brand-500"
+            href={`/apps/${japanese.id}/`}
+            lang="ja"
+            hreflang="ja"
+          >
+            {ui.japaneseVersion}
+          </a>
+        </p>
+      )}
+
+      <article class="prose mt-8 max-w-none prose-slate">
+        <Content />
+        {props.kind === "doc" && props.operator && (
+          <>
+            <h2 id="operator">{ui.operatorHeading}</h2>
+            <dl>
+              <dt>{ui.operatorName}</dt>
+              <dd>{props.operator.name}</dd>
+              <dt>{ui.operatorAddress}</dt>
+              <dd>{props.operator.address}</dd>
+              <dt>{ui.operatorPhone}</dt>
+              <dd>{props.operator.phone}</dd>
+              <dt>{ui.operatorEmail}</dt>
+              <dd
+                data-email
+                data-email-user={SITE.EMAIL.USER}
+                data-email-domain={SITE.EMAIL.DOMAIN}
+                data-email-label={ui.sendEmail}
+              >
+                <noscript>
+                  {SITE.EMAIL.USER} ＠ {SITE.EMAIL.DOMAIN}（{ui.emailNoscript}）
+                </noscript>
+              </dd>
+            </dl>
+          </>
+        )}
+      </article>
+    </AppDocLayout>
+  ) : (
+    <AppDocLayout
+      title={listTitle}
+      description={listTitle}
+      htmlLang="en"
+      alternates={alternates}
+    >
+      <h1 class="page-title">{listTitle}</h1>
+      <ul class="mt-8 space-y-3">
+        {group.map((entry) => (
+          <li>
+            <a
+              class="text-brand-700 underline decoration-brand-200 underline-offset-[3px] hover:decoration-brand-500"
+              href={`/apps/${entry.id}/`}
+              lang={UI[entry.data.lang].htmlLang}
+              hreflang={UI[entry.data.lang].htmlLang}
+            >
+              {UI[entry.data.lang].languageName}: {entry.data.title}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </AppDocLayout>
+  )
+}
+
+<script>
+  // スパム対策として、完成したアドレスは HTML に書かず、ブラウザで組み立てる
+  for (const root of document.querySelectorAll<HTMLElement>("[data-email]")) {
+    const { emailUser, emailDomain, emailLabel } = root.dataset;
+    if (!emailUser || !emailDomain) continue;
+    const address = `${emailUser}@${emailDomain}`;
+    const link = document.createElement("a");
+    link.href = `mailto:${address}`;
+    link.textContent = address;
+    if (emailLabel)
+      link.setAttribute("aria-label", `${emailLabel}: ${address}`);
+    root.append(link);
+  }
+</script>
