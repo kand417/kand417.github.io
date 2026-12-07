@@ -12,7 +12,7 @@ This policy explains what information the app "Habit Stamps" (the "App") handles
 
 ## Information stored on your device
 
-Your goals, entries, notes, reward settings and earned rewards, and the App's settings are stored on your device. To show them in the Home Screen widget, some of this information, such as your goal and your streak, is shared between the App and the widget on your device. This information is never sent off your device, and the operator never receives it. Deleting the App also deletes this information.
+Your goals, records of goals achieved, notes, reward settings and records of rewards earned, and the App's settings are stored on your device. To show them in the Home Screen widget, some of this information, such as your goal and the number of consecutive days you met it, is shared between the App and the widget on your device. This information is never sent off your device, and the operator never receives it. Deleting the App also deletes this information.
 
 <span id="notifications"></span>
 
@@ -24,26 +24,27 @@ If you use reminders, the App asks for permission to send notifications. Reminde
 
 ## Information sent for purchases
 
-To purchase, restore, and check the status of the in-app purchase (Habit Stamps Premium), the App uses Apple's App Store and RevenueCat (RevenueCat, Inc., USA), a service that manages purchases. Apple processes the payment itself under Apple's privacy policy.
+To purchase, restore, and check the status of the in-app purchase (Habit Stamps Premium), the App uses Apple's App Store and RevenueCat (RevenueCat, Inc., USA), a service that manages purchases. Apple processes the purchase itself, under Apple's privacy policy.
 
 The App sends information to RevenueCat only:
 
 - When you open the purchase screen
 - When you make a purchase or restore purchases
-- When you launch or return to the App, if you have already purchased or have a purchase waiting, for example one waiting for approval
+- When you launch or return to the App, if you have already purchased or have a pending purchase, such as one awaiting approval
+- When you return to the App after it has connected in any of the cases above, until the App is closed (to check your purchase status)
 
-Once the App has connected to RevenueCat, it checks your purchase status each time you return to the App until the App is closed. If you never open the purchase screen and have not purchased, the App sends nothing to RevenueCat.
+If you have not purchased and have no pending purchase, the App sends nothing to RevenueCat unless you open the purchase screen.
 
 The information sent is:
 
 - Purchase records (the product purchased and transaction details)
-- An anonymous user ID created by RevenueCat
-- A device identifier (identifier for vendor)
+- A user ID created automatically by RevenueCat (an ID not linked to your name or similar information)
+- A device identifier (IDFV)
 - Device model, OS version, preferred languages, App Store country or region, and App version
 
-This information is used to process purchases, restore purchases, check purchase status, and display the purchase screen. It is linked as coming from the same device through the anonymous user ID and the device identifier. Your name and email address are not sent. The content of your entries (goals, notes, rewards, and so on) is not sent either. RevenueCat's software includes a feature that sends records of how it operates (diagnostic information), but the App does not enable it.
+This information is used to process purchases, restore purchases, check purchase status, and display the purchase screen. It is linked as coming from the same device through the user ID and the device identifier. Your name and email address are not sent. The content of your entries (goals, notes, rewards, and so on) is not sent either. RevenueCat's software includes a feature that sends records of how it operates (diagnostic information), but the App does not enable it.
 
-Earlier versions of the App connected to RevenueCat at every launch and, in addition to the information above, sent records of how the purchase information screen was displayed and used (screens shown, items tapped, times, and so on). Once you update to the latest version, this information is no longer sent.
+Earlier versions of the App connected to RevenueCat at every launch and, in addition to the information above, sent records of how the purchase information screen was displayed and used (screens shown, items tapped, times, and so on). The latest version does not send records of how the purchase information screen is displayed and used.
 
 For how RevenueCat handles information, see the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/).
 
@@ -59,8 +60,8 @@ Emails you send us are forwarded through a service of Cloudflare, Inc. (USA) and
 
 ## Legal bases for handling information
 
-- Information sent to purchase, restore, check purchase status, and display the purchase screen: to enter into and perform the purchase contract you request (Article 6(1)(b) of the EU and UK General Data Protection Regulation, Article 7(V) of Brazil's General Data Protection Law, and Article 15(1)(4) of Korea's Personal Information Protection Act).
-- Emails you send us: the operator's legitimate interest in answering your inquiry (Article 6(1)(f) of the General Data Protection Regulation and Article 7(IX) of Brazil's General Data Protection Law).
+- Information sent to purchase, restore, check purchase status, and display the purchase screen: necessary to take steps at your request before entering into the purchase contract and to perform it (Article 6(1)(b) of the EU GDPR and of the UK GDPR, Article 7(V) of Brazil's General Data Protection Law, and Article 15(1)(4) of Korea's Personal Information Protection Act).
+- Emails you send us: the operator's legitimate interest in answering your inquiry and investigating and fixing problems (Article 6(1)(f) of the EU GDPR and of the UK GDPR, and Article 7(IX) of Brazil's General Data Protection Law).
 
 <span id="transfer"></span>
 
@@ -75,7 +76,7 @@ The operator is based in Japan. The information above is transferred abroad as f
 - When and how: Sent over an encrypted connection at the times described in "Information sent for purchases."
 - Items: The four items listed in "Information sent for purchases"
 - Purpose: Processing purchases, restoring purchases, checking purchase status, and displaying the purchase screen
-- Retention: While the operator uses RevenueCat and for up to six years after that (according to the RevenueCat Privacy Policy). If you ask, we will delete it sooner.
+- Retention: While the operator uses RevenueCat. After the operator stops using RevenueCat, it is deleted under our data processing agreement with RevenueCat: from RevenueCat's production systems within 60 days, and from backups generally within 90 days after that. Even before then, we will delete it if you ask and we can identify the record (see "Retention and deletion").
 
 **Cloudflare, Inc.**
 
@@ -84,7 +85,7 @@ The operator is based in Japan. The information above is transferred abroad as f
 - When and how: Forwarded by email when you send us an email.
 - Items: The information received when you contact us
 - Purpose: Delivering your email to the operator
-- Retention: Handled for forwarding.
+- Retention: Handled for forwarding. Forwarding records (such as delivery status) are kept under Cloudflare's privacy policy.
 
 **Google LLC**
 
@@ -95,9 +96,9 @@ The operator is based in Japan. The information above is transferred abroad as f
 - Purpose: Storing emails and replying
 - Retention: One year after we finish handling your inquiry
 
-Transfers from the EU and the UK rely on the standard contractual clauses in our contract with RevenueCat (under European Commission Decision 2021/914) and the UK International Data Transfer Addendum. The companies RevenueCat further entrusts are listed in [RevenueCat's list of subprocessors](https://www.revenuecat.com/subprocessors/).
+For transfers to RevenueCat, our data processing agreement with RevenueCat uses the standard contractual clauses under European Commission Decision 2021/914 for transfers from the EU, and the same clauses with the UK International Data Transfer Addendum for transfers from the UK. The safeguards for transfers to Cloudflare and Google are described in each company's privacy policy. RevenueCat lists its subprocessors in [RevenueCat's list of subprocessors](https://www.revenuecat.com/subprocessors/).
 
-If you do not want your information transferred: nothing is sent to RevenueCat unless you open the purchase screen, purchase, or restore. In that case, however, you cannot purchase or use Habit Stamps Premium. If you do not email us, nothing is transferred to Cloudflare or Google.
+If you do not want your information transferred: if you have not purchased and have no pending purchase, nothing is sent to RevenueCat unless you open the purchase screen. In that case, however, you cannot purchase or use Habit Stamps Premium. If you have purchased, information is also sent when you launch the App, for example (see "Information sent for purchases"). If you do not email us, nothing is transferred to Cloudflare or Google.
 
 <span id="retention"></span>
 
@@ -117,15 +118,15 @@ Depending on the laws of your country or region, you can ask to access, receive 
 
 ## Use by children
 
-The App is designed for children to use together with a parent or guardian. We do not collect names or contact information from children. Purchases are made through the App Store, and with Ask to Buy in Family Sharing, purchases require approval from a parent or guardian. If a child opens the purchase screen, the information in "Information sent for purchases" is also sent to RevenueCat.
+The App is designed for children to use together with a parent or guardian. The App does not ask children to enter their name or contact information. Emails about a child under 13 should be sent by a parent or guardian. Purchases are made through the App Store, and with Ask to Buy in Family Sharing, purchases require approval from a parent or guardian. If a child opens the purchase screen, the information in "Information sent for purchases" is also sent to RevenueCat.
 
-For children under 13 in the United States (Children's Online Privacy Protection Act): the anonymous user ID and device identifier that the App sends to RevenueCat are used only to support the internal operations of the App, namely processing purchases and checking purchase status. They are not used for behavioral advertising, profiling, or contacting a specific individual. Parents and guardians can request deletion of the information sent, as described in "Retention and deletion."
+For children under 13 in the United States (Children's Online Privacy Protection Act): the user ID and device identifier that the App sends to RevenueCat are used only to support the internal operations of the App, namely processing purchases, restoring purchases, and checking purchase status. They are not used for behavioral advertising, profiling, or contacting a specific individual. To ensure this, we do not give them to anyone other than RevenueCat, and our agreement with RevenueCat requires it to process them only on our instructions. Parents and guardians can request deletion of the information sent, as described in "Retention and deletion."
 
 <span id="ads-tracking"></span>
 
 ## Advertising and tracking
 
-The App does not show ads. It does not use the advertising identifier (IDFA). Information from the App is not linked with information from other companies' apps or websites for advertising or for measuring advertising (tracking). We do not sell information.
+The App does not show ads. It does not use the advertising identifier (IDFA). Information from the App is not linked with information from other companies' apps or websites for advertising or for measuring ad effectiveness (tracking). We do not sell information.
 
 <span id="links"></span>
 

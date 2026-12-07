@@ -6,13 +6,13 @@ updated: 2026-12-07
 sourceUpdated: 2026-12-07
 ---
 
-Diese Erklärung beschreibt, welche Informationen die App „Habit Stamps“ (die „App“) verarbeitet und wie sie verwendet werden. Die App erfordert keine Registrierung eines Kontos. Sie enthält auch keine Werkzeuge für Werbung oder Nutzungsanalyse. Der Verantwortliche und seine Kontaktdaten stehen am Ende dieser Seite.
+Diese Erklärung beschreibt, welche Informationen die App „Habit Stamps“ (die „App“) verarbeitet und wie sie verwendet werden. Die App bietet keine Kontoregistrierung an. Sie enthält auch keine Werkzeuge für Werbung oder Nutzungsanalyse. Der Verantwortliche und seine Kontaktdaten stehen am Ende dieser Seite.
 
 <span id="on-device"></span>
 
 ## Auf Ihrem Gerät gespeicherte Informationen
 
-Ihre Ziele, Einträge, Notizen, die Einstellungen der Belohnungen und die erhaltenen Belohnungen sowie die Einstellungen der App werden auf Ihrem Gerät gespeichert. Damit sie im Widget auf dem Home-Bildschirm angezeigt werden können, wird ein Teil dieser Informationen, etwa Ihr Ziel und die Tage in Folge, auf Ihrem Gerät zwischen der App und dem Widget geteilt. Diese Informationen verlassen Ihr Gerät nie, und der Verantwortliche erhält sie nie. Wenn Sie die App löschen, werden auch diese Informationen gelöscht.
+Ihre Ziele, Aufzeichnungen über erreichte Ziele, Notizen, die Einstellungen der Belohnungen und Aufzeichnungen über erhaltene Belohnungen sowie die Einstellungen der App werden auf Ihrem Gerät gespeichert. Damit sie im Widget auf dem Home-Bildschirm angezeigt werden können, wird ein Teil dieser Informationen, etwa Ihr Ziel und die Anzahl der Tage in Folge, an denen Sie es erreicht haben, auf Ihrem Gerät zwischen der App und dem Widget geteilt. Diese Informationen verlassen Ihr Gerät nie, und der Verantwortliche erhält sie nie. Wenn Sie die App löschen, werden auch diese Informationen gelöscht.
 
 <span id="notifications"></span>
 
@@ -24,26 +24,27 @@ Wenn Sie Erinnerungen verwenden, bittet die App um die Erlaubnis, Mitteilungen z
 
 ## Für Käufe gesendete Informationen
 
-Für den Kauf, die Wiederherstellung und die Prüfung des Status des In-App-Kaufs (Habit Stamps Premium) verwendet die App den App Store von Apple und RevenueCat (RevenueCat, Inc., USA), einen Dienst zur Verwaltung von Käufen. Die Zahlung selbst wickelt Apple nach der Datenschutzrichtlinie von Apple ab.
+Für den Kauf, die Wiederherstellung und die Prüfung des Status des In-App-Kaufs (Habit Stamps Premium) verwendet die App den App Store von Apple und RevenueCat (RevenueCat, Inc., USA), einen Dienst zur Verwaltung von Käufen. Den Kauf selbst wickelt Apple nach der Datenschutzrichtlinie von Apple ab.
 
 Die App sendet nur in diesen Fällen Informationen an RevenueCat:
 
 - Wenn Sie den Kaufbildschirm öffnen
 - Wenn Sie einen Kauf tätigen oder Käufe wiederherstellen
 - Wenn Sie die App starten oder zu ihr zurückkehren, sofern Sie bereits gekauft haben oder ein Kauf aussteht, zum Beispiel einer, der auf Genehmigung wartet
+- Wenn Sie zur App zurückkehren, nachdem sie sich in einem der obigen Fälle verbunden hat, bis die App beendet wird (um den Kaufstatus zu prüfen)
 
-Sobald die App mit RevenueCat verbunden ist, prüft sie bei jeder Rückkehr zur App den Kaufstatus, bis die App beendet wird. Wenn Sie den Kaufbildschirm nie öffnen und nichts gekauft haben, sendet die App nichts an RevenueCat.
+Wenn Sie nichts gekauft haben und kein Kauf aussteht, sendet die App nichts an RevenueCat, solange Sie den Kaufbildschirm nicht öffnen.
 
 Gesendet werden:
 
 - Kaufdaten (das gekaufte Produkt und Angaben zur Transaktion)
-- Eine von RevenueCat erstellte anonyme Nutzer-ID
-- Eine Gerätekennung (Kennung für den Anbieter)
+- Eine von RevenueCat automatisch erstellte Nutzer-ID (eine ID, die nicht mit Ihrem Namen oder ähnlichen Angaben verknüpft ist)
+- Eine Gerätekennung (IDFV)
 - Gerätemodell, Betriebssystemversion, bevorzugte Sprachen, Land oder Region des App Store und Version der App
 
-Diese Informationen werden verwendet, um Käufe abzuwickeln, Käufe wiederherzustellen, den Kaufstatus zu prüfen und den Kaufbildschirm anzuzeigen. Über die anonyme Nutzer-ID und die Gerätekennung werden sie als Informationen desselben Geräts miteinander verknüpft. Ihr Name und Ihre E-Mail-Adresse werden nicht gesendet. Auch der Inhalt Ihrer Einträge (Ziele, Notizen, Belohnungen usw.) wird nicht gesendet. Die Software von RevenueCat enthält eine Funktion, die Aufzeichnungen über ihren Betrieb (Diagnoseinformationen) sendet, die App aktiviert sie jedoch nicht.
+Diese Informationen werden verwendet, um Käufe abzuwickeln, Käufe wiederherzustellen, den Kaufstatus zu prüfen und den Kaufbildschirm anzuzeigen. Über die Nutzer-ID und die Gerätekennung werden sie als Informationen desselben Geräts miteinander verknüpft. Ihr Name und Ihre E-Mail-Adresse werden nicht gesendet. Auch der Inhalt Ihrer Einträge (Ziele, Notizen, Belohnungen usw.) wird nicht gesendet. Die Software von RevenueCat enthält eine Funktion, die Aufzeichnungen über ihren Betrieb (Diagnoseinformationen) sendet, die App aktiviert sie jedoch nicht.
 
-Frühere Versionen der App haben sich bei jedem Start mit RevenueCat verbunden und zusätzlich zu den oben genannten Informationen Aufzeichnungen darüber gesendet, wie der Bildschirm mit den Kaufinformationen angezeigt und bedient wurde (angezeigte Bildschirme, angetippte Elemente, Uhrzeiten usw.). Nach dem Update auf die neueste Version werden diese Informationen nicht mehr gesendet.
+Frühere Versionen der App haben sich bei jedem Start mit RevenueCat verbunden und zusätzlich zu den oben genannten Informationen Aufzeichnungen darüber gesendet, wie der Bildschirm mit den Kaufinformationen angezeigt und bedient wurde (angezeigte Bildschirme, angetippte Elemente, Uhrzeiten usw.). Die neueste Version sendet keine Aufzeichnungen über die Anzeige und Bedienung des Bildschirms mit den Kaufinformationen.
 
 Wie RevenueCat Informationen verarbeitet, erfahren Sie in der [Datenschutzerklärung von RevenueCat](https://www.revenuecat.com/privacy/).
 
@@ -59,8 +60,8 @@ E-Mails, die Sie uns senden, werden über einen Dienst von Cloudflare, Inc. (USA
 
 ## Rechtsgrundlagen der Verarbeitung
 
-- Informationen, die für Kauf, Wiederherstellung, Prüfung des Kaufstatus und Anzeige des Kaufbildschirms gesendet werden: Abschluss und Erfüllung des von Ihnen gewünschten Kaufvertrags (Art. 6 Abs. 1 lit. b der Datenschutz-Grundverordnung der EU und des Vereinigten Königreichs, Art. 7 Nr. V des brasilianischen Allgemeinen Datenschutzgesetzes und Art. 15 Abs. 1 Nr. 4 des koreanischen Gesetzes zum Schutz personenbezogener Informationen).
-- E-Mails, die Sie uns senden: das berechtigte Interesse des Verantwortlichen, Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. f der Datenschutz-Grundverordnung und Art. 7 Nr. IX des brasilianischen Allgemeinen Datenschutzgesetzes).
+- Informationen, die für Kauf, Wiederherstellung, Prüfung des Kaufstatus und Anzeige des Kaufbildschirms gesendet werden: erforderlich für vorvertragliche Maßnahmen auf Ihre Anfrage und für die Erfüllung des Kaufvertrags (Art. 6 Abs. 1 lit. b der Datenschutz-Grundverordnung (DSGVO) der EU und der UK GDPR, Art. 7 Nr. V des brasilianischen Allgemeinen Datenschutzgesetzes und Art. 15 Abs. 1 Nr. 4 des koreanischen Gesetzes zum Schutz personenbezogener Informationen).
+- E-Mails, die Sie uns senden: das berechtigte Interesse des Verantwortlichen, Ihre Anfrage zu beantworten und Probleme zu untersuchen und zu beheben (Art. 6 Abs. 1 lit. f der DSGVO und der UK GDPR sowie Art. 7 Nr. IX des brasilianischen Allgemeinen Datenschutzgesetzes).
 
 <span id="transfer"></span>
 
@@ -75,7 +76,7 @@ Der Verantwortliche hat seinen Sitz in Japan. Die oben genannten Informationen w
 - Zeitpunkt und Art: Über eine verschlüsselte Verbindung zu den unter „Für Käufe gesendete Informationen“ beschriebenen Zeitpunkten
 - Daten: Die vier Punkte unter „Für Käufe gesendete Informationen“
 - Zweck: Käufe abwickeln, Käufe wiederherstellen, Kaufstatus prüfen und Kaufbildschirm anzeigen
-- Speicherdauer: Solange der Verantwortliche RevenueCat nutzt und bis zu sechs Jahre danach (laut Datenschutzerklärung von RevenueCat). Auf Wunsch löschen wir die Daten früher.
+- Speicherdauer: Solange der Verantwortliche RevenueCat nutzt. Wenn der Verantwortliche RevenueCat nicht mehr nutzt, werden die Daten nach unserem Auftragsverarbeitungsvertrag mit RevenueCat innerhalb von 60 Tagen aus den Produktivsystemen von RevenueCat und danach in der Regel innerhalb von 90 Tagen aus den Sicherungen gelöscht. Auch vorher löschen wir sie, wenn Sie es wünschen und wir den Datensatz finden können (siehe „Speicherdauer und Löschung“).
 
 **Cloudflare, Inc.**
 
@@ -84,7 +85,7 @@ Der Verantwortliche hat seinen Sitz in Japan. Die oben genannten Informationen w
 - Zeitpunkt und Art: Weiterleitung per E-Mail, wenn Sie uns schreiben
 - Daten: Die Informationen bei Kontaktaufnahme
 - Zweck: Zustellung Ihrer E-Mail an den Verantwortlichen
-- Speicherdauer: Verarbeitung für die Weiterleitung
+- Speicherdauer: Verarbeitung für die Weiterleitung. Aufzeichnungen über die Weiterleitung (etwa der Zustellstatus) werden nach der Datenschutzerklärung von Cloudflare gespeichert.
 
 **Google LLC**
 
@@ -95,9 +96,9 @@ Der Verantwortliche hat seinen Sitz in Japan. Die oben genannten Informationen w
 - Zweck: Speichern der E-Mails und Antworten
 - Speicherdauer: Ein Jahr nach Abschluss der Bearbeitung Ihrer Anfrage
 
-Übermittlungen aus der EU und dem Vereinigten Königreich stützen sich auf die Standardvertragsklauseln in unserem Vertrag mit RevenueCat (nach dem Durchführungsbeschluss 2021/914 der Europäischen Kommission) und auf den britischen Nachtrag für internationale Datenübermittlungen. Die Unternehmen, die RevenueCat seinerseits beauftragt, stehen in der [Liste der Unterauftragsverarbeiter von RevenueCat](https://www.revenuecat.com/subprocessors/).
+Für Übermittlungen an RevenueCat verwendet unser Auftragsverarbeitungsvertrag mit RevenueCat für Übermittlungen aus der EU die Standardvertragsklauseln nach dem Durchführungsbeschluss 2021/914 der Europäischen Kommission und für Übermittlungen aus dem Vereinigten Königreich dieselben Klauseln mit dem britischen Nachtrag für internationale Datenübermittlungen. Die Garantien für Übermittlungen an Cloudflare und Google sind in der Datenschutzerklärung des jeweiligen Unternehmens beschrieben. Die Unternehmen, die RevenueCat seinerseits beauftragt, stehen in der [Liste der Unterauftragsverarbeiter von RevenueCat](https://www.revenuecat.com/subprocessors/).
 
-Wenn Sie keine Übermittlung wünschen: An RevenueCat wird nichts gesendet, solange Sie den Kaufbildschirm nicht öffnen, nichts kaufen und nichts wiederherstellen. In diesem Fall können Sie Habit Stamps Premium jedoch nicht kaufen und nicht nutzen. Wenn Sie uns keine E-Mail senden, wird nichts an Cloudflare oder Google übermittelt.
+Wenn Sie keine Übermittlung wünschen: Wenn Sie nichts gekauft haben und kein Kauf aussteht, wird nichts an RevenueCat gesendet, solange Sie den Kaufbildschirm nicht öffnen. In diesem Fall können Sie Habit Stamps Premium jedoch nicht kaufen und nicht nutzen. Wenn Sie bereits gekauft haben, werden Informationen auch gesendet, zum Beispiel beim Start der App (siehe „Für Käufe gesendete Informationen“). Wenn Sie uns keine E-Mail senden, wird nichts an Cloudflare oder Google übermittelt.
 
 <span id="retention"></span>
 
@@ -117,15 +118,15 @@ Je nach den Gesetzen Ihres Landes oder Ihrer Region können Sie Auskunft über d
 
 ## Nutzung durch Kinder
 
-Die App ist dafür gedacht, dass Kinder sie zusammen mit ihren Eltern oder Erziehungsberechtigten verwenden. Wir erheben von Kindern weder Namen noch Kontaktdaten. Käufe laufen über den App Store, und mit der Kaufanfrage der Familienfreigabe ist für Käufe die Zustimmung der Eltern oder Erziehungsberechtigten nötig. Wenn ein Kind den Kaufbildschirm öffnet, werden ebenfalls die Informationen unter „Für Käufe gesendete Informationen“ an RevenueCat gesendet.
+Die App ist dafür gedacht, dass Kinder sie zusammen mit ihren Eltern oder Erziehungsberechtigten verwenden. Die App fordert Kinder nicht auf, ihren Namen oder Kontaktdaten einzugeben. E-Mails zu Kindern unter 13 Jahren senden bitte die Eltern oder Erziehungsberechtigten. Käufe laufen über den App Store, und wenn in der Familienfreigabe „Kaufanfrage“ aktiviert ist, ist für Käufe die Zustimmung der Eltern oder Erziehungsberechtigten nötig. Wenn ein Kind den Kaufbildschirm öffnet, werden ebenfalls die Informationen unter „Für Käufe gesendete Informationen“ an RevenueCat gesendet.
 
-Für Kinder unter 13 Jahren in den USA (Children’s Online Privacy Protection Act): Die anonyme Nutzer-ID und die Gerätekennung, die die App an RevenueCat sendet, werden nur zur Unterstützung des internen Betriebs der App verwendet, nämlich um Käufe abzuwickeln und den Kaufstatus zu prüfen. Sie werden nicht für verhaltensbasierte Werbung, Profilbildung oder die Kontaktaufnahme mit einer bestimmten Person verwendet. Eltern und Erziehungsberechtigte können die Löschung der gesendeten Informationen wie unter „Speicherdauer und Löschung“ beschrieben verlangen.
+Für Kinder unter 13 Jahren in den USA (Children’s Online Privacy Protection Act): Die Nutzer-ID und die Gerätekennung, die die App an RevenueCat sendet, werden nur zur Unterstützung des internen Betriebs der App verwendet, nämlich um Käufe abzuwickeln, wiederherzustellen und den Kaufstatus zu prüfen. Sie werden nicht für verhaltensbasierte Werbung, Profilbildung oder die Kontaktaufnahme mit einer bestimmten Person verwendet. Dazu geben wir sie an niemanden außer RevenueCat weiter, und unser Vertrag verpflichtet RevenueCat, sie nur nach unseren Weisungen zu verarbeiten. Eltern und Erziehungsberechtigte können die Löschung der gesendeten Informationen wie unter „Speicherdauer und Löschung“ beschrieben verlangen.
 
 <span id="ads-tracking"></span>
 
 ## Werbung und Tracking
 
-Die App zeigt keine Werbung an. Sie verwendet nicht die Werbe-ID (IDFA). Informationen aus der App werden nicht mit Informationen aus Apps oder Websites anderer Unternehmen verknüpft, um Werbung zu schalten oder Werbung zu messen (Tracking). Wir verkaufen keine Informationen.
+Die App zeigt keine Werbung an. Sie verwendet nicht die Werbe-ID (IDFA). Informationen aus der App werden nicht mit Informationen aus Apps oder Websites anderer Unternehmen verknüpft, um Werbung zu schalten oder die Wirksamkeit von Werbung zu messen (Tracking). Wir verkaufen keine Informationen.
 
 <span id="links"></span>
 
