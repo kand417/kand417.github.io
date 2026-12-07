@@ -10,15 +10,15 @@ sourceUpdated: 2026-12-07
 
 ## ¿Cómo restauro mi compra?
 
-En la app, abra Configuración y toque «Restaurar compras». Debe tener la sesión iniciada con la misma Cuenta de Apple que usó para comprar. Si aparece «No hay compras para restaurar», revise qué Cuenta de Apple tiene la sesión iniciada en el App Store.
+En la app, abra Configuración y toque “Restaurar compras”. Debe tener la sesión iniciada con la misma Cuenta de Apple que usó para comprar. Si aparece “No hay compras para restaurar”, revise qué Cuenta de Apple tiene la sesión iniciada en el App Store.
 
 <span id="notifications"></span>
 
-## No llegan los recordatorios
+## No llegan las notificaciones
 
-1. En Configuración de la app, en «Notificaciones», revise que «Recordatorio diario» esté activado y que la hora sea correcta.
-2. En la configuración del iPhone, vaya a Notificaciones → Habit Stamps y revise que las notificaciones estén permitidas. Es posible que los recordatorios no se muestren mientras un modo de concentración esté activado.
-3. Los recordatorios se programan en su iPhone. Si no abre la app durante más de 30 días, los recordatorios pueden detenerse. Al abrir la app se vuelven a programar.
+1. En Configuración de la app, en “Notificaciones”, revise que “Recordatorio diario” esté activado y que la hora sea correcta.
+2. En la configuración del iPhone, vaya a Notificaciones → Habit Stamps y revise que las notificaciones estén permitidas. Es posible que los recordatorios no se muestren mientras haya un enfoque activado.
+3. Los recordatorios se programan en su iPhone. Si no abre la app durante 30 días o más, los recordatorios pueden detenerse. Al abrir la app se vuelven a programar.
 
 <span id="widget"></span>
 
@@ -30,7 +30,7 @@ El widget muestra lo que usted registra en la app. Cuando registra un día o cam
 
 ## ¿Cómo paso mis registros a un iPhone nuevo?
 
-Sus registros, su meta y la configuración de premios se guardan solo en su iPhone. No se guardan en los servidores del desarrollador. Para pasarlos, restaure el iPhone nuevo desde una copia de seguridad de iCloud o de una computadora, o use Inicio rápido. Si elimina la app, también se eliminan sus registros y el desarrollador no puede recuperarlos. Para usar Habit Stamps Premium en el iPhone nuevo, toque «Restaurar compras».
+Sus registros, su meta y la configuración de recompensas se guardan solo en su iPhone. No se guardan en los servidores del desarrollador. Para pasarlos, restaure el iPhone nuevo desde un respaldo en iCloud o un respaldo guardado en una computadora, o use Inicio rápido. Si elimina la app, también se eliminan sus registros y el desarrollador no puede recuperarlos. Si ya compró Habit Stamps Premium, para usarlo en el iPhone nuevo, toque “Restaurar compras”.
 
 <span id="contact"></span>
 
@@ -38,6 +38,6 @@ Sus registros, su meta y la configuración de premios se guardan solo en su iPho
 
 Envíe sus preguntas y reportes de errores por correo electrónico. Respondemos en japonés o en inglés. La respuesta puede tardar unos días. Nos ayuda que incluya el nombre de la app, el modelo de su iPhone, la versión de iOS y lo que estaba haciendo cuando ocurrió el problema.
 
-<p data-email data-email-user="contact" data-email-domain="kand417.com" data-email-label="Enviar un correo"><noscript>contact ＠ kand417.com (Para evitar el spam, la dirección usa una «＠» de ancho completo. Sustitúyala por una «@» normal.)</noscript></p>
+<p data-email data-email-user="contact" data-email-domain="kand417.com" data-email-label="Enviar un correo"><noscript>contact＠kand417.com (Para evitar el spam, la dirección usa una “＠” de ancho completo. Sustitúyala por una “@” normal.)</noscript></p>
 
 Para saber cómo tratamos la información que nos envía, consulte la [Política de privacidad](/apps/gohoubistamp/privacy/es/).

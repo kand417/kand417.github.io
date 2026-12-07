@@ -37,6 +37,6 @@ updated: 2026-12-07
 
 ご質問や不具合のご報告は、メールでお送りください。返信は日本語または英語で行います。返信には数日かかることがあります。アプリの名前、お使いの iPhone と iOS のバージョン、起きたときの操作を書いていただけると助かります。
 
-<p data-email data-email-user="contact" data-email-domain="kand417.com" data-email-label="メールを送る"><noscript>contact ＠ kand417.com（迷惑メール対策のため「＠」を全角にしています。半角の「@」に直してお送りください。）</noscript></p>
+<p data-email data-email-user="contact" data-email-domain="kand417.com" data-email-label="メールを送る"><noscript>contact＠kand417.com（迷惑メール対策のため「＠」を全角にしています。半角の「@」に直してお送りください。）</noscript></p>
 
 お問い合わせで受け取った情報の扱いは、[プライバシーポリシー](/apps/gohoubistamp/privacy/ja/)をご覧ください。

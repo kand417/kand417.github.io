@@ -10,15 +10,15 @@ sourceUpdated: 2026-12-07
 
 ## Come ripristino il mio acquisto?
 
-Nell’app, apra Impostazioni e tocchi «Ripristina acquisti». Deve aver effettuato l’accesso con lo stesso Apple Account usato per l’acquisto. Se compare «Nessun acquisto da ripristinare», controlli quale Apple Account ha effettuato l’accesso all’App Store.
+Nell’app, apra Impostazioni e tocchi « Ripristina acquisti ». Deve aver effettuato l’accesso con lo stesso Apple Account usato per l’acquisto. Se compare « Nessun acquisto da ripristinare », controlli con quale Apple Account ha effettuato l’accesso all’App Store.
 
 <span id="notifications"></span>
 
-## I promemoria non arrivano
+## Le notifiche non arrivano
 
-1. Nelle Impostazioni dell’app, in «Notifiche», controlli che «Promemoria giornaliero» sia attivo e che l’orario sia corretto.
-2. Nell’app Impostazioni dell’iPhone, vada in Notifiche → Habit Stamps e controlli che le notifiche siano consentite. I promemoria potrebbero non comparire mentre è attiva una modalità di concentrazione.
-3. I promemoria vengono programmati sul suo iPhone. Se non apre l’app per più di 30 giorni, i promemoria potrebbero interrompersi. Aprendo l’app vengono programmati di nuovo.
+1. Nelle Impostazioni dell’app, in « Notifiche », controlli che « Promemoria giornaliero » sia attivo e che l’orario sia corretto.
+2. Nell’app Impostazioni dell’iPhone, vada in Notifiche → Habit Stamps e controlli che le notifiche siano consentite. I promemoria potrebbero non comparire mentre è attiva una full immersion.
+3. I promemoria vengono programmati sul suo iPhone. Se non apre l’app per almeno 30 giorni, i promemoria potrebbero interrompersi. Aprendo l’app vengono programmati di nuovo.
 
 <span id="widget"></span>
 
@@ -28,9 +28,9 @@ Il widget mostra ciò che registra nell’app. Quando registra una giornata o ca
 
 <span id="new-iphone"></span>
 
-## Come trasferisco i miei dati su un nuovo iPhone?
+## Come trasferisco le mie registrazioni su un nuovo iPhone?
 
-Le registrazioni, l’obiettivo e le impostazioni delle ricompense sono salvati solo sul suo iPhone. Non sono salvati sui server dello sviluppatore. Per trasferirli, ripristini il nuovo iPhone da un backup di iCloud o del computer, oppure usi Inizia subito. Se elimina l’app, vengono eliminate anche le registrazioni e lo sviluppatore non può recuperarle. Per usare Habit Stamps Premium sul nuovo iPhone, tocchi «Ripristina acquisti».
+Le registrazioni, l’obiettivo e le impostazioni delle ricompense sono salvati solo sul suo iPhone. Non sono salvati sui server dello sviluppatore. Per trasferirli, ripristini il nuovo iPhone da un backup di iCloud o del computer, oppure usi Inizia subito. Se elimina l’app, vengono eliminate anche le registrazioni e lo sviluppatore non può recuperarle. Se ha già acquistato Habit Stamps Premium, per usarlo sul nuovo iPhone tocchi « Ripristina acquisti ».
 
 <span id="contact"></span>
 
@@ -38,6 +38,6 @@ Le registrazioni, l’obiettivo e le impostazioni delle ricompense sono salvati 
 
 Invii domande e segnalazioni di errori via e-mail. Rispondiamo in giapponese o in inglese. La risposta può richiedere alcuni giorni. È utile indicare il nome dell’app, il modello di iPhone, la versione di iOS e cosa stava facendo quando si è verificato il problema.
 
-<p data-email data-email-user="contact" data-email-domain="kand417.com" data-email-label="Invia un’e-mail"><noscript>contact ＠ kand417.com (Per evitare lo spam, l’indirizzo usa una «＠» a larghezza piena. La sostituisca con una «@» normale.)</noscript></p>
+<p data-email data-email-user="contact" data-email-domain="kand417.com" data-email-label="Inviare un’e-mail"><noscript>contact＠kand417.com (Per evitare lo spam, l’indirizzo usa una « ＠ » a larghezza piena. La sostituisca con una « @ » normale.)</noscript></p>
 
 Per sapere come trattiamo le informazioni che ci invia, consulti l’[Informativa sulla privacy](/apps/gohoubistamp/privacy/it/).

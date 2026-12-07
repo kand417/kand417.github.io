@@ -14,11 +14,11 @@ sourceUpdated: 2026-12-07
 
 <span id="notifications"></span>
 
-## 收不到提醒時
+## 收不到通知時
 
 1. 請在 App 的「設定」中的「通知」，確認「每日提醒」已開啟，且時間正確。
 2. 請在 iPhone 的「設定」→「通知」→「Habit Stamps」中，確認已允許通知。開啟專注模式時，提醒可能不會顯示。
-3. 提醒是在 iPhone 中排定的。如果超過 30 天沒有打開 App，提醒可能會停止。打開 App 後會重新排定。
+3. 提醒是在 iPhone 中排定的。如果您有 30 天或更長時間沒有打開 App，提醒可能會停止。打開 App 後會重新排定。
 
 <span id="widget"></span>
 
@@ -30,7 +30,7 @@ sourceUpdated: 2026-12-07
 
 ## 如何把記錄轉移到新 iPhone？
 
-記錄、目標和獎勵設定只儲存在您的 iPhone 中，不會儲存在開發者的伺服器上。轉移時，請從 iCloud 備份或電腦備份回復新 iPhone，或使用「快速開始」。刪除 App 後，記錄也會被刪除，開發者無法還原。若要在新 iPhone 上使用 Habit Stamps Premium，請點一下「回復購買項目」。
+記錄、目標和獎勵設定只儲存在您的 iPhone 中，不會儲存在開發者的伺服器上。轉移時，請從 iCloud 備份或電腦備份回復新 iPhone，或使用「快速開始」。刪除 App 後，記錄也會被刪除，開發者無法還原。若要在新 iPhone 上使用您已購買的 Habit Stamps Premium，請點一下「回復購買項目」。
 
 <span id="contact"></span>
 
@@ -38,6 +38,6 @@ sourceUpdated: 2026-12-07
 
 如有疑問或要回報問題，請寄送電子郵件。我們會以日文或英文回覆，回覆可能需要幾天時間。請盡量寫明 App 名稱、iPhone 機型和 iOS 版本，以及發生問題時的操作。
 
-<p data-email data-email-user="contact" data-email-domain="kand417.com" data-email-label="傳送郵件"><noscript>contact ＠ kand417.com（為防止垃圾郵件，地址中使用了全形「＠」。請改為半形「@」後傳送。）</noscript></p>
+<p data-email data-email-user="contact" data-email-domain="kand417.com" data-email-label="傳送郵件"><noscript>contact＠kand417.com（為防止垃圾郵件，地址中使用了全形「＠」。請改為半形「@」後傳送。）</noscript></p>
 
 關於我們如何處理您傳送的資訊，請參閱[隱私權政策](/apps/gohoubistamp/privacy/zh-hant/)。
