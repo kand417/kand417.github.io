@@ -18,7 +18,7 @@ Vos objectifs, l’historique de vos objectifs atteints, vos notes, les réglage
 
 ## Synchronisation iCloud
 
-Lorsque « Synchroniser avec iCloud » est activé dans les réglages de l’App et que votre appareil est connecté à iCloud, l’App enregistre les informations suivantes dans l’iCloud de votre propre Compte Apple (un espace privé de CloudKit d’Apple), afin qu’elles restent identiques sur les appareils connectés au même Compte Apple. Si vous avez utilisé des entrées séparées sur différents appareils, l’App vous demande avant de les combiner. Ce réglage est activé dès le départ.
+Lorsque « Synchroniser avec iCloud » est activé dans les réglages de l’App et que votre appareil est connecté à iCloud, l’App enregistre les informations suivantes dans l’iCloud de votre propre Compte Apple (un espace privé de CloudKit d’Apple), afin qu’elles restent identiques sur les appareils connectés au même Compte Apple. Si vous avez utilisé des entrées séparées sur différents appareils, l’App vous demande votre accord avant de les combiner. Ce réglage est activé dès le départ.
 
 - Vos objectifs, l’historique de vos objectifs atteints, vos notes, la forme du tampon, les réglages des récompenses (nom, nombre nécessaire et progression) et l’historique des récompenses obtenues (y compris si elles ont été reçues)
 - Pour synchroniser les données entre les appareils : un identifiant d’appareil et un identifiant d’ensemble d’entrées générés aléatoirement, et l’heure de chaque modification
@@ -27,7 +27,7 @@ Les effets sonores et la vibration, l’heure du rappel, l’état d’achat de 
 
 Les informations enregistrées dans iCloud ne peuvent être lues que depuis les appareils connectés à ce Compte Apple. Ni le responsable du traitement ni RevenueCat ne peuvent les lire, et elles ne passent pas par les serveurs du responsable du traitement. Dans iCloud, Apple les traite conformément à la [Politique de confidentialité d’Apple](https://www.apple.com/fr/legal/privacy/).
 
-Pour arrêter la synchronisation, désactivez « Synchroniser avec iCloud » dans les réglages de l’App. Ni les informations de votre appareil ni celles d’iCloud ne sont supprimées. Pour supprimer les informations d’iCloud, supprimez les données de l’App depuis la gestion du stockage iCloud dans les Réglages de votre iPhone ou iPad. Les informations de votre appareil sont conservées et la synchronisation est désactivée. Si vous la réactivez, elle recommence à partir des informations de votre appareil. Si le Compte Apple de votre appareil change, l’App arrête la synchronisation et n’envoie rien au nouveau compte tant que vous ne l’avez pas réactivée.
+Pour arrêter la synchronisation, désactivez « Synchroniser avec iCloud » dans les réglages de l’App. Ni les informations de votre appareil ni celles d’iCloud ne sont supprimées. Pour supprimer les informations d’iCloud, supprimez les données de l’App depuis la gestion du stockage iCloud dans les Réglages de votre iPhone ou iPad. Les informations de votre appareil et leurs copies dans les sauvegardes de l’appareil sont conservées, et la synchronisation est désactivée. Si vous la réactivez, elle recommence à partir des informations de votre appareil. Si le Compte Apple de votre appareil change, l’App arrête la synchronisation et n’envoie rien au nouveau compte tant que vous ne l’avez pas réactivée.
 
 <span id="notifications"></span>
 

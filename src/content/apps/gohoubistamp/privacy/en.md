@@ -27,7 +27,7 @@ Sound effects and vibration, the reminder time, your Habit Stamps Premium purcha
 
 Information stored in iCloud can be read only from devices signed in to that Apple Account. The operator and RevenueCat cannot read it, and it does not pass through the operator's servers. In iCloud, Apple handles it under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 
-To stop syncing, turn off "Sync with iCloud" in the App's settings. Neither the information on your device nor the information in iCloud is deleted. To delete the information in iCloud, delete the App's data from iCloud storage management in the Settings app on your iPhone or iPad. The information on your device stays, and syncing is turned off. If you turn it back on, syncing starts over from the information on your device. If the Apple Account on your device changes, the App stops syncing and sends nothing to the new account until you turn syncing back on.
+To stop syncing, turn off "Sync with iCloud" in the App's settings. Neither the information on your device nor the information in iCloud is deleted. To delete the information in iCloud, delete the App's data from iCloud storage management in the Settings app on your iPhone or iPad. The information on your device and any copies in device backups stay, and syncing is turned off. If you turn it back on, syncing starts over from the information on your device. If the Apple Account on your device changes, the App stops syncing and sends nothing to the new account until you turn syncing back on.
 
 <span id="notifications"></span>
 

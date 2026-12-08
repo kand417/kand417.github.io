@@ -27,7 +27,7 @@ Os efeitos sonoros e a vibração, o horário do lembrete, o status de compra do
 
 As informações guardadas no iCloud só podem ser lidas em dispositivos com sessão iniciada nessa Conta Apple. Nem o controlador nem o RevenueCat podem lê-las, e elas não passam pelos servidores do controlador. No iCloud, a Apple as trata de acordo com a [Política de Privacidade da Apple](https://www.apple.com/br/legal/privacy/).
 
-Para parar de sincronizar, desative “Sincronizar com o iCloud” nas configurações do App. As informações do seu dispositivo e as do iCloud não são apagadas. Para apagar as informações do iCloud, apague os dados do App pelo gerenciamento do armazenamento do iCloud nos Ajustes do seu iPhone ou iPad. As informações do seu dispositivo continuam lá, e a sincronização é desativada. Se você ativá-la de novo, a sincronização recomeça a partir das informações do seu dispositivo. Se a Conta Apple do seu dispositivo mudar, o App para de sincronizar e não envia nada para a nova conta até que você ative a sincronização de novo.
+Para parar de sincronizar, desative “Sincronizar com o iCloud” nas configurações do App. As informações do seu dispositivo e as do iCloud não são apagadas. Para apagar as informações do iCloud, apague os dados do App pelo gerenciamento do armazenamento do iCloud nos Ajustes do seu iPhone ou iPad. As informações do seu dispositivo e as cópias nos backups do dispositivo continuam lá, e a sincronização é desativada. Se você ativá-la de novo, a sincronização recomeça a partir das informações do seu dispositivo. Se a Conta Apple do seu dispositivo mudar, o App para de sincronizar e não envia nada para a nova conta até que você ative a sincronização de novo.
 
 <span id="notifications"></span>
 
