@@ -18,16 +18,16 @@ sourceUpdated: 2026-12-09
 
 ## iCloud 同步
 
-在本 App 的設定中開啟「透過 iCloud 同步」且裝置已登入 iCloud 時，本 App 會將以下資訊儲存在您自己的 Apple帳號的 iCloud（Apple CloudKit 的私人儲存空間）中，使登入同一個 Apple帳號的裝置保持相同。此設定預設為開啟。
+在本 App 的設定中開啟「透過 iCloud 同步」且裝置已登入 iCloud 時，本 App 會將以下資訊儲存在您自己的 Apple帳號的 iCloud（Apple CloudKit 的私人儲存空間）中，並在登入同一個 Apple帳號的裝置之間保持這些資訊相同。如果您在不同裝置上分別使用過不同的記錄，本 App 會在合併前先徵求確認。此設定預設為開啟。
 
 - 您的目標、目標達成記錄、簡短備註、印章形狀、獎勵設定（名稱、所需數量和進度）和獎勵取得記錄（包括是否已領取）
-- 用於在裝置之間對齊的、隨機產生的裝置 ID 和記錄組 ID，以及每次變更的時間
+- 用於在裝置之間同步的、隨機產生的裝置 ID 和記錄組 ID，以及每次變更的時間
 
-音效和震動、提醒時間、Habit Stamps Premium 的購買狀態、評分請求記錄等設定保存在各部裝置上，不會儲存到 iCloud。
+音效和震動、提醒時間、Habit Stamps Premium 的購買狀態、評分請求記錄等設定保存在各部裝置上，不包含在 iCloud 同步中（但會包含在裝置備份中）。
 
 儲存在 iCloud 中的資訊只能從登入該 Apple帳號的裝置讀取。營運者和 RevenueCat 都無法讀取，這些資訊也不會經過營運者的伺服器。在 iCloud 中，Apple 依照 [Apple 隱私權政策](https://www.apple.com/tw/legal/privacy/)處理這些資訊。
 
-如需停止同步，請在本 App 的設定中關閉「透過 iCloud 同步」。裝置上和 iCloud 中的資訊都不會被刪除。如需刪除 iCloud 中的資訊，請在 iPhone 或 iPad 的「設定」中透過 iCloud 儲存空間管理刪除本 App 的資料。裝置的 Apple帳號變更時，本 App 會停止同步，不會向新帳號傳送任何資訊。
+如需停止同步，請在本 App 的設定中關閉「透過 iCloud 同步」。裝置上和 iCloud 中的資訊都不會被刪除。如需刪除 iCloud 中的資訊，請在 iPhone 或 iPad 的「設定」中透過 iCloud 儲存空間管理刪除本 App 的資料。此時裝置上的資訊會保留，同步會關閉。重新開啟後，會以裝置上的資訊重新開始同步。裝置的 Apple帳號變更時，本 App 會停止同步，在您重新開啟同步之前，不會向新帳號傳送任何資訊。
 
 <span id="notifications"></span>
 

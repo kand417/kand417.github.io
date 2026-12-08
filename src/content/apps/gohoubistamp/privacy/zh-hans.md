@@ -18,16 +18,16 @@ sourceUpdated: 2026-12-09
 
 ## iCloud 同步
 
-在本 App 的设置中开启“通过 iCloud 同步”且设备已登录 iCloud 时，本 App 会将以下信息保存在您自己的 Apple账户的 iCloud（Apple CloudKit 的私有存储空间）中，使登录同一 Apple账户的设备保持相同。此设置默认开启。
+在本 App 的设置中开启“通过 iCloud 同步”且设备已登录 iCloud 时，本 App 会将以下信息保存在您自己的 Apple账户的 iCloud（Apple CloudKit 的私有存储空间）中，并在登录同一 Apple账户的设备之间保持这些信息相同。如果您在不同设备上分别使用过不同的记录，本 App 会在合并前先征求确认。此设置默认开启。
 
 - 您的目标、目标达成记录、简短备注、印章形状、奖励设置（名称、所需数量和进度）和奖励获得记录（包括是否已领取）
-- 用于在设备之间对齐的、随机生成的设备 ID 和记录组 ID，以及每次更改的时间
+- 用于在设备之间同步的、随机生成的设备 ID 和记录组 ID，以及每次更改的时间
 
-音效和振动、提醒时间、Habit Stamps Premium 的购买状态、评分请求记录等设置保存在各台设备上，不会保存到 iCloud。
+音效和振动、提醒时间、Habit Stamps Premium 的购买状态、评分请求记录等设置保存在各台设备上，不包含在 iCloud 同步中（但会包含在设备备份中）。
 
 保存在 iCloud 中的信息只能从登录该 Apple账户的设备读取。运营者和 RevenueCat 都无法读取，这些信息也不会经过运营者的服务器。在 iCloud 中，Apple 按照 [Apple 隐私政策](https://www.apple.com.cn/legal/privacy/)处理这些信息。
 
-如需停止同步，请在本 App 的设置中关闭“通过 iCloud 同步”。设备上和 iCloud 中的信息都不会被删除。如需删除 iCloud 中的信息，请在 iPhone 或 iPad 的“设置”中通过 iCloud 储存空间管理删除本 App 的数据。设备的 Apple账户更改时，本 App 会停止同步，不会向新账户发送任何信息。
+如需停止同步，请在本 App 的设置中关闭“通过 iCloud 同步”。设备上和 iCloud 中的信息都不会被删除。如需删除 iCloud 中的信息，请在 iPhone 或 iPad 的“设置”中通过 iCloud 储存空间管理删除本 App 的数据。此时设备上的信息会保留，同步会关闭。重新开启后，会以设备上的信息重新开始同步。设备的 Apple账户更改时，本 App 会停止同步，在您重新开启同步之前，不会向新账户发送任何信息。
 
 <span id="notifications"></span>
 

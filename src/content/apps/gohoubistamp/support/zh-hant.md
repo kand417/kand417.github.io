@@ -30,7 +30,7 @@ sourceUpdated: 2026-12-09
 
 ## 如何把記錄轉移到新 iPhone？
 
-記錄、目標和獎勵設定儲存在您的 iPhone 中，不會儲存在開發者的伺服器上。在 App 的設定中開啟「透過 iCloud 同步」時（預設為開啟），這些資訊也會儲存在您自己的 iCloud 中，並在登入同一個 Apple帳號的 iPhone 和 iPad 之間保持相同。轉移到新 iPhone 時，請用同一個 Apple帳號登入 iCloud 並安裝 App，記錄會從 iCloud 同步過來。也可以從 iCloud 備份或電腦備份回復新 iPhone，或使用「快速開始」。刪除 App 後，iPhone 中的記錄會被刪除，開發者無法還原。儲存在 iCloud 中的記錄會保留，重新安裝 App 後即可回復。若要在新 iPhone 上使用您已購買的 Habit Stamps Premium，請點一下「回復購買項目」。
+記錄、目標和獎勵設定儲存在您的 iPhone 中，不會儲存在開發者的伺服器上。在 App 的設定中開啟「透過 iCloud 同步」時（預設為開啟），這些資訊也會儲存在您自己的 iCloud 中，並在登入同一個 Apple帳號的 iPhone 和 iPad 之間保持相同。在新 iPhone 上用同一個 Apple帳號登入 iCloud 並打開 App，已同步到 iCloud 的記錄就會出現。如果有多組分別使用的記錄，可以選擇要使用哪一組。也可以從 iCloud 備份或電腦備份回復新 iPhone，或使用「快速開始」（將 App 更新到最新版本並打開一次後再備份或轉移，記錄也會一併轉移）。刪除 App 後，iPhone 中的記錄會被刪除，開發者無法還原。已同步到 iCloud 的記錄會保留，重新安裝並打開 App 後即可回復。若要在新 iPhone 上使用您已購買的 Habit Stamps Premium，請點一下「回復購買項目」。
 
 <span id="contact"></span>
 

@@ -18,16 +18,16 @@ Ihre Ziele, Aufzeichnungen über erreichte Ziele, Notizen, die Einstellungen der
 
 ## iCloud-Synchronisierung
 
-Wenn „Mit iCloud synchronisieren“ in den Einstellungen der App eingeschaltet ist und Ihr Gerät bei iCloud angemeldet ist, speichert die App die folgenden Informationen in der iCloud Ihres eigenen Apple Account (einem privaten Speicherbereich von Apples CloudKit), damit sie auf Geräten mit demselben Apple Account gleich bleiben. Diese Einstellung ist von Anfang an eingeschaltet.
+Wenn „Mit iCloud synchronisieren“ in den Einstellungen der App eingeschaltet ist und Ihr Gerät bei iCloud angemeldet ist, speichert die App die folgenden Informationen in der iCloud Ihres eigenen Apple Account (einem privaten Speicherbereich von Apples CloudKit), damit sie auf Geräten mit demselben Apple Account gleich bleiben. Wenn Sie auf verschiedenen Geräten getrennte Einträge verwendet haben, fragt die App nach, bevor sie sie zusammenführt. Diese Einstellung ist von Anfang an eingeschaltet.
 
 - Ihre Ziele, Aufzeichnungen über erreichte Ziele, Notizen, die Stempelform, die Einstellungen der Belohnungen (Name, benötigte Anzahl und Fortschritt) und Aufzeichnungen über erhaltene Belohnungen (einschließlich der Angabe, ob sie abgeholt wurden)
-- Zum Abgleich der Geräte: eine zufällig erzeugte Geräte-ID und eine ID der Eintragsgruppe sowie der Zeitpunkt jeder Änderung
+- Zur Synchronisierung zwischen den Geräten: eine zufällig erzeugte Geräte-ID und eine ebenfalls zufällig erzeugte ID der Eintragsgruppe sowie der Zeitpunkt jeder Änderung
 
-Toneffekte und Vibration, die Uhrzeit der Erinnerung, Ihr Kaufstatus für Habit Stamps Premium, Aufzeichnungen über Bewertungsanfragen und ähnliche Einstellungen bleiben auf dem jeweiligen Gerät und werden nicht in iCloud gespeichert.
+Toneffekte und Vibration, die Uhrzeit der Erinnerung, Ihr Kaufstatus für Habit Stamps Premium, Aufzeichnungen über Bewertungsanfragen und ähnliche Einstellungen bleiben auf dem jeweiligen Gerät und sind nicht Teil der iCloud-Synchronisierung (in Gerätebackups sind sie jedoch enthalten).
 
 In iCloud gespeicherte Informationen können nur von Geräten gelesen werden, die mit diesem Apple Account angemeldet sind. Weder der Verantwortliche noch RevenueCat können sie lesen, und sie laufen nicht über Server des Verantwortlichen. In iCloud verarbeitet Apple sie gemäß der [Datenschutzrichtlinie von Apple](https://www.apple.com/de/legal/privacy/).
 
-Um die Synchronisierung zu beenden, schalten Sie „Mit iCloud synchronisieren“ in den Einstellungen der App aus. Weder die Informationen auf Ihrem Gerät noch die in iCloud werden dabei gelöscht. Um die Informationen in iCloud zu löschen, löschen Sie die Daten der App über die Verwaltung des iCloud-Speichers in den Einstellungen Ihres iPhone oder iPad. Wenn sich der Apple Account auf Ihrem Gerät ändert, beendet die App die Synchronisierung und sendet nichts an den neuen Account.
+Um die Synchronisierung zu beenden, schalten Sie „Mit iCloud synchronisieren“ in den Einstellungen der App aus. Weder die Informationen auf Ihrem Gerät noch die in iCloud werden dabei gelöscht. Um die Informationen in iCloud zu löschen, löschen Sie die Daten der App über die Verwaltung des iCloud-Speichers in den Einstellungen Ihres iPhone oder iPad. Die Informationen auf Ihrem Gerät bleiben erhalten, und die Synchronisierung wird ausgeschaltet. Wenn Sie sie wieder einschalten, beginnt die Synchronisierung neu mit den Informationen auf Ihrem Gerät. Wenn sich der Apple Account auf Ihrem Gerät ändert, beendet die App die Synchronisierung und sendet nichts an den neuen Account, bis Sie die Synchronisierung wieder einschalten.
 
 <span id="notifications"></span>
 

@@ -18,16 +18,16 @@ Sus metas, los registros de metas alcanzadas, las notas, la configuración de re
 
 ## Sincronización con iCloud
 
-Cuando “Sincronizar con iCloud” está activado en la configuración de la App y su dispositivo tiene una sesión iniciada en iCloud, la App guarda la siguiente información en el iCloud de su propia Cuenta de Apple (un espacio privado de CloudKit de Apple), para que sea la misma en los dispositivos con la misma Cuenta de Apple. Este ajuste está activado desde el principio.
+Cuando “Sincronizar con iCloud” está activado en la configuración de la App y su dispositivo tiene una sesión iniciada en iCloud, la App guarda la siguiente información en el iCloud de su propia Cuenta de Apple (un espacio privado de CloudKit de Apple), para que sea la misma en los dispositivos con la misma Cuenta de Apple. Si usó registros por separado en distintos dispositivos, la App pregunta antes de combinarlos. Este ajuste está activado desde el principio.
 
 - Sus metas, los registros de metas alcanzadas, las notas, la forma del sello, la configuración de recompensas (nombre, cantidad necesaria y progreso) y el historial de recompensas obtenidas (incluido si se recibieron)
-- Para coordinar los dispositivos: un ID del dispositivo y un ID del conjunto de registros generados al azar, y la hora de cada cambio
+- Para sincronizar entre dispositivos: un ID del dispositivo y un ID del conjunto de registros generados al azar, y la hora de cada cambio
 
-Los efectos de sonido y la vibración, la hora del recordatorio, el estado de compra de Habit Stamps Premium, el historial de solicitudes de calificación y otros ajustes similares se guardan en cada dispositivo y no se guardan en iCloud.
+Los efectos de sonido y la vibración, la hora del recordatorio, el estado de compra de Habit Stamps Premium, el historial de solicitudes de calificación y otros ajustes similares se guardan en cada dispositivo y no se incluyen en la sincronización con iCloud (sí se incluyen en las copias de seguridad del dispositivo).
 
 La información guardada en iCloud solo se puede leer desde dispositivos con una sesión iniciada en esa Cuenta de Apple. Ni el responsable ni RevenueCat pueden leerla, y no pasa por los servidores del responsable. En iCloud, Apple la trata según la [Política de privacidad de Apple](https://www.apple.com/la/legal/privacy/).
 
-Para dejar de sincronizar, desactive “Sincronizar con iCloud” en la configuración de la App. No se elimina la información de su dispositivo ni la de iCloud. Para eliminar la información de iCloud, elimine los datos de la App desde la administración del almacenamiento de iCloud en la configuración de su iPhone o iPad. Si cambia la Cuenta de Apple de su dispositivo, la App deja de sincronizar y no envía nada a la cuenta nueva.
+Para dejar de sincronizar, desactive “Sincronizar con iCloud” en la configuración de la App. No se elimina la información de su dispositivo ni la de iCloud. Para eliminar la información de iCloud, elimine los datos de la App desde la administración del almacenamiento de iCloud en la configuración de su iPhone o iPad. La información de su dispositivo se conserva y la sincronización se desactiva. Si vuelve a activarla, la sincronización empieza de nuevo a partir de la información de su dispositivo. Si cambia la Cuenta de Apple de su dispositivo, la App deja de sincronizar y no envía nada a la cuenta nueva hasta que vuelva a activar la sincronización.
 
 <span id="notifications"></span>
 

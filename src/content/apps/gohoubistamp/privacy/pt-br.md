@@ -18,16 +18,16 @@ Suas metas, os registros de metas atingidas, as notas, as configurações de rec
 
 ## Sincronização com o iCloud
 
-Quando “Sincronizar com o iCloud” está ativado nas configurações do App e o seu dispositivo tem uma sessão iniciada no iCloud, o App guarda as informações a seguir no iCloud da sua própria Conta Apple (um espaço privado do CloudKit da Apple), para que fiquem iguais nos dispositivos com a mesma Conta Apple. Essa configuração vem ativada desde o início.
+Quando “Sincronizar com o iCloud” está ativado nas configurações do App e o seu dispositivo tem uma sessão iniciada no iCloud, o App guarda as informações a seguir no iCloud da sua própria Conta Apple (um espaço privado do CloudKit da Apple), para que fiquem iguais nos dispositivos com a mesma Conta Apple. Se você usou registros separados em dispositivos diferentes, o App pergunta antes de combiná-los. Essa configuração vem ativada desde o início.
 
 - Suas metas, os registros de metas atingidas, as notas, o formato do carimbo, as configurações de recompensas (nome, quantidade necessária e progresso) e o histórico de recompensas conquistadas (inclusive se foram recebidas)
-- Para combinar os dispositivos: um ID do dispositivo e um ID do conjunto de registros gerados aleatoriamente, e o horário de cada alteração
+- Para sincronizar entre os dispositivos: um ID do dispositivo e um ID do conjunto de registros gerados aleatoriamente, e o horário de cada alteração
 
-Os efeitos sonoros e a vibração, o horário do lembrete, o status de compra do Habit Stamps Premium, o histórico de pedidos de avaliação e configurações semelhantes ficam em cada dispositivo e não são guardados no iCloud.
+Os efeitos sonoros e a vibração, o horário do lembrete, o status de compra do Habit Stamps Premium, o histórico de pedidos de avaliação e configurações semelhantes ficam em cada dispositivo e não entram na sincronização com o iCloud (mas entram nos backups do dispositivo).
 
 As informações guardadas no iCloud só podem ser lidas em dispositivos com sessão iniciada nessa Conta Apple. Nem o controlador nem o RevenueCat podem lê-las, e elas não passam pelos servidores do controlador. No iCloud, a Apple as trata de acordo com a [Política de Privacidade da Apple](https://www.apple.com/br/legal/privacy/).
 
-Para parar de sincronizar, desative “Sincronizar com o iCloud” nas configurações do App. As informações do seu dispositivo e as do iCloud não são apagadas. Para apagar as informações do iCloud, apague os dados do App pelo gerenciamento do armazenamento do iCloud nos Ajustes do seu iPhone ou iPad. Se a Conta Apple do seu dispositivo mudar, o App para de sincronizar e não envia nada para a nova conta.
+Para parar de sincronizar, desative “Sincronizar com o iCloud” nas configurações do App. As informações do seu dispositivo e as do iCloud não são apagadas. Para apagar as informações do iCloud, apague os dados do App pelo gerenciamento do armazenamento do iCloud nos Ajustes do seu iPhone ou iPad. As informações do seu dispositivo continuam lá, e a sincronização é desativada. Se você ativá-la de novo, a sincronização recomeça a partir das informações do seu dispositivo. Se a Conta Apple do seu dispositivo mudar, o App para de sincronizar e não envia nada para a nova conta até que você ative a sincronização de novo.
 
 <span id="notifications"></span>
 

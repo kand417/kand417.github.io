@@ -18,16 +18,16 @@ Your goals, records of goals achieved, notes, reward settings and records of rew
 
 ## iCloud sync
 
-When "Sync with iCloud" is on in the App's settings and your device is signed in to iCloud, the App stores the following information in the iCloud of your own Apple Account (a private storage area of Apple's CloudKit), so that it stays the same on devices signed in to the same Apple Account. This setting is on from the start.
+When "Sync with iCloud" is on in the App's settings and your device is signed in to iCloud, the App stores the following information in the iCloud of your own Apple Account (a private storage area of Apple's CloudKit), so that it stays the same on devices signed in to the same Apple Account. If you have used separate sets of entries on different devices, the App asks before combining them. This setting is on from the start.
 
 - Your goals, records of goals achieved, notes, stamp style, reward settings (name, number of stamps needed, and progress), and records of rewards earned (including whether each was received)
-- To match devices: a randomly generated device ID and record set ID, and the time of each change
+- To sync between devices: a randomly generated device ID and record set ID, and the time of each change
 
-Sound effects and vibration, the reminder time, your Habit Stamps Premium purchase status, records of rating requests, and similar settings are kept on each device and are not stored in iCloud.
+Sound effects and vibration, the reminder time, your Habit Stamps Premium purchase status, records of rating requests, and similar settings are kept on each device and are not included in iCloud sync (they are included in device backups).
 
 Information stored in iCloud can be read only from devices signed in to that Apple Account. The operator and RevenueCat cannot read it, and it does not pass through the operator's servers. In iCloud, Apple handles it under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 
-To stop syncing, turn off "Sync with iCloud" in the App's settings. Neither the information on your device nor the information in iCloud is deleted. To delete the information in iCloud, delete the App's data from iCloud storage management in the Settings app on your iPhone or iPad. If the Apple Account on your device changes, the App stops syncing and sends nothing to the new account.
+To stop syncing, turn off "Sync with iCloud" in the App's settings. Neither the information on your device nor the information in iCloud is deleted. To delete the information in iCloud, delete the App's data from iCloud storage management in the Settings app on your iPhone or iPad. The information on your device stays, and syncing is turned off. If you turn it back on, syncing starts over from the information on your device. If the Apple Account on your device changes, the App stops syncing and sends nothing to the new account until you turn syncing back on.
 
 <span id="notifications"></span>
 
@@ -148,7 +148,7 @@ The App does not show ads. It does not use the advertising identifier (IDFA). In
 
 ## Rating requests and external pages
 
-The App may show a screen asking you to rate it on the App Store. iOS shows this screen, and the App does not receive your rating. External pages that the App opens (this page and Apple's license agreement from the purchase screen, and the App Store review page, the support page, and this page from Settings) are governed by their own sites' policies. The App does not put your information in the addresses of the pages it opens.
+The App may show a screen asking you to rate it on the App Store. iOS shows this screen, and the App does not receive your rating. External pages that the App opens (this page and Apple's license agreement from the purchase screen, and the App Store review page, the support page, and this page from the App's settings) are governed by their own sites' policies. The App does not put your information in the addresses of the pages it opens.
 
 <span id="changes"></span>
 
