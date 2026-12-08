@@ -2,8 +2,8 @@
 title: Política de Privacidade do Habit Stamps
 description: Quais informações o Habit Stamps trata, como são usadas, para onde são enviadas, por quanto tempo são guardadas e quais são os seus direitos.
 lang: pt-br
-updated: 2026-12-07
-sourceUpdated: 2026-12-07
+updated: 2026-12-09
+sourceUpdated: 2026-12-09
 ---
 
 Esta política explica quais informações o app “Habit Stamps” (o “App”) trata e como elas são usadas. O App não oferece cadastro de conta. Ele também não contém ferramentas de publicidade nem de análise de uso. O controlador e os dados de contato estão no final desta página.
@@ -12,7 +12,22 @@ Esta política explica quais informações o app “Habit Stamps” (o “App”
 
 ## Informações guardadas no seu dispositivo
 
-Suas metas, os registros de metas atingidas, as notas, as configurações de recompensas e o histórico de recompensas conquistadas, e as configurações do App são guardados no seu dispositivo. Para exibi-los no widget da Tela de Início, parte dessas informações, como a sua meta e os dias consecutivos em que você a atingiu, é compartilhada entre o App e o widget dentro do seu dispositivo. Essas informações nunca saem do seu dispositivo, e o controlador nunca as recebe. Se você apagar o App, essas informações também serão apagadas.
+Suas metas, os registros de metas atingidas, as notas, as configurações de recompensas e o histórico de recompensas conquistadas, e as configurações do App são guardados no seu dispositivo. Para exibi-los no widget da Tela de Início, parte dessas informações, como a sua meta e os dias consecutivos em que você a atingiu, é compartilhada entre o App e o widget dentro do seu dispositivo. Essas informações são incluídas nos backups do dispositivo feitos pelo iOS (no seu iCloud ou no seu computador) e na transferência para um dispositivo novo. Quando “Sincronizar com o iCloud” está ativado, parte delas também é guardada no seu próprio iCloud (veja “Sincronização com o iCloud”). Em nenhum caso o controlador as recebe.
+
+<span id="icloud-sync"></span>
+
+## Sincronização com o iCloud
+
+Quando “Sincronizar com o iCloud” está ativado nas configurações do App e o seu dispositivo tem uma sessão iniciada no iCloud, o App guarda as informações a seguir no iCloud da sua própria Conta Apple (um espaço privado do CloudKit da Apple), para que fiquem iguais nos dispositivos com a mesma Conta Apple. Essa configuração vem ativada desde o início.
+
+- Suas metas, os registros de metas atingidas, as notas, o formato do carimbo, as configurações de recompensas (nome, quantidade necessária e progresso) e o histórico de recompensas conquistadas (inclusive se foram recebidas)
+- Para combinar os dispositivos: um ID do dispositivo e um ID do conjunto de registros gerados aleatoriamente, e o horário de cada alteração
+
+Os efeitos sonoros e a vibração, o horário do lembrete, o status de compra do Habit Stamps Premium, o histórico de pedidos de avaliação e configurações semelhantes ficam em cada dispositivo e não são guardados no iCloud.
+
+As informações guardadas no iCloud só podem ser lidas em dispositivos com sessão iniciada nessa Conta Apple. Nem o controlador nem o RevenueCat podem lê-las, e elas não passam pelos servidores do controlador. No iCloud, a Apple as trata de acordo com a [Política de Privacidade da Apple](https://www.apple.com/br/legal/privacy/).
+
+Para parar de sincronizar, desative “Sincronizar com o iCloud” nas configurações do App. As informações do seu dispositivo e as do iCloud não são apagadas. Para apagar as informações do iCloud, apague os dados do App pelo gerenciamento do armazenamento do iCloud nos Ajustes do seu iPhone ou iPad. Se a Conta Apple do seu dispositivo mudar, o App para de sincronizar e não envia nada para a nova conta.
 
 <span id="notifications"></span>
 
@@ -104,7 +119,8 @@ Se você não quiser que suas informações sejam transferidas: se você não co
 
 ## Retenção e exclusão
 
-- **Informações no seu dispositivo:** São apagadas quando você apaga o App. O controlador não as tem e, por isso, não pode apagá-las nem recuperá-las.
+- **Informações no seu dispositivo:** São apagadas do seu dispositivo quando você apaga o App. Permanecem nos backups do dispositivo feitos antes disso. O controlador não as tem e, por isso, não pode apagá-las nem recuperá-las.
+- **Informações da sincronização com o iCloud:** Permanecem no seu iCloud mesmo que você apague o App. Para saber como apagá-las, veja “Sincronização com o iCloud”. O controlador não as tem e, por isso, não pode apagá-las.
 - **Informações enviadas ao RevenueCat:** São guardadas pelo prazo indicado em “Transferências internacionais”. Para pedir a exclusão, envie um e-mail ao controlador. Como o App não exibe o seu ID de usuário, pediremos o número do pedido (Order ID) que está no e-mail de recibo de compra da App Store, localizaremos o seu registro a partir dessa compra e o apagaremos. A exclusão também remove o registro de compra guardado pelo RevenueCat, mas ele será criado novamente se você restaurar as compras. Se você não tiver comprado, talvez não seja possível excluir essas informações, pois não teremos como localizar o registro.
 - **E-mails que você nos envia:** São apagados um ano depois de concluirmos o atendimento. Se você pedir, apagaremos antes.
 
@@ -132,7 +148,7 @@ O App não exibe anúncios. Ele não usa o identificador de publicidade (IDFA). 
 
 ## Pedidos de avaliação e páginas externas
 
-O App pode exibir uma tela pedindo que você o avalie na App Store. Essa tela é exibida pelo iOS, e o App não recebe a sua avaliação. As páginas externas que o App abre (esta página e o contrato de licença da Apple, a partir da tela de compra, e a página de avaliações da App Store, a partir das configurações do App) seguem as políticas dos seus próprios sites. O App não coloca as suas informações nos endereços das páginas que abre.
+O App pode exibir uma tela pedindo que você o avalie na App Store. Essa tela é exibida pelo iOS, e o App não recebe a sua avaliação. As páginas externas que o App abre (esta página e o contrato de licença da Apple, a partir da tela de compra, e a página de avaliações da App Store, a página de suporte e esta página, a partir das configurações do App) seguem as políticas dos seus próprios sites. O App não coloca as suas informações nos endereços das páginas que abre.
 
 <span id="changes"></span>
 

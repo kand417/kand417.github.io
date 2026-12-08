@@ -2,8 +2,8 @@
 title: Assistance Habit Stamps
 description: Questions fréquentes sur Habit Stamps et comment nous contacter.
 lang: fr
-updated: 2026-12-07
-sourceUpdated: 2026-12-07
+updated: 2026-12-09
+sourceUpdated: 2026-12-09
 ---
 
 <span id="restore"></span>
@@ -30,7 +30,7 @@ Le widget affiche ce que vous enregistrez dans l’app. Quand vous enregistrez u
 
 ## Comment transférer mes entrées vers un nouvel iPhone ?
 
-Vos entrées, votre objectif et vos réglages de récompenses sont stockés uniquement sur votre iPhone. Ils ne sont pas stockés sur les serveurs du développeur. Pour les transférer, restaurez le nouvel iPhone à partir d’une sauvegarde iCloud ou d’une sauvegarde sur ordinateur, ou utilisez Démarrage rapide. Si vous supprimez l’app, vos entrées sont aussi supprimées et le développeur ne peut pas les récupérer. Si vous avez déjà acheté Habit Stamps Premium, vous pouvez l’utiliser sur le nouvel iPhone en touchant « Restaurer les achats ».
+Vos entrées, votre objectif et vos réglages de récompenses sont stockés sur votre iPhone. Ils ne sont pas stockés sur les serveurs du développeur. Lorsque « Synchroniser avec iCloud » est activé dans les réglages de l’app (il l’est dès le départ), ils sont aussi stockés dans votre propre iCloud et restent identiques sur les iPhone et iPad connectés au même Compte Apple. Pour les transférer vers un nouvel iPhone, connectez-vous à iCloud avec le même Compte Apple et installez l’app. Vos entrées arriveront alors depuis iCloud. Vous pouvez aussi restaurer le nouvel iPhone à partir d’une sauvegarde iCloud ou d’une sauvegarde sur ordinateur, ou utiliser Démarrage rapide. Si vous supprimez l’app, les entrées de votre iPhone sont supprimées et le développeur ne peut pas les récupérer. Les entrées stockées dans iCloud y restent et reviennent quand vous réinstallez l’app. Si vous avez déjà acheté Habit Stamps Premium, vous pouvez l’utiliser sur le nouvel iPhone en touchant « Restaurer les achats ».
 
 <span id="contact"></span>
 

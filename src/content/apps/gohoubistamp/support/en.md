@@ -2,8 +2,8 @@
 title: Habit Stamps Support
 description: Frequently asked questions about Habit Stamps and how to contact us.
 lang: en
-updated: 2026-12-07
-sourceUpdated: 2026-12-07
+updated: 2026-12-09
+sourceUpdated: 2026-12-09
 ---
 
 <span id="restore"></span>
@@ -30,7 +30,7 @@ The widget shows what you record in the app. When you record a day or change you
 
 ## How do I move my entries to a new iPhone?
 
-Your entries, goal, and reward settings are stored only on your iPhone. They aren’t stored on the developer’s servers. To move them, restore your new iPhone from an iCloud backup or a computer backup, or use Quick Start. If you delete the app, your entries are deleted too, and the developer can’t recover them. If you’ve already purchased Habit Stamps Premium, you can use it on your new iPhone by tapping “Restore purchases.”
+Your entries, goal, and reward settings are stored on your iPhone. They aren’t stored on the developer’s servers. When “Sync with iCloud” is on in the app’s settings (it’s on from the start), they’re also stored in your own iCloud and stay the same on iPhones and iPads signed in to the same Apple Account. To move them to a new iPhone, sign in to iCloud with the same Apple Account and install the app, and your entries will arrive from iCloud. You can also restore your new iPhone from an iCloud backup or a computer backup, or use Quick Start. If you delete the app, the entries on your iPhone are deleted, and the developer can’t recover them. Entries stored in iCloud stay there and come back when you reinstall the app. If you’ve already purchased Habit Stamps Premium, you can use it on your new iPhone by tapping “Restore purchases.”
 
 <span id="contact"></span>
 

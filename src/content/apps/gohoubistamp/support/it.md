@@ -2,8 +2,8 @@
 title: Assistenza Habit Stamps
 description: Domande frequenti su Habit Stamps e come contattarci.
 lang: it
-updated: 2026-12-07
-sourceUpdated: 2026-12-07
+updated: 2026-12-09
+sourceUpdated: 2026-12-09
 ---
 
 <span id="restore"></span>
@@ -30,7 +30,7 @@ Il widget mostra ciò che registra nell’app. Quando registra una giornata o ca
 
 ## Come trasferisco le mie registrazioni su un nuovo iPhone?
 
-Le registrazioni, l’obiettivo e le impostazioni delle ricompense sono salvati solo sul suo iPhone. Non sono salvati sui server dello sviluppatore. Per trasferirli, ripristini il nuovo iPhone da un backup di iCloud o del computer, oppure usi Inizia subito. Se elimina l’app, vengono eliminate anche le registrazioni e lo sviluppatore non può recuperarle. Se ha già acquistato Habit Stamps Premium, per usarlo sul nuovo iPhone tocchi « Ripristina acquisti ».
+Le registrazioni, l’obiettivo e le impostazioni delle ricompense sono salvati sul suo iPhone. Non sono salvati sui server dello sviluppatore. Quando « Sincronizza con iCloud » è attivo nelle impostazioni dell’app (lo è fin dall’inizio), sono salvati anche nel suo iCloud e restano uguali sugli iPhone e iPad con lo stesso Apple Account. Per trasferirli su un nuovo iPhone, acceda a iCloud con lo stesso Apple Account e installi l’app. Le registrazioni arriveranno da iCloud. Può anche ripristinare il nuovo iPhone da un backup di iCloud o del computer, oppure usare Inizia subito. Se elimina l’app, le registrazioni sul suo iPhone vengono eliminate e lo sviluppatore non può recuperarle. Le registrazioni salvate in iCloud restano lì e tornano quando reinstalla l’app. Se ha già acquistato Habit Stamps Premium, per usarlo sul nuovo iPhone tocchi « Ripristina acquisti ».
 
 <span id="contact"></span>
 

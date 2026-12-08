@@ -2,8 +2,8 @@
 title: Habit Stamps Privacy Policy
 description: What information Habit Stamps handles, how it is used, where it is sent, how long it is kept, and your rights.
 lang: en
-updated: 2026-12-07
-sourceUpdated: 2026-12-07
+updated: 2026-12-09
+sourceUpdated: 2026-12-09
 ---
 
 This policy explains what information the app "Habit Stamps" (the "App") handles and how it is used. The App has no account registration. It also contains no advertising or usage analytics tools. The operator and contact details are at the end of this page.
@@ -12,7 +12,22 @@ This policy explains what information the app "Habit Stamps" (the "App") handles
 
 ## Information stored on your device
 
-Your goals, records of goals achieved, notes, reward settings and records of rewards earned, and the App's settings are stored on your device. To show them in the Home Screen widget, some of this information, such as your goal and the number of consecutive days you met it, is shared between the App and the widget on your device. This information is never sent off your device, and the operator never receives it. Deleting the App also deletes this information.
+Your goals, records of goals achieved, notes, reward settings and records of rewards earned, and the App's settings are stored on your device. To show them in the Home Screen widget, some of this information, such as your goal and the number of consecutive days you met it, is shared between the App and the widget on your device. This information is included in the device backups that iOS makes (to your iCloud or your computer) and when you move to a new device. When "Sync with iCloud" is on, part of it is also stored in your own iCloud (see "iCloud sync"). In every case, the operator never receives it.
+
+<span id="icloud-sync"></span>
+
+## iCloud sync
+
+When "Sync with iCloud" is on in the App's settings and your device is signed in to iCloud, the App stores the following information in the iCloud of your own Apple Account (a private storage area of Apple's CloudKit), so that it stays the same on devices signed in to the same Apple Account. This setting is on from the start.
+
+- Your goals, records of goals achieved, notes, stamp style, reward settings (name, number of stamps needed, and progress), and records of rewards earned (including whether each was received)
+- To match devices: a randomly generated device ID and record set ID, and the time of each change
+
+Sound effects and vibration, the reminder time, your Habit Stamps Premium purchase status, records of rating requests, and similar settings are kept on each device and are not stored in iCloud.
+
+Information stored in iCloud can be read only from devices signed in to that Apple Account. The operator and RevenueCat cannot read it, and it does not pass through the operator's servers. In iCloud, Apple handles it under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+
+To stop syncing, turn off "Sync with iCloud" in the App's settings. Neither the information on your device nor the information in iCloud is deleted. To delete the information in iCloud, delete the App's data from iCloud storage management in the Settings app on your iPhone or iPad. If the Apple Account on your device changes, the App stops syncing and sends nothing to the new account.
 
 <span id="notifications"></span>
 
@@ -104,7 +119,8 @@ If you do not want your information transferred: if you have not purchased and h
 
 ## Retention and deletion
 
-- **Information on your device:** Deleted when you delete the App. The operator does not have it, so the operator cannot delete or recover it.
+- **Information on your device:** Deleted from your device when you delete the App. It remains in any device backups made before then. The operator does not have it, so the operator cannot delete or recover it.
+- **iCloud sync information:** Remains in your iCloud even if you delete the App. See "iCloud sync" for how to delete it. The operator does not have it, so the operator cannot delete it.
 - **Information sent to RevenueCat:** Kept for the period stated in "International transfers." To request deletion, email the operator. Because the App does not show your user ID, we will ask for the order number (Order ID) in the purchase receipt email from the App Store, find your record from that purchase, and delete it. Deleting it also removes the purchase record held by RevenueCat, but restoring purchases will create it again. If you have not made a purchase, we may be unable to delete it because there is nothing to identify it by.
 - **Emails you send us:** Deleted one year after we finish handling your inquiry. If you ask, we will delete them sooner.
 
@@ -132,7 +148,7 @@ The App does not show ads. It does not use the advertising identifier (IDFA). In
 
 ## Rating requests and external pages
 
-The App may show a screen asking you to rate it on the App Store. iOS shows this screen, and the App does not receive your rating. External pages that the App opens (this page and Apple's license agreement from the purchase screen, and the App Store review page from Settings) are governed by their own sites' policies. The App does not put your information in the addresses of the pages it opens.
+The App may show a screen asking you to rate it on the App Store. iOS shows this screen, and the App does not receive your rating. External pages that the App opens (this page and Apple's license agreement from the purchase screen, and the App Store review page, the support page, and this page from Settings) are governed by their own sites' policies. The App does not put your information in the addresses of the pages it opens.
 
 <span id="changes"></span>
 

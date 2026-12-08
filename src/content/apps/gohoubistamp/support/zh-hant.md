@@ -2,8 +2,8 @@
 title: Habit Stamps 支援
 description: Habit Stamps 的常見問題與聯絡方式。
 lang: zh-hant
-updated: 2026-12-07
-sourceUpdated: 2026-12-07
+updated: 2026-12-09
+sourceUpdated: 2026-12-09
 ---
 
 <span id="restore"></span>
@@ -30,7 +30,7 @@ sourceUpdated: 2026-12-07
 
 ## 如何把記錄轉移到新 iPhone？
 
-記錄、目標和獎勵設定只儲存在您的 iPhone 中，不會儲存在開發者的伺服器上。轉移時，請從 iCloud 備份或電腦備份回復新 iPhone，或使用「快速開始」。刪除 App 後，記錄也會被刪除，開發者無法還原。若要在新 iPhone 上使用您已購買的 Habit Stamps Premium，請點一下「回復購買項目」。
+記錄、目標和獎勵設定儲存在您的 iPhone 中，不會儲存在開發者的伺服器上。在 App 的設定中開啟「透過 iCloud 同步」時（預設為開啟），這些資訊也會儲存在您自己的 iCloud 中，並在登入同一個 Apple帳號的 iPhone 和 iPad 之間保持相同。轉移到新 iPhone 時，請用同一個 Apple帳號登入 iCloud 並安裝 App，記錄會從 iCloud 同步過來。也可以從 iCloud 備份或電腦備份回復新 iPhone，或使用「快速開始」。刪除 App 後，iPhone 中的記錄會被刪除，開發者無法還原。儲存在 iCloud 中的記錄會保留，重新安裝 App 後即可回復。若要在新 iPhone 上使用您已購買的 Habit Stamps Premium，請點一下「回復購買項目」。
 
 <span id="contact"></span>
 
