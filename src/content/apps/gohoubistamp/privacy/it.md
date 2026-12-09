@@ -2,8 +2,8 @@
 title: Informativa sulla privacy di Habit Stamps
 description: Quali informazioni tratta Habit Stamps, come vengono usate, a chi vengono inviate, per quanto tempo vengono conservate e quali sono i Suoi diritti.
 lang: it
-updated: 2026-12-09
-sourceUpdated: 2026-12-09
+updated: 2026-12-10
+sourceUpdated: 2026-12-10
 ---
 
 Questa informativa spiega quali informazioni tratta l’app « Habit Stamps » (l’« App ») e come vengono usate. L’App non prevede la creazione di un account. Non contiene nemmeno strumenti di pubblicità o di analisi dell’utilizzo. Il titolare del trattamento e i suoi recapiti sono indicati alla fine di questa pagina.
@@ -27,7 +27,7 @@ Gli effetti sonori e la vibrazione, l’orario del promemoria, lo stato di acqui
 
 Le informazioni salvate in iCloud possono essere lette solo dai dispositivi che hanno eseguito l’accesso con quell’Apple Account. Né il titolare del trattamento né RevenueCat possono leggerle, e non passano dai server del titolare del trattamento. In iCloud, Apple le tratta secondo l’[Informativa sulla privacy di Apple](https://www.apple.com/it/legal/privacy/).
 
-Per interrompere la sincronizzazione, disattivi « Sincronizza con iCloud » nelle impostazioni dell’App. Né le informazioni sul Suo dispositivo né quelle in iCloud vengono cancellate. Per cancellare le informazioni in iCloud, elimini i dati dell’App dalla gestione dello spazio di iCloud nelle Impostazioni del Suo iPhone o iPad. Le informazioni sul Suo dispositivo e le copie nei backup del dispositivo restano, e la sincronizzazione viene disattivata. Se la riattiva, la sincronizzazione ricomincia dalle informazioni sul Suo dispositivo. Se l’Apple Account del Suo dispositivo cambia, l’App interrompe la sincronizzazione e non invia nulla al nuovo account finché non la riattiva.
+Per interrompere la sincronizzazione, disattivi « Sincronizza con iCloud » nelle impostazioni dell’App. Né le informazioni sul Suo dispositivo né quelle in iCloud vengono cancellate. Per cancellare le informazioni sincronizzate con iCloud, elimini i dati dell’App dalla gestione dello spazio di iCloud nelle Impostazioni del Suo iPhone o iPad. Le informazioni sul Suo dispositivo e le copie nei backup del dispositivo restano, e la sincronizzazione viene disattivata. Se la riattiva, la sincronizzazione ricomincia dalle informazioni sul Suo dispositivo. Se l’Apple Account del Suo dispositivo cambia, l’App interrompe la sincronizzazione e non invia nulla al nuovo account finché non la riattiva.
 
 <span id="notifications"></span>
 

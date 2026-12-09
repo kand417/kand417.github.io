@@ -2,8 +2,8 @@
 title: Política de Privacidade do Habit Stamps
 description: Quais informações o Habit Stamps trata, como são usadas, para onde são enviadas, por quanto tempo são guardadas e quais são os seus direitos.
 lang: pt-br
-updated: 2026-12-09
-sourceUpdated: 2026-12-09
+updated: 2026-12-10
+sourceUpdated: 2026-12-10
 ---
 
 Esta política explica quais informações o app “Habit Stamps” (o “App”) trata e como elas são usadas. O App não oferece cadastro de conta. Ele também não contém ferramentas de publicidade nem de análise de uso. O controlador e os dados de contato estão no final desta página.
@@ -27,7 +27,7 @@ Os efeitos sonoros e a vibração, o horário do lembrete, o status de compra do
 
 As informações guardadas no iCloud só podem ser lidas em dispositivos com sessão iniciada nessa Conta Apple. Nem o controlador nem o RevenueCat podem lê-las, e elas não passam pelos servidores do controlador. No iCloud, a Apple as trata de acordo com a [Política de Privacidade da Apple](https://www.apple.com/br/legal/privacy/).
 
-Para parar de sincronizar, desative “Sincronizar com o iCloud” nas configurações do App. As informações do seu dispositivo e as do iCloud não são apagadas. Para apagar as informações do iCloud, apague os dados do App pelo gerenciamento do armazenamento do iCloud nos Ajustes do seu iPhone ou iPad. As informações do seu dispositivo e as cópias nos backups do dispositivo continuam lá, e a sincronização é desativada. Se você ativá-la de novo, a sincronização recomeça a partir das informações do seu dispositivo. Se a Conta Apple do seu dispositivo mudar, o App para de sincronizar e não envia nada para a nova conta até que você ative a sincronização de novo.
+Para parar de sincronizar, desative “Sincronizar com o iCloud” nas configurações do App. As informações do seu dispositivo e as do iCloud não são apagadas. Para apagar as informações sincronizadas com o iCloud, apague os dados do App pelo gerenciamento do armazenamento do iCloud nos Ajustes do seu iPhone ou iPad. As informações do seu dispositivo e as cópias nos backups do dispositivo continuam lá, e a sincronização é desativada. Se você ativá-la de novo, a sincronização recomeça a partir das informações do seu dispositivo. Se a Conta Apple do seu dispositivo mudar, o App para de sincronizar e não envia nada para a nova conta até que você ative a sincronização de novo.
 
 <span id="notifications"></span>
 

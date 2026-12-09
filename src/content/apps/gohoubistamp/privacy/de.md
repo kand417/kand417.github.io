@@ -2,8 +2,8 @@
 title: Datenschutzerklärung von Habit Stamps
 description: Welche Informationen Habit Stamps verarbeitet, wie sie verwendet werden, wohin sie gesendet werden, wie lange sie gespeichert werden und welche Rechte Sie haben.
 lang: de
-updated: 2026-12-09
-sourceUpdated: 2026-12-09
+updated: 2026-12-10
+sourceUpdated: 2026-12-10
 ---
 
 Diese Erklärung beschreibt, welche Informationen die App „Habit Stamps“ (die „App“) verarbeitet und wie sie verwendet werden. Die App bietet keine Kontoregistrierung an. Sie enthält auch keine Werkzeuge für Werbung oder Nutzungsanalyse. Der Verantwortliche und seine Kontaktdaten stehen am Ende dieser Seite.
@@ -27,7 +27,7 @@ Toneffekte und Vibration, die Uhrzeit der Erinnerung, Ihr Kaufstatus für Habit 
 
 In iCloud gespeicherte Informationen können nur von Geräten gelesen werden, die mit diesem Apple Account angemeldet sind. Weder der Verantwortliche noch RevenueCat können sie lesen, und sie laufen nicht über Server des Verantwortlichen. In iCloud verarbeitet Apple sie gemäß der [Datenschutzrichtlinie von Apple](https://www.apple.com/de/legal/privacy/).
 
-Um die Synchronisierung zu beenden, schalten Sie „Mit iCloud synchronisieren“ in den Einstellungen der App aus. Weder die Informationen auf Ihrem Gerät noch die in iCloud werden dabei gelöscht. Um die Informationen in iCloud zu löschen, löschen Sie die Daten der App über die Verwaltung des iCloud-Speichers in den Einstellungen Ihres iPhone oder iPad. Die Informationen auf Ihrem Gerät und die Kopien in Gerätebackups bleiben erhalten, und die Synchronisierung wird ausgeschaltet. Wenn Sie sie wieder einschalten, beginnt die Synchronisierung neu mit den Informationen auf Ihrem Gerät. Wenn sich der Apple Account auf Ihrem Gerät ändert, beendet die App die Synchronisierung und sendet nichts an den neuen Account, bis Sie die Synchronisierung wieder einschalten.
+Um die Synchronisierung zu beenden, schalten Sie „Mit iCloud synchronisieren“ in den Einstellungen der App aus. Weder die Informationen auf Ihrem Gerät noch die in iCloud werden dabei gelöscht. Um die mit iCloud synchronisierten Informationen zu löschen, löschen Sie die Daten der App über die Verwaltung des iCloud-Speichers in den Einstellungen Ihres iPhone oder iPad. Die Informationen auf Ihrem Gerät und die Kopien in Gerätebackups bleiben erhalten, und die Synchronisierung wird ausgeschaltet. Wenn Sie sie wieder einschalten, beginnt die Synchronisierung neu mit den Informationen auf Ihrem Gerät. Wenn sich der Apple Account auf Ihrem Gerät ändert, beendet die App die Synchronisierung und sendet nichts an den neuen Account, bis Sie die Synchronisierung wieder einschalten.
 
 <span id="notifications"></span>
 

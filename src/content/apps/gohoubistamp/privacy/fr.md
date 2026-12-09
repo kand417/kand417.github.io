@@ -2,8 +2,8 @@
 title: Politique de confidentialité de Habit Stamps
 description: Les informations traitées par Habit Stamps, leur utilisation, leurs destinataires, leur durée de conservation et vos droits.
 lang: fr
-updated: 2026-12-09
-sourceUpdated: 2026-12-09
+updated: 2026-12-10
+sourceUpdated: 2026-12-10
 ---
 
 Cette politique explique quelles informations l’app « Habit Stamps » (l’« App ») traite et comment elles sont utilisées. L’App ne propose pas de création de compte. Elle ne contient pas non plus d’outils de publicité ni d’analyse d’utilisation. Le responsable du traitement et ses coordonnées figurent à la fin de cette page.
@@ -27,7 +27,7 @@ Les effets sonores et la vibration, l’heure du rappel, l’état d’achat de 
 
 Les informations enregistrées dans iCloud ne peuvent être lues que depuis les appareils connectés à ce Compte Apple. Ni le responsable du traitement ni RevenueCat ne peuvent les lire, et elles ne passent pas par les serveurs du responsable du traitement. Dans iCloud, Apple les traite conformément à la [Politique de confidentialité d’Apple](https://www.apple.com/fr/legal/privacy/).
 
-Pour arrêter la synchronisation, désactivez « Synchroniser avec iCloud » dans les réglages de l’App. Ni les informations de votre appareil ni celles d’iCloud ne sont supprimées. Pour supprimer les informations d’iCloud, supprimez les données de l’App depuis la gestion du stockage iCloud dans les Réglages de votre iPhone ou iPad. Les informations de votre appareil et leurs copies dans les sauvegardes de l’appareil sont conservées, et la synchronisation est désactivée. Si vous la réactivez, elle recommence à partir des informations de votre appareil. Si le Compte Apple de votre appareil change, l’App arrête la synchronisation et n’envoie rien au nouveau compte tant que vous ne l’avez pas réactivée.
+Pour arrêter la synchronisation, désactivez « Synchroniser avec iCloud » dans les réglages de l’App. Ni les informations de votre appareil ni celles d’iCloud ne sont supprimées. Pour supprimer les informations synchronisées avec iCloud, supprimez les données de l’App depuis la gestion du stockage iCloud dans les Réglages de votre iPhone ou iPad. Les informations de votre appareil et leurs copies dans les sauvegardes de l’appareil sont conservées, et la synchronisation est désactivée. Si vous la réactivez, elle recommence à partir des informations de votre appareil. Si le Compte Apple de votre appareil change, l’App arrête la synchronisation et n’envoie rien au nouveau compte tant que vous ne l’avez pas réactivée.
 
 <span id="notifications"></span>
 

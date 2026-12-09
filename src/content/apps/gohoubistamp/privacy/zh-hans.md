@@ -2,8 +2,8 @@
 title: Habit Stamps 隐私政策
 description: 说明 Habit Stamps 处理哪些信息、如何使用、发送到哪里、保存多久，以及您的权利。
 lang: zh-hans
-updated: 2026-12-09
-sourceUpdated: 2026-12-09
+updated: 2026-12-10
+sourceUpdated: 2026-12-10
 ---
 
 本政策说明 App“Habit Stamps”（以下称“本 App”）处理哪些信息以及如何使用这些信息。本 App 不提供账户注册功能，也不包含广告或使用情况分析工具。运营者及联系方式见本页末尾。
@@ -27,7 +27,7 @@ sourceUpdated: 2026-12-09
 
 保存在 iCloud 中的信息只能从登录该 Apple账户的设备读取。运营者和 RevenueCat 都无法读取，这些信息也不会经过运营者的服务器。在 iCloud 中，Apple 按照 [Apple 隐私政策](https://www.apple.com.cn/legal/privacy/)处理这些信息。
 
-如需停止同步，请在本 App 的设置中关闭“通过 iCloud 同步”。设备上和 iCloud 中的信息都不会被删除。如需删除 iCloud 中的信息，请在 iPhone 或 iPad 的“设置”中通过 iCloud 储存空间管理删除本 App 的数据。此时设备上的信息以及设备备份中的副本会保留，同步会关闭。重新开启后，会以设备上的信息重新开始同步。设备的 Apple账户更改时，本 App 会停止同步，在您重新开启同步之前，不会向新账户发送任何信息。
+如需停止同步，请在本 App 的设置中关闭“通过 iCloud 同步”。设备上和 iCloud 中的信息都不会被删除。如需删除已同步到 iCloud 的信息，请在 iPhone 或 iPad 的“设置”中通过 iCloud 储存空间管理删除本 App 的数据。此时设备上的信息以及设备备份中的副本会保留，同步会关闭。重新开启后，会以设备上的信息重新开始同步。设备的 Apple账户更改时，本 App 会停止同步，在您重新开启同步之前，不会向新账户发送任何信息。
 
 <span id="notifications"></span>
 

@@ -2,8 +2,8 @@
 title: Política de privacidad de Habit Stamps
 description: Qué información trata Habit Stamps, cómo se usa, a dónde se envía, cuánto tiempo se conserva y cuáles son sus derechos.
 lang: es
-updated: 2026-12-09
-sourceUpdated: 2026-12-09
+updated: 2026-12-10
+sourceUpdated: 2026-12-10
 ---
 
 Esta política explica qué información trata la app “Habit Stamps” (la “App”) y cómo se usa. La App no tiene registro de cuentas. Tampoco incluye herramientas de publicidad ni de análisis de uso. El responsable y sus datos de contacto figuran al final de esta página.
@@ -27,7 +27,7 @@ Los efectos de sonido y la vibración, la hora del recordatorio, el estado de co
 
 La información guardada en iCloud solo se puede leer desde dispositivos con una sesión iniciada en esa Cuenta de Apple. Ni el responsable ni RevenueCat pueden leerla, y no pasa por los servidores del responsable. En iCloud, Apple la trata según la [Política de privacidad de Apple](https://www.apple.com/la/legal/privacy/).
 
-Para dejar de sincronizar, desactive “Sincronizar con iCloud” en la configuración de la App. No se elimina la información de su dispositivo ni la de iCloud. Para eliminar la información de iCloud, elimine los datos de la App desde la administración del almacenamiento de iCloud en la configuración de su iPhone o iPad. La información de su dispositivo y las copias incluidas en las copias de seguridad del dispositivo se conservan, y la sincronización se desactiva. Si vuelve a activarla, la sincronización empieza de nuevo a partir de la información de su dispositivo. Si cambia la Cuenta de Apple de su dispositivo, la App deja de sincronizar y no envía nada a la cuenta nueva hasta que vuelva a activar la sincronización.
+Para dejar de sincronizar, desactive “Sincronizar con iCloud” en la configuración de la App. No se elimina la información de su dispositivo ni la de iCloud. Para eliminar la información sincronizada con iCloud, elimine los datos de la App desde la administración del almacenamiento de iCloud en la configuración de su iPhone o iPad. La información de su dispositivo y la incluida en las copias de seguridad del dispositivo se conservan, y la sincronización se desactiva. Si vuelve a activarla, la sincronización empieza de nuevo a partir de la información de su dispositivo. Si cambia la Cuenta de Apple de su dispositivo, la App deja de sincronizar y no envía nada a la cuenta nueva hasta que vuelva a activar la sincronización.
 
 <span id="notifications"></span>
 
