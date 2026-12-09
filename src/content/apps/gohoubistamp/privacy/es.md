@@ -29,6 +29,18 @@ La información guardada en iCloud solo se puede leer desde dispositivos con una
 
 Para dejar de sincronizar, desactive “Sincronizar con iCloud” en la configuración de la App. No se elimina la información de su dispositivo ni la de iCloud. Para eliminar la información sincronizada con iCloud, elimine los datos de la App desde la administración del almacenamiento de iCloud en la configuración de su iPhone o iPad. La información de su dispositivo y la incluida en las copias de seguridad del dispositivo se conservan, y la sincronización se desactiva. Si vuelve a activarla, la sincronización empieza de nuevo a partir de la información de su dispositivo. Si cambia la Cuenta de Apple de su dispositivo, la App deja de sincronizar y no envía nada a la cuenta nueva hasta que vuelva a activar la sincronización.
 
+<span id="age-assurance"></span>
+
+## Verificación de edad
+
+Cuando las leyes de su lugar de residencia lo exigen, la App usa las herramientas de Apple para hacer lo siguiente. Apple decide a quién se aplica, según su ubicación y la configuración de su cuenta, y la App lo hace solo con esas personas.
+
+- **Rango de edad:** A través de Apple, la App le pide que comparta si tiene 18 años o más (o la categoría de edad que exija la ley local). La App usa el rango de edad que recibe solo para cumplir la ley en ese momento, y no lo guarda ni lo envía.
+- **Consentimiento de un padre, madre o tutor:** Si la ley exige el consentimiento de un padre, madre o tutor, no podrá usar la sincronización con iCloud hasta que lo apruebe. Mientras tanto, sus registros se guardan solo en este dispositivo. Cuando lo solicite desde la configuración, Apple entregará una descripción del cambio, redactada por la App, al padre, madre o tutor de su grupo de En familia.
+- **Aviso para adultos:** Cuando la ley lo exige, la App muestra una vez el aviso de Apple sobre la sincronización con iCloud.
+
+La App registra en su dispositivo solo que ya hizo la solicitud y los nombres de los cambios aprobados o confirmados. No registra su edad ni información sobre su padre, madre o tutor. Este registro no se incluye en las copias de seguridad del dispositivo y se elimina al eliminar la App. El responsable no recibe ninguna de esta información.
+
 <span id="notifications"></span>
 
 ## Notificaciones

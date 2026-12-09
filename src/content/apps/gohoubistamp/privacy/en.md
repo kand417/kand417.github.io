@@ -29,6 +29,18 @@ Information stored in iCloud can be read only from devices signed in to that App
 
 To stop syncing, turn off "Sync with iCloud" in the App's settings. Neither the information on your device nor the information in iCloud is deleted. To delete the information synced to iCloud, delete the App's data from iCloud storage management in the Settings app on your iPhone or iPad. The information on your device and any copies in device backups stay, and syncing is turned off. If you turn it back on, syncing starts over from the information on your device. If the Apple Account on your device changes, the App stops syncing and sends nothing to the new account until you turn syncing back on.
 
+<span id="age-assurance"></span>
+
+## Age assurance
+
+When the laws where you live require it, the App uses Apple's tools to do the following. Apple decides who is covered, based on your location and account settings, and the App does this only for those people.
+
+- **Age range:** Through Apple, the App asks you to share whether you are 18 or older (or the age category your local law requires). The App uses the age range it receives only to comply with the law at that moment, and does not store or send it.
+- **A parent's consent:** If the law requires a parent's consent, you can't use iCloud sync until a parent or guardian approves it. Until then, your records are stored only on this device. When you ask from the settings, Apple delivers a description of the change, written by the App, to the parent or guardian in your Family Sharing group.
+- **A notice for adults:** When the law requires it, the App shows Apple's notice about iCloud sync once.
+
+The App records on your device only that it has asked, and the names of the changes that were approved or acknowledged. It does not record your age or any information about your parent or guardian. This record is not included in device backups and is deleted when you delete the App. The operator does not receive any of this information.
+
 <span id="notifications"></span>
 
 ## Notifications

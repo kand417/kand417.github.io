@@ -29,6 +29,18 @@ Les informations enregistrées dans iCloud ne peuvent être lues que depuis les 
 
 Pour arrêter la synchronisation, désactivez « Synchroniser avec iCloud » dans les réglages de l’App. Ni les informations de votre appareil ni celles d’iCloud ne sont supprimées. Pour supprimer les informations synchronisées avec iCloud, supprimez les données de l’App depuis la gestion du stockage iCloud dans les Réglages de votre iPhone ou iPad. Les informations de votre appareil et leurs copies dans les sauvegardes de l’appareil sont conservées, et la synchronisation est désactivée. Si vous la réactivez, elle recommence à partir des informations de votre appareil. Si le Compte Apple de votre appareil change, l’App arrête la synchronisation et n’envoie rien au nouveau compte tant que vous ne l’avez pas réactivée.
 
+<span id="age-assurance"></span>
+
+## Vérification de l’âge
+
+Lorsque les lois de votre lieu de résidence l’exigent, l’App utilise les outils d’Apple pour faire ce qui suit. Apple détermine les personnes concernées, en fonction de votre localisation et des réglages de votre compte, et l’App ne le fait que pour ces personnes.
+
+- **Tranche d’âge :** Par l’intermédiaire d’Apple, l’App vous demande de partager si vous avez 18 ans ou plus (ou la catégorie d’âge exigée par la loi locale). L’App utilise la tranche d’âge reçue uniquement pour respecter la loi à ce moment-là, et ne l’enregistre ni ne l’envoie.
+- **Consentement d’un parent :** Si la loi exige le consentement d’un parent, vous ne pouvez pas utiliser la synchronisation iCloud tant qu’un parent ou un tuteur ne l’a pas approuvée. En attendant, vos entrées sont enregistrées uniquement sur cet appareil. Lorsque vous en faites la demande depuis les réglages, Apple transmet une description du changement, rédigée par l’App, au parent ou au tuteur de votre groupe Partage familial.
+- **Avis pour les adultes :** Lorsque la loi l’exige, l’App affiche une fois l’avis d’Apple concernant la synchronisation iCloud.
+
+L’App enregistre sur votre appareil uniquement le fait qu’elle a fait la demande et les noms des changements approuvés ou confirmés. Elle n’enregistre ni votre âge ni aucune information sur votre parent ou tuteur. Cet enregistrement n’est pas inclus dans les sauvegardes de l’appareil et est supprimé lorsque vous supprimez l’App. Le responsable du traitement ne reçoit aucune de ces informations.
+
 <span id="notifications"></span>
 
 ## Notifications

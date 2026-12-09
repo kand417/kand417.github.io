@@ -29,6 +29,18 @@ In iCloud gespeicherte Informationen können nur von Geräten gelesen werden, di
 
 Um die Synchronisierung zu beenden, schalten Sie „Mit iCloud synchronisieren“ in den Einstellungen der App aus. Weder die Informationen auf Ihrem Gerät noch die in iCloud werden dabei gelöscht. Um die mit iCloud synchronisierten Informationen zu löschen, löschen Sie die Daten der App über die Verwaltung des iCloud-Speichers in den Einstellungen Ihres iPhone oder iPad. Die Informationen auf Ihrem Gerät und die Kopien in Gerätebackups bleiben erhalten, und die Synchronisierung wird ausgeschaltet. Wenn Sie sie wieder einschalten, beginnt die Synchronisierung neu mit den Informationen auf Ihrem Gerät. Wenn sich der Apple Account auf Ihrem Gerät ändert, beendet die App die Synchronisierung und sendet nichts an den neuen Account, bis Sie die Synchronisierung wieder einschalten.
 
+<span id="age-assurance"></span>
+
+## Altersüberprüfung
+
+Wenn die Gesetze an Ihrem Wohnort es verlangen, nutzt die App die Werkzeuge von Apple für Folgendes. Apple entscheidet anhand Ihres Standorts und Ihrer Accounteinstellungen, wer betroffen ist, und die App tut dies nur für diese Personen.
+
+- **Altersbereich:** Über Apple bittet die App Sie, mitzuteilen, ob Sie 18 Jahre oder älter sind (oder die Altersgruppe, die das örtliche Gesetz verlangt). Die App verwendet den erhaltenen Altersbereich nur in diesem Moment zur Einhaltung des Gesetzes und speichert oder sendet ihn nicht.
+- **Zustimmung eines Elternteils:** Wenn das Gesetz die Zustimmung eines Elternteils verlangt, können Sie die iCloud-Synchronisierung erst nutzen, wenn ein Elternteil oder Erziehungsberechtigter sie erlaubt. Bis dahin werden Ihre Einträge nur auf diesem Gerät gespeichert. Wenn Sie in den Einstellungen darum bitten, übermittelt Apple eine von der App verfasste Beschreibung der Änderung an den Elternteil oder Erziehungsberechtigten in Ihrer Familienfreigabe.
+- **Hinweis für Erwachsene:** Wenn das Gesetz es verlangt, zeigt die App einmal den Hinweis von Apple zur iCloud-Synchronisierung.
+
+Die App speichert auf Ihrem Gerät nur, dass sie gefragt hat, und die Namen der Änderungen, die erlaubt oder bestätigt wurden. Sie speichert weder Ihr Alter noch Informationen über Ihren Elternteil oder Erziehungsberechtigten. Diese Aufzeichnung ist nicht in Gerätebackups enthalten und wird gelöscht, wenn Sie die App löschen. Der Verantwortliche erhält keine dieser Informationen.
+
 <span id="notifications"></span>
 
 ## Mitteilungen

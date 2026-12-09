@@ -29,6 +29,18 @@ Le informazioni salvate in iCloud possono essere lette solo dai dispositivi che 
 
 Per interrompere la sincronizzazione, disattivi « Sincronizza con iCloud » nelle impostazioni dell’App. Né le informazioni sul Suo dispositivo né quelle in iCloud vengono cancellate. Per cancellare le informazioni sincronizzate con iCloud, elimini i dati dell’App dalla gestione dello spazio di iCloud nelle Impostazioni del Suo iPhone o iPad. Le informazioni sul Suo dispositivo e le copie nei backup del dispositivo restano, e la sincronizzazione viene disattivata. Se la riattiva, la sincronizzazione ricomincia dalle informazioni sul Suo dispositivo. Se l’Apple Account del Suo dispositivo cambia, l’App interrompe la sincronizzazione e non invia nulla al nuovo account finché non la riattiva.
 
+<span id="age-assurance"></span>
+
+## Verifica dell’età
+
+Quando le leggi del luogo in cui vive lo richiedono, l’App usa gli strumenti di Apple per fare quanto segue. Apple decide a chi si applica, in base alla Sua posizione e alle impostazioni del Suo account, e l’App lo fa solo per queste persone.
+
+- **Fascia d’età:** Tramite Apple, l’App Le chiede di condividere se ha 18 anni o più (o la fascia d’età richiesta dalla legge locale). L’App usa la fascia d’età ricevuta solo per rispettare la legge in quel momento e non la salva né la invia.
+- **Consenso di un genitore:** Se la legge richiede il consenso di un genitore, non potrà usare la sincronizzazione con iCloud finché un genitore o tutore non la approva. Fino ad allora, le Sue registrazioni vengono salvate solo su questo dispositivo. Quando lo chiede dalle impostazioni, Apple consegna una descrizione della modifica, scritta dall’App, al genitore o tutore del Suo gruppo In famiglia.
+- **Avviso per gli adulti:** Quando la legge lo richiede, l’App mostra una volta l’avviso di Apple sulla sincronizzazione con iCloud.
+
+L’App registra sul Suo dispositivo solo il fatto di aver fatto la richiesta e i nomi delle modifiche approvate o confermate. Non registra la Sua età né informazioni sul Suo genitore o tutore. Questa registrazione non è inclusa nei backup del dispositivo e viene eliminata quando elimina l’App. Il titolare del trattamento non riceve nessuna di queste informazioni.
+
 <span id="notifications"></span>
 
 ## Notifiche

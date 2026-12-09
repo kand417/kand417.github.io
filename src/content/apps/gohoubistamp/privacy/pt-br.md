@@ -29,6 +29,18 @@ As informações guardadas no iCloud só podem ser lidas em dispositivos com ses
 
 Para parar de sincronizar, desative “Sincronizar com o iCloud” nas configurações do App. As informações do seu dispositivo e as do iCloud não são apagadas. Para apagar as informações sincronizadas com o iCloud, apague os dados do App pelo gerenciamento do armazenamento do iCloud nos Ajustes do seu iPhone ou iPad. As informações do seu dispositivo e as cópias nos backups do dispositivo continuam lá, e a sincronização é desativada. Se você ativá-la de novo, a sincronização recomeça a partir das informações do seu dispositivo. Se a Conta Apple do seu dispositivo mudar, o App para de sincronizar e não envia nada para a nova conta até que você ative a sincronização de novo.
 
+<span id="age-assurance"></span>
+
+## Verificação de idade
+
+Quando as leis do lugar onde você mora exigem, o App usa as ferramentas da Apple para fazer o seguinte. A Apple decide a quem isso se aplica, com base na sua localização e nas configurações da sua conta, e o App faz isso só com essas pessoas.
+
+- **Faixa etária:** Por meio da Apple, o App pede que você compartilhe se tem 18 anos ou mais (ou a faixa etária que a lei local exigir). O App usa a faixa etária recebida só para cumprir a lei naquele momento e não a guarda nem a envia.
+- **Consentimento de um responsável:** Se a lei exigir o consentimento de um responsável, você não poderá usar a sincronização com o iCloud até que um responsável aprove. Até lá, os seus registros ficam salvos só neste dispositivo. Quando você pedir pelas configurações, a Apple entregará uma descrição da mudança, escrita pelo App, ao responsável do seu grupo de Compartilhamento Familiar.
+- **Aviso para adultos:** Quando a lei exigir, o App mostra uma vez o aviso da Apple sobre a sincronização com o iCloud.
+
+O App registra no seu dispositivo apenas que já fez o pedido e os nomes das mudanças aprovadas ou confirmadas. Ele não registra a sua idade nem informações sobre o seu responsável. Esse registro não é incluído nos backups do dispositivo e é apagado quando você apaga o App. O controlador não recebe nenhuma dessas informações.
+
 <span id="notifications"></span>
 
 ## Notificações
