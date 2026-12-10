@@ -2,8 +2,8 @@
 title: Política de Privacidade do Habit Stamps
 description: Quais informações o Habit Stamps trata, como são usadas, para onde são enviadas, por quanto tempo são guardadas e quais são os seus direitos.
 lang: pt-br
-updated: 2026-12-10
-sourceUpdated: 2026-12-10
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 Esta política explica quais informações o app “Habit Stamps” (o “App”) trata e como elas são usadas. O App não oferece cadastro de conta. Ele também não contém ferramentas de publicidade nem de análise de uso. O controlador e os dados de contato estão no final desta página.

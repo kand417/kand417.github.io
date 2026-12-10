@@ -2,8 +2,8 @@
 title: Habit Stamps Privacy Policy
 description: What information Habit Stamps handles, how it is used, where it is sent, how long it is kept, and your rights.
 lang: en
-updated: 2026-12-10
-sourceUpdated: 2026-12-10
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 This policy explains what information the app "Habit Stamps" (the "App") handles and how it is used. The App has no account registration. It also contains no advertising or usage analytics tools. The operator and contact details are at the end of this page.

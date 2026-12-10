@@ -2,8 +2,8 @@
 title: Soporte de Habit Stamps
 description: Preguntas frecuentes sobre Habit Stamps y cómo contactarnos.
 lang: es
-updated: 2026-12-10
-sourceUpdated: 2026-12-10
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 <span id="restore"></span>

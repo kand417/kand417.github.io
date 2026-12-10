@@ -2,8 +2,8 @@
 title: Habit Stamps 隐私政策
 description: 说明 Habit Stamps 处理哪些信息、如何使用、发送到哪里、保存多久，以及您的权利。
 lang: zh-hans
-updated: 2026-12-10
-sourceUpdated: 2026-12-10
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 本政策说明 App“Habit Stamps”（以下称“本 App”）处理哪些信息以及如何使用这些信息。本 App 不提供账户注册功能，也不包含广告或使用情况分析工具。运营者及联系方式见本页末尾。

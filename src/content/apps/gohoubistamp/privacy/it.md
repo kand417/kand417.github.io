@@ -2,8 +2,8 @@
 title: Informativa sulla privacy di Habit Stamps
 description: Quali informazioni tratta Habit Stamps, come vengono usate, a chi vengono inviate, per quanto tempo vengono conservate e quali sono i Suoi diritti.
 lang: it
-updated: 2026-12-10
-sourceUpdated: 2026-12-10
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 Questa informativa spiega quali informazioni tratta l’app « Habit Stamps » (l’« App ») e come vengono usate. L’App non prevede la creazione di un account. Non contiene nemmeno strumenti di pubblicità o di analisi dell’utilizzo. Il titolare del trattamento e i suoi recapiti sono indicati alla fine di questa pagina.

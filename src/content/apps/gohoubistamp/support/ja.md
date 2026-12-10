@@ -2,7 +2,7 @@
 title: ごほうびスタンプ サポート
 description: ごほうびスタンプのよくある質問と、お問い合わせの方法です。
 lang: ja
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 <span id="restore"></span>

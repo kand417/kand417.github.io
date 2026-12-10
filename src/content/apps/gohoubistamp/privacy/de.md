@@ -2,8 +2,8 @@
 title: Datenschutzerklärung von Habit Stamps
 description: Welche Informationen Habit Stamps verarbeitet, wie sie verwendet werden, wohin sie gesendet werden, wie lange sie gespeichert werden und welche Rechte Sie haben.
 lang: de
-updated: 2026-12-10
-sourceUpdated: 2026-12-10
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 Diese Erklärung beschreibt, welche Informationen die App „Habit Stamps“ (die „App“) verarbeitet und wie sie verwendet werden. Die App bietet keine Kontoregistrierung an. Sie enthält auch keine Werkzeuge für Werbung oder Nutzungsanalyse. Der Verantwortliche und seine Kontaktdaten stehen am Ende dieser Seite.

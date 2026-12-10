@@ -2,8 +2,8 @@
 title: Habit Stamps 支持
 description: Habit Stamps 的常见问题和联系方式。
 lang: zh-hans
-updated: 2026-12-10
-sourceUpdated: 2026-12-10
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 <span id="restore"></span>

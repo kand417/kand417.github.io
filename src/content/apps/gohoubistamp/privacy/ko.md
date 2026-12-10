@@ -2,8 +2,8 @@
 title: Habit Stamps 개인정보 처리방침
 description: Habit Stamps가 처리하는 정보와 그 이용 목적, 제공·이전되는 곳, 보존 기간, 이용자의 권리를 안내합니다.
 lang: ko
-updated: 2026-12-10
-sourceUpdated: 2026-12-10
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 이 방침은 앱 ‘Habit Stamps’(이하 ‘본 앱’)가 처리하는 정보와 그 이용 방법을 설명합니다. 본 앱에는 계정 등록 기능이 없습니다. 광고나 이용 분석을 위한 도구도 포함하지 않습니다. 운영자와 연락처는 이 페이지의 마지막에 있습니다.
