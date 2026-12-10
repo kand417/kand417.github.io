@@ -2,8 +2,8 @@
 title: Suporte do Habit Stamps
 description: Perguntas frequentes sobre o Habit Stamps e como entrar em contato.
 lang: pt-br
-updated: 2026-12-07
-sourceUpdated: 2026-12-07
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 <span id="restore"></span>
@@ -30,7 +30,7 @@ O widget mostra o que você registra no app. Quando você registra um dia ou mud
 
 ## Como passo meus registros para um iPhone novo?
 
-Seus registros, sua meta e os ajustes de recompensas ficam salvos apenas no seu iPhone. Eles não ficam nos servidores do desenvolvedor. Para passá-los, restaure o iPhone novo a partir de um backup do iCloud ou de um computador, ou use o Início Rápido. Se você apagar o app, os registros também são apagados, e o desenvolvedor não consegue recuperá-los. Se você já comprou o Habit Stamps Premium, para usá-lo no iPhone novo, toque em “Restaurar compras”.
+Seus registros, sua meta e os ajustes de recompensas ficam salvos no seu iPhone. Eles não ficam nos servidores do desenvolvedor. Quando “Sincronizar com o iCloud” está ativado nas configurações do app (vem ativado desde o início), eles também ficam salvos no seu próprio iCloud e ficam iguais nos iPhones e iPads com a mesma Conta Apple. No iPhone novo, inicie sessão no iCloud com a mesma Conta Apple e abra o app. Os registros que foram sincronizados com o iCloud vão chegar. Se houver conjuntos de registros separados, você escolhe qual usar. Você também pode restaurar o iPhone novo a partir de um backup do iCloud ou de um computador, ou usar o Início Rápido (os registros também passam se, antes do backup ou da transferência, você atualizou o app para a versão mais recente no iPhone antigo e o abriu uma vez). Se você apagar o app, os registros do iPhone são apagados, e o desenvolvedor não consegue recuperá-los. Os registros sincronizados com o iCloud continuam lá e voltam quando você reinstala e abre o app. Se você já comprou o Habit Stamps Premium, para usá-lo no iPhone novo, toque em “Restaurar compras”.
 
 <span id="contact"></span>
 

@@ -2,8 +2,8 @@
 title: Política de privacidad de Habit Stamps
 description: Qué información trata Habit Stamps, cómo se usa, a dónde se envía, cuánto tiempo se conserva y cuáles son sus derechos.
 lang: es
-updated: 2026-12-07
-sourceUpdated: 2026-12-07
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 Esta política explica qué información trata la app “Habit Stamps” (la “App”) y cómo se usa. La App no tiene registro de cuentas. Tampoco incluye herramientas de publicidad ni de análisis de uso. El responsable y sus datos de contacto figuran al final de esta página.
@@ -12,7 +12,34 @@ Esta política explica qué información trata la app “Habit Stamps” (la “
 
 ## Información guardada en su dispositivo
 
-Sus metas, los registros de metas alcanzadas, las notas, la configuración de recompensas y el historial de recompensas obtenidas, y la configuración de la App se guardan en su dispositivo. Para mostrarlos en el widget de la Pantalla de inicio, parte de esta información, como su meta y los días consecutivos en que la alcanzó, se comparte entre la App y el widget dentro de su dispositivo. Esta información nunca sale de su dispositivo y el responsable nunca la recibe. Si elimina la App, esta información también se elimina.
+Sus metas, los registros de metas alcanzadas, las notas, la configuración de recompensas y el historial de recompensas obtenidas, y la configuración de la App se guardan en su dispositivo. Para mostrarlos en el widget de la Pantalla de inicio, parte de esta información, como su meta y los días consecutivos en que la alcanzó, se comparte entre la App y el widget dentro de su dispositivo. Esta información se incluye en las copias de seguridad del dispositivo que hace iOS (en su iCloud o en su computadora) y al pasar a un dispositivo nuevo. Cuando “Sincronizar con iCloud” está activado, parte de ella también se guarda en su propio iCloud (consulte “Sincronización con iCloud”). En ningún caso la recibe el responsable.
+
+<span id="icloud-sync"></span>
+
+## Sincronización con iCloud
+
+Cuando “Sincronizar con iCloud” está activado en la configuración de la App y su dispositivo tiene una sesión iniciada en iCloud, la App guarda la siguiente información en el iCloud de su propia Cuenta de Apple (un espacio privado de CloudKit de Apple), para que sea la misma en los dispositivos con la misma Cuenta de Apple. Si usó registros por separado en distintos dispositivos, la App pregunta antes de combinarlos. Este ajuste está activado desde el principio.
+
+- Sus metas, los registros de metas alcanzadas, las notas, la forma del sello, la configuración de recompensas (nombre, cantidad necesaria y progreso) y el historial de recompensas obtenidas (incluido si se recibieron)
+- Para sincronizar entre dispositivos: un ID del dispositivo y un ID del conjunto de registros generados al azar, y la hora de cada cambio
+
+Los efectos de sonido y la vibración, la hora del recordatorio, el estado de compra de Habit Stamps Premium, el historial de solicitudes de calificación y otros ajustes similares se guardan en cada dispositivo y no se incluyen en la sincronización con iCloud (sí se incluyen en las copias de seguridad del dispositivo).
+
+La información guardada en iCloud solo se puede leer desde dispositivos con una sesión iniciada en esa Cuenta de Apple. Ni el responsable ni RevenueCat pueden leerla, y no pasa por los servidores del responsable. En iCloud, Apple la trata según la [Política de privacidad de Apple](https://www.apple.com/la/legal/privacy/).
+
+Para dejar de sincronizar, desactive “Sincronizar con iCloud” en la configuración de la App. No se elimina la información de su dispositivo ni la de iCloud. Para eliminar la información sincronizada con iCloud, elimine los datos de la App desde la administración del almacenamiento de iCloud en la configuración de su iPhone o iPad. La información de su dispositivo y la incluida en las copias de seguridad del dispositivo se conservan, y la sincronización se desactiva. Si vuelve a activarla, la sincronización empieza de nuevo a partir de la información de su dispositivo. Si cambia la Cuenta de Apple de su dispositivo, la App deja de sincronizar y no envía nada a la cuenta nueva hasta que vuelva a activar la sincronización.
+
+<span id="age-assurance"></span>
+
+## Verificación de edad
+
+Cuando las leyes de su lugar de residencia lo exigen, la App usa las herramientas de Apple para hacer lo siguiente. Apple decide a quién se aplica, según su ubicación y la configuración de su cuenta, y la App lo hace solo con esas personas.
+
+- **Rango de edad:** A través de Apple, la App le pide que comparta si tiene 18 años o más (o la categoría de edad que exija la ley local). La App usa el rango de edad que recibe solo para cumplir la ley en ese momento, y no lo guarda ni lo envía.
+- **Consentimiento de un padre, madre o tutor:** Si la ley exige el consentimiento de un padre, madre o tutor, no podrá usar la sincronización con iCloud hasta que lo apruebe. Mientras tanto, sus registros se guardan solo en este dispositivo. Cuando lo solicite desde la configuración, Apple entregará una descripción del cambio, redactada por la App, al padre, madre o tutor de su grupo de En familia.
+- **Aviso para adultos:** Cuando la ley lo exige, la App muestra una vez el aviso de Apple sobre la sincronización con iCloud.
+
+La App registra en su dispositivo solo que ya hizo la solicitud y los nombres de los cambios aprobados o confirmados. No registra su edad ni información sobre su padre, madre o tutor. Este registro no se incluye en las copias de seguridad del dispositivo y se elimina al eliminar la App. El responsable no recibe ninguna de esta información.
 
 <span id="notifications"></span>
 
@@ -104,7 +131,8 @@ Si no desea que su información se transfiera: si no ha comprado ni tiene compra
 
 ## Conservación y eliminación
 
-- **Información en su dispositivo:** Se elimina al eliminar la App. El responsable no la tiene, así que no puede eliminarla ni recuperarla.
+- **Información en su dispositivo:** Se elimina de su dispositivo al eliminar la App. Permanece en las copias de seguridad del dispositivo hechas antes. El responsable no la tiene, así que no puede eliminarla ni recuperarla.
+- **Información de la sincronización con iCloud:** Permanece en su iCloud aunque elimine la App. Para saber cómo eliminarla, consulte “Sincronización con iCloud”. El responsable no la tiene, así que no puede eliminarla.
 - **Información enviada a RevenueCat:** Se conserva durante el plazo indicado en “Transferencias internacionales”. Para solicitar su eliminación, escriba por correo electrónico al responsable. Como la App no muestra su ID de usuario, le pediremos el número de pedido (Order ID) del correo de recibo de compra del App Store, buscaremos su registro a partir de esa compra y lo eliminaremos. Al eliminarlo, también se elimina el registro de compra que guarda RevenueCat, pero se volverá a crear si restaura sus compras. Si no ha comprado, es posible que no podamos eliminarla, porque no hay nada con qué identificarla.
 - **Correos que nos envía:** Se eliminan un año después de terminar de atender su consulta. Si lo solicita, los eliminaremos antes.
 
@@ -132,7 +160,7 @@ La App no muestra anuncios. No usa el identificador de publicidad (IDFA). La inf
 
 ## Solicitudes de calificación y páginas externas
 
-La App puede mostrar una pantalla que le pide calificarla en el App Store. Esta pantalla la muestra iOS y la App no recibe su calificación. Las páginas externas que abre la App (esta página y el contrato de licencia de Apple desde la pantalla de compra, y la página de reseñas del App Store desde la configuración de la App) se rigen por las políticas de sus propios sitios. La App no incluye su información en las direcciones de las páginas que abre.
+La App puede mostrar una pantalla que le pide calificarla en el App Store. Esta pantalla la muestra iOS y la App no recibe su calificación. Las páginas externas que abre la App (esta página y el contrato de licencia de Apple desde la pantalla de compra, y la página de reseñas del App Store, la página de soporte y esta página desde la configuración de la App) se rigen por las políticas de sus propios sitios. La App no incluye su información en las direcciones de las páginas que abre.
 
 <span id="changes"></span>
 

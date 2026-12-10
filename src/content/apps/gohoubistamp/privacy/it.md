@@ -2,8 +2,8 @@
 title: Informativa sulla privacy di Habit Stamps
 description: Quali informazioni tratta Habit Stamps, come vengono usate, a chi vengono inviate, per quanto tempo vengono conservate e quali sono i Suoi diritti.
 lang: it
-updated: 2026-12-07
-sourceUpdated: 2026-12-07
+updated: 2026-12-11
+sourceUpdated: 2026-12-11
 ---
 
 Questa informativa spiega quali informazioni tratta l’app « Habit Stamps » (l’« App ») e come vengono usate. L’App non prevede la creazione di un account. Non contiene nemmeno strumenti di pubblicità o di analisi dell’utilizzo. Il titolare del trattamento e i suoi recapiti sono indicati alla fine di questa pagina.
@@ -12,7 +12,34 @@ Questa informativa spiega quali informazioni tratta l’app « Habit Stamps » (
 
 ## Informazioni salvate sul Suo dispositivo
 
-I Suoi obiettivi, lo storico degli obiettivi raggiunti, le note, le impostazioni delle ricompense e lo storico delle ricompense ottenute, e le impostazioni dell’App sono salvati sul Suo dispositivo. Per mostrarli nel widget della schermata Home, una parte di queste informazioni, come il Suo obiettivo e il numero di giorni consecutivi in cui l’ha raggiunto, è condivisa tra l’App e il widget sul Suo dispositivo. Queste informazioni non lasciano mai il Suo dispositivo e il titolare del trattamento non le riceve mai. Se elimina l’App, vengono eliminate anche queste informazioni.
+I Suoi obiettivi, lo storico degli obiettivi raggiunti, le note, le impostazioni delle ricompense e lo storico delle ricompense ottenute, e le impostazioni dell’App sono salvati sul Suo dispositivo. Per mostrarli nel widget della schermata Home, una parte di queste informazioni, come il Suo obiettivo e il numero di giorni consecutivi in cui l’ha raggiunto, è condivisa tra l’App e il widget sul Suo dispositivo. Queste informazioni sono incluse nei backup del dispositivo creati da iOS (nel Suo iCloud o sul Suo computer) e nel passaggio a un nuovo dispositivo. Quando « Sincronizza con iCloud » è attivo, una parte di esse viene salvata anche nel Suo iCloud (veda « Sincronizzazione con iCloud »). In nessun caso il titolare del trattamento le riceve.
+
+<span id="icloud-sync"></span>
+
+## Sincronizzazione con iCloud
+
+Quando « Sincronizza con iCloud » è attivo nelle impostazioni dell’App e il Suo dispositivo ha eseguito l’accesso a iCloud, l’App salva le seguenti informazioni nell’iCloud del Suo Apple Account (uno spazio privato di CloudKit di Apple), così che restino uguali sui dispositivi con lo stesso Apple Account. Se ha usato registrazioni separate su dispositivi diversi, l’App chiede conferma prima di unirle. Questa impostazione è attiva fin dall’inizio.
+
+- I Suoi obiettivi, lo storico degli obiettivi raggiunti, le note, la forma del timbro, le impostazioni delle ricompense (nome, numero necessario e avanzamento) e lo storico delle ricompense ottenute (incluso se sono state ricevute)
+- Per sincronizzare i dati tra i dispositivi: un ID del dispositivo e un ID dell’insieme di registrazioni generati in modo casuale, e l’ora di ogni modifica
+
+Gli effetti sonori e la vibrazione, l’orario del promemoria, lo stato di acquisto di Habit Stamps Premium, lo storico delle richieste di valutazione e impostazioni simili restano su ciascun dispositivo e non fanno parte della sincronizzazione con iCloud (sono però inclusi nei backup del dispositivo).
+
+Le informazioni salvate in iCloud possono essere lette solo dai dispositivi che hanno eseguito l’accesso con quell’Apple Account. Né il titolare del trattamento né RevenueCat possono leggerle, e non passano dai server del titolare del trattamento. In iCloud, Apple le tratta secondo l’[Informativa sulla privacy di Apple](https://www.apple.com/it/legal/privacy/).
+
+Per interrompere la sincronizzazione, disattivi « Sincronizza con iCloud » nelle impostazioni dell’App. Né le informazioni sul Suo dispositivo né quelle in iCloud vengono cancellate. Per cancellare le informazioni sincronizzate con iCloud, elimini i dati dell’App dalla gestione dello spazio di iCloud nelle Impostazioni del Suo iPhone o iPad. Le informazioni sul Suo dispositivo e le copie nei backup del dispositivo restano, e la sincronizzazione viene disattivata. Se la riattiva, la sincronizzazione ricomincia dalle informazioni sul Suo dispositivo. Se l’Apple Account del Suo dispositivo cambia, l’App interrompe la sincronizzazione e non invia nulla al nuovo account finché non la riattiva.
+
+<span id="age-assurance"></span>
+
+## Verifica dell’età
+
+Quando le leggi del luogo in cui vive lo richiedono, l’App usa gli strumenti di Apple per fare quanto segue. Apple decide a chi si applica, in base alla Sua posizione e alle impostazioni del Suo account, e l’App lo fa solo per queste persone.
+
+- **Fascia d’età:** Tramite Apple, l’App Le chiede di condividere se ha 18 anni o più (o la fascia d’età richiesta dalla legge locale). L’App usa la fascia d’età ricevuta solo per rispettare la legge in quel momento e non la salva né la invia.
+- **Consenso di un genitore:** Se la legge richiede il consenso di un genitore, non potrà usare la sincronizzazione con iCloud finché un genitore o tutore non la approva. Fino ad allora, le Sue registrazioni vengono salvate solo su questo dispositivo. Quando lo chiede dalle impostazioni, Apple consegna una descrizione della modifica, scritta dall’App, al genitore o tutore del Suo gruppo In famiglia.
+- **Avviso per gli adulti:** Quando la legge lo richiede, l’App mostra una volta l’avviso di Apple sulla sincronizzazione con iCloud.
+
+L’App registra sul Suo dispositivo solo il fatto di aver fatto la richiesta e i nomi delle modifiche approvate o confermate. Non registra la Sua età né informazioni sul Suo genitore o tutore. Questa registrazione non è inclusa nei backup del dispositivo e viene eliminata quando elimina l’App. Il titolare del trattamento non riceve nessuna di queste informazioni.
 
 <span id="notifications"></span>
 
@@ -104,7 +131,8 @@ Se non desidera che le Sue informazioni vengano trasferite: se non ha acquistato
 
 ## Conservazione e cancellazione
 
-- **Informazioni sul Suo dispositivo:** Vengono eliminate quando elimina l’App. Il titolare del trattamento non le possiede, quindi non può cancellarle né recuperarle.
+- **Informazioni sul Suo dispositivo:** Vengono eliminate dal Suo dispositivo quando elimina l’App. Restano nei backup del dispositivo creati in precedenza. Il titolare del trattamento non le possiede, quindi non può cancellarle né recuperarle.
+- **Informazioni della sincronizzazione con iCloud:** Restano nel Suo iCloud anche se elimina l’App. Per sapere come cancellarle, veda « Sincronizzazione con iCloud ». Il titolare del trattamento non le possiede, quindi non può cancellarle.
 - **Informazioni inviate a RevenueCat:** Vengono conservate per il periodo indicato in « Trasferimenti internazionali ». Per chiederne la cancellazione, scriva via email al titolare del trattamento. Poiché l’App non mostra il Suo ID utente, Le chiederemo il numero d’ordine (Order ID) presente nell’email di ricevuta d’acquisto dell’App Store, troveremo il Suo record a partire da quell’acquisto e lo cancelleremo. La cancellazione rimuove anche i dati di acquisto conservati da RevenueCat, che però verranno creati di nuovo se ripristina gli acquisti. Se non ha acquistato, potremmo non riuscire a cancellarle, perché non c’è nulla con cui identificarle.
 - **Email che ci invia:** Vengono cancellate un anno dopo aver concluso la gestione della Sua richiesta. Se lo richiede, le cancelleremo prima.
 
@@ -132,7 +160,7 @@ L’App non mostra pubblicità. Non usa l’identificatore pubblicitario (IDFA).
 
 ## Richieste di valutazione e pagine esterne
 
-L’App può mostrare una schermata che Le chiede di valutarla sull’App Store. Questa schermata è mostrata da iOS e l’App non riceve la Sua valutazione. Le pagine esterne aperte dall’App (questa pagina e il contratto di licenza di Apple dalla schermata di acquisto, e la pagina delle recensioni dell’App Store dalle impostazioni dell’App) sono soggette alle politiche dei rispettivi siti. L’App non inserisce le Sue informazioni negli indirizzi delle pagine che apre.
+L’App può mostrare una schermata che Le chiede di valutarla sull’App Store. Questa schermata è mostrata da iOS e l’App non riceve la Sua valutazione. Le pagine esterne aperte dall’App (questa pagina e il contratto di licenza di Apple dalla schermata di acquisto, e la pagina delle recensioni dell’App Store, la pagina di assistenza e questa pagina dalle impostazioni dell’App) sono soggette alle politiche dei rispettivi siti. L’App non inserisce le Sue informazioni negli indirizzi delle pagine che apre.
 
 <span id="changes"></span>
 
