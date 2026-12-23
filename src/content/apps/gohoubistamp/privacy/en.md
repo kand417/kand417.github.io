@@ -2,8 +2,8 @@
 title: Habit Stamps Privacy Policy
 description: What information Habit Stamps handles, how it is used, where it is sent, how long it is kept, and your rights.
 lang: en
-updated: 2026-12-11
-sourceUpdated: 2026-12-11
+updated: 2026-12-23
+sourceUpdated: 2026-12-23
 ---
 
 This policy explains what information the app "Habit Stamps" (the "App") handles and how it is used. The App has no account registration. It also contains no advertising or usage analytics tools. The operator and contact details are at the end of this page.
@@ -18,14 +18,20 @@ Your goals, records of goals achieved, notes, reward settings and records of rew
 
 ## iCloud sync
 
-When "Sync with iCloud" is on in the App's settings and your device is signed in to iCloud, the App stores the following information in the iCloud of your own Apple Account (a private storage area of Apple's CloudKit), so that it stays the same on devices signed in to the same Apple Account. If you have used separate sets of entries on different devices, the App asks before combining them. This setting is on from the start.
+When "Sync with iCloud" is on in the App's settings and your device is signed in to iCloud, the App stores the following information in the iCloud of your own Apple Account (a private storage area of Apple's CloudKit), so that it stays the same on devices signed in to the same Apple Account. If you have used separate sets of entries on different devices, the App asks before combining them. This setting is off at first. The App stores nothing in iCloud until you turn it on.
 
 - Your goals, records of goals achieved, notes, stamp style, reward settings (name, number of stamps needed, and progress), and records of rewards earned (including whether each was received)
 - To sync between devices: a randomly generated device ID and record set ID, and the time of each change
 
+If your family shares one Apple Account, turning this on also makes this information, including notes, appear on your family's devices.
+
+When you open the App for the first time on a new device or after reinstalling the App, it checks whether your iCloud has entries from the App and, if so, asks whether you want to use them. At this point, the App stores nothing in iCloud. Until you choose "Use them," it also does not save those entries to your device. If you choose that option, the entries arrive on your device and this setting turns on. If the law requires, for example, a parent or guardian's permission for you, the App does not make this check.
+
+In version 1.2.17, this setting was on from the start. If you were syncing with version 1.2.17, it stays on after you update. You can turn it off at any time with "Sync with iCloud" in the App's settings.
+
 Sound effects and vibration, the reminder time, your Habit Stamps Premium purchase status, records of rating requests, and similar settings are kept on each device and are not included in iCloud sync (they are included in device backups).
 
-Information stored in iCloud can be read only from devices signed in to that Apple Account. The operator and RevenueCat cannot read it, and it does not pass through the operator's servers. In iCloud, Apple handles it under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+Information stored in iCloud can be read only from devices signed in to that Apple Account. The operator cannot read it, and it does not pass through the operator's servers. In iCloud, Apple handles it under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 
 To stop syncing, turn off "Sync with iCloud" in the App's settings. Neither the information on your device nor the information in iCloud is deleted. To delete the information synced to iCloud, delete the App's data from iCloud storage management in the Settings app on your iPhone or iPad. The information on your device and any copies in device backups stay, and syncing is turned off. If you turn it back on, syncing starts over from the information on your device. If the Apple Account on your device changes, the App stops syncing and sends nothing to the new account until you turn syncing back on.
 
@@ -37,7 +43,7 @@ When the laws where you live require it, the App uses Apple's tools to do the fo
 
 - **Age range:** Through Apple, the App asks you to share whether you are 18 or older (or the age category your local law requires). The App uses the age range it receives only to comply with the law at that moment, and does not store or send it.
 - **A parent's consent:** If the law requires a parent's consent, you can't use iCloud sync until a parent or guardian approves it. Until then, your records are stored only on this device. When you ask from the settings, Apple delivers a description of the change, written by the App, to the parent or guardian in your Family Sharing group.
-- **A notice for adults:** When the law requires it, the App shows Apple's notice about iCloud sync once.
+- **A notice for adults:** When the law requires it, the App shows Apple's notice once when you turn on iCloud sync.
 
 The App records on your device only that it has asked, and the names of the changes that were approved or acknowledged. It does not record your age or any information about your parent or guardian. This record is not included in device backups and is deleted when you delete the App. The operator does not receive any of this information.
 
@@ -49,18 +55,26 @@ If you use reminders, the App asks for permission to send notifications. Reminde
 
 <span id="purchases"></span>
 
-## Information sent for purchases
+## Information handled for purchases
 
-To purchase, restore, and check the status of the in-app purchase (Habit Stamps Premium), the App uses Apple's App Store and RevenueCat (RevenueCat, Inc., USA), a service that manages purchases. Apple processes the purchase itself, under Apple's privacy policy.
+The App uses only Apple's App Store to purchase, restore, and check the status of the in-app purchase (Habit Stamps Premium). Apple processes the purchase under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 
-The App sends information to RevenueCat only:
+The App checks your purchase status by reading Apple's purchase records on your device, and the only purchase information it stores on your device is whether you have purchased Habit Stamps Premium. It does not send purchase records, user identifiers, or device identifiers to the operator or any company other than Apple. It does not record that you opened the purchase screen or what you did there.
+
+The operator receives totals from Apple, such as the number of purchases by country or region. Individual customers cannot be identified from these totals.
+
+### If you use an earlier version (1.2.17 or earlier)
+
+Versions of the App up to 1.2.17 send information to RevenueCat (RevenueCat, Inc., USA), a service that manages purchases. Versions from 2.0.0 do not. When you update to the latest version in the App Store, this sending stops, and the RevenueCat information that the earlier version left on your device is deleted from the device.
+
+Version 1.2.17 sends information to RevenueCat:
 
 - When you open the purchase screen
 - When you make a purchase or restore purchases
 - When you launch or return to the App, if you have already purchased or have a pending purchase, such as one awaiting approval
-- When you return to the App after it has connected in any of the cases above, until the App is closed (to check your purchase status)
+- When you return to the App after it has connected in any of the cases above, until the App is closed
 
-If you have not purchased and have no pending purchase, the App sends nothing to RevenueCat as long as, after launching the App, you do not open the purchase screen or restore purchases.
+Versions up to 1.2.16 connect to RevenueCat at every launch.
 
 The information sent is:
 
@@ -68,10 +82,9 @@ The information sent is:
 - A user ID created automatically by RevenueCat (an ID not linked to your name or similar information)
 - A device identifier (IDFV)
 - Device model, OS version, preferred languages, App Store country or region, and App version
+- Versions up to 1.2.16 only: records of how the purchase information screen was displayed and used (screens shown, items tapped, times, and so on)
 
-This information is used to process purchases, restore purchases, check purchase status, and display the purchase screen. It is linked as coming from the same device through the user ID and the device identifier. Your name and email address are not sent. The content of your entries (goals, notes, rewards, and so on) is not sent either. RevenueCat's software includes a feature that sends records of how it operates (diagnostic information), but the App does not enable it.
-
-Earlier versions of the App connected to RevenueCat at every launch and, in addition to the information above, sent records of how the purchase information screen was displayed and used (screens shown, items tapped, times, and so on). The latest version does not send records of how the purchase information screen is displayed and used.
+This information is used to process purchases, restore purchases, check purchase status, and display the purchase screen. (The records about the purchase information screen were also used to learn how often that screen was shown and how often it led to a purchase.) It is linked as coming from the same device through the user ID and the device identifier. Your name and email address are not sent. The content of your entries (goals, notes, rewards, and so on) is not sent either. RevenueCat's software includes a feature that sends records of how it operates (diagnostic information), but the App does not enable it.
 
 For how RevenueCat handles information, see the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/).
 
@@ -87,21 +100,21 @@ Emails you send us are forwarded through a service of Cloudflare, Inc. (USA) and
 
 ## Legal bases for handling information
 
-- Information sent to purchase, restore, check purchase status, and display the purchase screen: necessary to take steps at your request before entering into the purchase contract and to perform it (Article 6(1)(b) of the EU GDPR and of the UK GDPR, Article 7(V) of Brazil's General Data Protection Law, and Article 15(1)(4) of Korea's Personal Information Protection Act).
+- Information that earlier versions (1.2.17 or earlier) send to RevenueCat to purchase, restore, check purchase status, and display the purchase screen: necessary to take steps at your request before entering into the purchase contract and to perform it (Article 6(1)(b) of the EU GDPR and of the UK GDPR, Article 7(V) of Brazil's General Data Protection Law, and Article 15(1)(4) of Korea's Personal Information Protection Act).
 - Emails you send us: the operator's legitimate interest in answering your inquiry, investigating and fixing problems, and keeping a record of that work in its development records (Article 6(1)(f) of the EU GDPR and of the UK GDPR, and Article 7(IX) of Brazil's General Data Protection Law).
 
 <span id="transfer"></span>
 
 ## International transfers
 
-The operator is based in Japan. The information above is transferred abroad as follows.
+The operator is based in Japan. Information you send when you contact us, and purchase information from earlier versions (1.2.17 or earlier), are transferred abroad as follows. The latest version does not send purchase information to the operator or any company other than Apple.
 
-**RevenueCat, Inc.**
+**RevenueCat, Inc. (earlier versions only)**
 
 - Contact: compliance@revenuecat.com
 - Country: USA (Amazon Web Services servers)
-- When and how: Sent over an encrypted connection at the times described in "Information sent for purchases."
-- Items: The four items listed in "Information sent for purchases"
+- When and how: Sent over an encrypted connection at the times described in "If you use an earlier version (1.2.17 or earlier)."
+- Items: The information listed in "If you use an earlier version (1.2.17 or earlier)"
 - Purpose: Processing purchases, restoring purchases, checking purchase status, and displaying the purchase screen
 - Retention: While the operator uses RevenueCat. After our contract with RevenueCat ends, it is deleted under our data processing agreement with RevenueCat: from RevenueCat's production systems within 60 days after a 30-day export period, and from backups generally within 90 days after that, unless the law requires it to be kept. Even before then, we will delete it if you ask and we can identify the record (see "Retention and deletion").
 
@@ -123,9 +136,9 @@ The operator is based in Japan. The information above is transferred abroad as f
 - Purpose: Storing emails and replying
 - Retention: One year after we finish handling your inquiry
 
-For transfers to RevenueCat that require safeguards under data protection law, our data processing agreement with RevenueCat uses the standard contractual clauses under European Commission Decision 2021/914 for transfers from the European Economic Area (EEA), and the same clauses with the UK International Data Transfer Addendum for transfers from the UK. The safeguards for transfers to Cloudflare and Google are described in each company's privacy policy. RevenueCat lists its subprocessors in [RevenueCat's list of subprocessors](https://www.revenuecat.com/subprocessors/).
+For transfers from earlier versions to RevenueCat that require safeguards under data protection law, our data processing agreement with RevenueCat uses the standard contractual clauses under European Commission Decision 2021/914 for transfers from the European Economic Area (EEA), and the same clauses with the UK International Data Transfer Addendum for transfers from the UK. The safeguards for transfers to Cloudflare and Google are described in each company's privacy policy. RevenueCat lists its subprocessors in [RevenueCat's list of subprocessors](https://www.revenuecat.com/subprocessors/).
 
-If you do not want your information transferred: if you have not purchased and have no pending purchase, nothing is sent to RevenueCat as long as, after launching the App, you do not open the purchase screen or restore purchases. In that case, however, you cannot purchase or use Habit Stamps Premium. If you have already purchased or have a pending purchase, information is also sent when you launch the App, for example (see "Information sent for purchases"). If you do not email us, nothing is transferred to Cloudflare or Google.
+If you do not want your information transferred: update to the latest version. The latest version sends nothing to RevenueCat, and you can still purchase and restore Habit Stamps Premium. If you do not email us, nothing is transferred to Cloudflare or Google.
 
 <span id="retention"></span>
 
@@ -133,7 +146,7 @@ If you do not want your information transferred: if you have not purchased and h
 
 - **Information on your device:** Deleted from your device when you delete the App. It remains in any device backups made before then. The operator does not have it, so the operator cannot delete or recover it.
 - **iCloud sync information:** Remains in your iCloud even if you delete the App. See "iCloud sync" for how to delete it. The operator does not have it, so the operator cannot delete it.
-- **Information sent to RevenueCat:** Kept for the period stated in "International transfers." To request deletion, email the operator. Because the App does not show your user ID, we will ask for the order number (Order ID) in the purchase receipt email from the App Store, find your record from that purchase, and delete it. Deleting it also removes the purchase record held by RevenueCat, but restoring purchases will create it again. If you have not made a purchase, we may be unable to delete it because there is nothing to identify it by.
+- **Information that earlier versions sent to RevenueCat:** Kept for the period stated in "International transfers." To request deletion, first update the App to the latest version, then email the operator (if you stay on an earlier version, the information may be sent again). Because the App does not show your user ID, we will ask for the order number (Order ID) in the purchase receipt email from the App Store, find your record from that purchase, and delete it. With the latest version, you can keep using Habit Stamps Premium after the deletion. If you have not made a purchase, we may be unable to delete it because there is nothing to identify it by.
 - **Emails you send us:** Deleted one year after we finish handling your inquiry. If you ask, we will delete them sooner.
 
 <span id="rights"></span>
@@ -146,9 +159,9 @@ Depending on the laws of your country or region, you can ask to access, receive 
 
 ## Use by children
 
-The App is designed for children to use together with a parent or guardian. The App does not ask children to enter their name or contact information. Emails about a child under 13 should be sent by a parent or guardian. If we learn that an email came from a child under 13, we will reply once to ask that a parent or guardian send it, and then delete it. Purchases are made through the App Store, and with Ask to Buy in Family Sharing, purchases require approval from a parent or guardian. If a child opens the purchase screen, the information in "Information sent for purchases" is also sent to RevenueCat.
+The App is designed for children to use together with a parent or guardian. The App does not ask children to enter their name or contact information. Emails about a child under 13 should be sent by a parent or guardian. If we learn that an email came from a child under 13, we will reply once to ask that a parent or guardian send it, and then delete it. Purchases are made through the App Store, and with Ask to Buy in Family Sharing, purchases require approval from a parent or guardian. With the latest version, no information is sent to the operator or any company other than Apple even if a child opens the purchase screen. With earlier versions (1.2.17 or earlier), the information in "If you use an earlier version (1.2.17 or earlier)" is sent to RevenueCat.
 
-For children under 13 in the United States (Children's Online Privacy Protection Act): the user ID and device identifier that the App sends to RevenueCat are used only to support the internal operations of the App, namely processing purchases, restoring purchases, and checking purchase status. They are not used for behavioral advertising, profiling, or contacting a specific individual. To ensure this, we do not give them to anyone other than RevenueCat, and our agreement with RevenueCat requires it to process them only on our instructions. Parents and guardians can request deletion of the information sent, as described in "Retention and deletion."
+For children under 13 in the United States (Children's Online Privacy Protection Act): the latest version does not send user IDs or device identifiers to the operator or any company other than Apple. The user ID and device identifier that version 1.2.17 sends to RevenueCat are used only to support the internal operations of the App, namely processing purchases, restoring purchases, and checking purchase status. In versions up to 1.2.16, they were also used to learn how much the purchase information screen was used. They are not used for behavioral advertising, profiling, or contacting a specific individual. To ensure this, we do not give them to anyone other than RevenueCat, and our agreement with RevenueCat requires it to process them only on our instructions. Parents and guardians can request deletion of the information sent, as described in "Retention and deletion."
 
 <span id="ads-tracking"></span>
 
