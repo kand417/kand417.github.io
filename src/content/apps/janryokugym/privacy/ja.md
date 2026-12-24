@@ -42,7 +42,7 @@ Google での扱いは、[Google のサービスを使用するサイトやア�
 
 ## 購入で扱う情報
 
-「広告を消す」の購入と復元は、Apple の App Store の仕組みで行います。支払いの処理は Apple が行い、[Apple のプライバシーポリシー](https://www.apple.com/jp/legal/privacy/)に従います。
+「広告なし」の購入と復元は、Apple の App Store の仕組みで行います。支払いの処理は Apple が行い、[Apple のプライバシーポリシー](https://www.apple.com/jp/legal/privacy/)に従います。
 
 本アプリは、購入済みかどうかだけを端末の中に保存します。お名前や支払いの情報は受け取りません。購入済みの端末では、広告の部品を動かしません。
 
