@@ -2,8 +2,8 @@
 title: Assistenza Habit Stamps
 description: Domande frequenti su Habit Stamps e come contattarci.
 lang: it
-updated: 2026-12-23
-sourceUpdated: 2026-12-23
+updated: 2026-12-24
+sourceUpdated: 2026-12-24
 ---
 
 <span id="restore"></span>

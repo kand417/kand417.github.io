@@ -2,8 +2,8 @@
 title: Habit Stamps 지원
 description: Habit Stamps에 관한 자주 묻는 질문과 문의 방법입니다.
 lang: ko
-updated: 2026-12-23
-sourceUpdated: 2026-12-23
+updated: 2026-12-24
+sourceUpdated: 2026-12-24
 ---
 
 <span id="restore"></span>
