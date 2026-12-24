@@ -244,6 +244,6 @@ App Store とアプリから開く、アプリごとのプライバシーポリ�
 - 単独のページにする。サイトのヘッダー・ナビ・フッターを出さない。サイトのほかのページ、サイトマップ、サイト内の検索（Pagefind）からはリンクしない。`noindex` を付ける。
 - `<html lang>` はその言語。題名の後ろにサイト名を付けない。日付の書式と、言語の切り替え・注記などの文言は、その言語にする（`src/lib/appDocs/ui.ts`）。
 - 中国語と韓国語は、本文と見出しの両方で、その言語のシステムのフォントを先に使う。日本語の丸ゴシックと欧文のフォントで、漢字や全角の句読点を出さないため。ほかの言語の見出しは Geist Sans にする。
-- 各節の見出しの前に、言語に依らない節の印 `<span id="識別子"></span>` を置く。アンカーは全言語で同じになる。10言語が揃うこと、訳の元の日本語の版の日付（`sourceUpdated`）、節の並び、見出しの数を、`pnpm test` とビルドで確かめる。
+- 各節の見出しの前に、言語に依らない節の印 `<span id="識別子"></span>` を置く。アンカーは全言語で同じになる。そのアプリの言語が揃うこと（ふつうは10言語。日本語だけのアプリは `src/lib/appDocs/check.ts` の `JAPANESE_ONLY` に足す）、訳の元の日本語の版の日付（`sourceUpdated`）、節の並び、見出しの数を、`pnpm test` とビルドで確かめる。
 - 正本は日本語。日本語以外の版の冒頭に、日本語の版が優先するという注記と、日本語の版へのリンクを出す。
-- プライバシーポリシーの運営者の名前・住所・電話番号は、リポジトリに書かない。ビルドの時に環境変数 `GOHOUBISTAMP_OPERATOR_NAME`・`GOHOUBISTAMP_OPERATOR_ADDRESS`・`GOHOUBISTAMP_OPERATOR_PHONE` から読む（GitHub Actions では secrets、手元では git の管理外の `.env`）。無ければビルドが失敗する。
+- ごほうびスタンプのプライバシーポリシーに出す運営者の名前・住所・電話番号は、リポジトリに書かない。ビルドの時に環境変数 `GOHOUBISTAMP_OPERATOR_NAME`・`GOHOUBISTAMP_OPERATOR_ADDRESS`・`GOHOUBISTAMP_OPERATOR_PHONE` から読む（GitHub Actions では secrets、手元では git の管理外の `.env`）。無ければビルドが失敗する。
