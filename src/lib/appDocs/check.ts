@@ -13,6 +13,14 @@ export const APP_DOC_LANGS = [
 
 export type AppDocLang = (typeof APP_DOC_LANGS)[number];
 
+// 文書を日本語だけで出すアプリ。ここに無いアプリは、10言語が揃うことを確かめる
+const JAPANESE_ONLY = new Set(["janryokugym"]);
+
+// 文書の名前（「アプリ/文書」）から、そのアプリの文書が揃えるべき言語を返す
+export function docLangs(doc: string): readonly AppDocLang[] {
+  return JAPANESE_ONLY.has(doc.split("/")[0]) ? ["ja"] : APP_DOC_LANGS;
+}
+
 export type AppDocMeta = {
   lang: string;
   updated: string;
@@ -24,13 +32,14 @@ export type AppDocMeta = {
 // どの言語の版も、日本語の正本と同じ節を、同じ順に持つことを確かめる
 export function checkAppDocSet(doc: string, docs: AppDocMeta[]): string[] {
   const problems: string[] = [];
-  const known = new Set<string>(APP_DOC_LANGS);
+  const langs = docLangs(doc);
+  const known = new Set<string>(langs);
   const counts = new Map<string, number>();
   for (const meta of docs) {
     counts.set(meta.lang, (counts.get(meta.lang) ?? 0) + 1);
   }
 
-  for (const lang of APP_DOC_LANGS) {
+  for (const lang of langs) {
     const count = counts.get(lang) ?? 0;
     if (count === 0) problems.push(`${doc}: ${lang} の版がありません`);
     if (count > 1) problems.push(`${doc}: ${lang} の版が${count}つあります`);

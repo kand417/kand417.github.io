@@ -55,10 +55,9 @@ export async function getStaticPaths() {
     );
   }
 
-  // プライバシーポリシーには運営者を示す。値はビルドの時に環境変数から読む
-  const needsOperator = [...groups.keys()].some((key) =>
-    key.endsWith("/privacy"),
-  );
+  // ごほうびスタンプのプライバシーポリシーには運営者を示す。値はビルドの時に環境変数から読む
+  const operatorDoc = "gohoubistamp/privacy";
+  const needsOperator = groups.has(operatorDoc);
   const operator = needsOperator
     ? readOperator({ ...import.meta.env, ...process.env })
     : undefined;
@@ -78,7 +77,7 @@ export async function getStaticPaths() {
           kind: "doc" as const,
           entry,
           group: sorted,
-          operator: key.endsWith("/privacy") ? operator : undefined,
+          operator: key === operatorDoc ? operator : undefined,
         },
       })),
     ];
@@ -121,28 +120,33 @@ const dateFormat = (date: Date) =>
       htmlLang={ui.htmlLang}
       alternates={alternates}
     >
-      <nav aria-label={ui.languages} class="text-sm">
-        <ul class="flex flex-wrap gap-x-3 gap-y-1">
-          {group.map((entry) => (
-            <li>
-              {entry.id === doc.id ? (
-                <span class="font-semibold text-slate-800" aria-current="page">
-                  {UI[entry.data.lang].languageName}
-                </span>
-              ) : (
-                <a
-                  class="text-brand-700 underline decoration-brand-200 underline-offset-[3px] hover:decoration-brand-500"
-                  href={`/apps/${entry.id}/`}
-                  lang={UI[entry.data.lang].htmlLang}
-                  hreflang={UI[entry.data.lang].htmlLang}
-                >
-                  {UI[entry.data.lang].languageName}
-                </a>
-              )}
-            </li>
-          ))}
-        </ul>
-      </nav>
+      {group.length > 1 && (
+        <nav aria-label={ui.languages} class="text-sm">
+          <ul class="flex flex-wrap gap-x-3 gap-y-1">
+            {group.map((entry) => (
+              <li>
+                {entry.id === doc.id ? (
+                  <span
+                    class="font-semibold text-slate-800"
+                    aria-current="page"
+                  >
+                    {UI[entry.data.lang].languageName}
+                  </span>
+                ) : (
+                  <a
+                    class="text-brand-700 underline decoration-brand-200 underline-offset-[3px] hover:decoration-brand-500"
+                    href={`/apps/${entry.id}/`}
+                    lang={UI[entry.data.lang].htmlLang}
+                    hreflang={UI[entry.data.lang].htmlLang}
+                  >
+                    {UI[entry.data.lang].languageName}
+                  </a>
+                )}
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
 
       <h1 class="mt-10 page-title">{doc.data.title}</h1>
       <p class="mt-3 text-sm text-slate-500">

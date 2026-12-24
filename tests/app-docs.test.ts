@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import {
   APP_DOC_LANGS,
   checkAppDocSet,
+  docLangs,
   type AppDocMeta,
 } from "../src/lib/appDocs/check.ts";
 import { readOperator } from "../src/lib/appDocs/operator.ts";
@@ -23,6 +24,15 @@ function fullSet(): AppDocMeta[] {
 
 test("10言語が揃い、日付と節が日本語と合えば問題は無い", () => {
   assert.deepEqual(checkAppDocSet("privacy", fullSet()), []);
+});
+
+test("日本語だけのアプリは、日本語の版だけで揃う", () => {
+  const ja = fullSet().filter((doc) => doc.lang === "ja");
+  assert.deepEqual(checkAppDocSet("janryokugym/privacy", ja), []);
+  assert.deepEqual(checkAppDocSet("janryokugym/privacy", []), [
+    "janryokugym/privacy: ja の版がありません",
+  ]);
+  assert.deepEqual(docLangs("gohoubistamp/privacy"), APP_DOC_LANGS);
 });
 
 test("言語が1つ欠けると、欠けた言語を示す", () => {
