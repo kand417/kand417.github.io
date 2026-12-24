@@ -2,8 +2,8 @@
 title: Habit Stamps Support
 description: Häufige Fragen zu Habit Stamps und wie Sie uns kontaktieren.
 lang: de
-updated: 2026-12-11
-sourceUpdated: 2026-12-11
+updated: 2026-12-24
+sourceUpdated: 2026-12-24
 ---
 
 <span id="restore"></span>
@@ -30,7 +30,7 @@ Das Widget zeigt, was Sie in der App erfassen. Wenn Sie einen Tag erfassen oder 
 
 ## Wie übertrage ich meine Einträge auf ein neues iPhone?
 
-Ihre Einträge, Ihr Ziel und Ihre Belohnungseinstellungen werden auf Ihrem iPhone gespeichert. Sie werden nicht auf Servern des Entwicklers gespeichert. Wenn „Mit iCloud synchronisieren“ in den Einstellungen der App eingeschaltet ist (das ist von Anfang an der Fall), werden sie auch in Ihrer eigenen iCloud gespeichert und bleiben auf iPhones und iPads mit demselben Apple Account gleich. Melden Sie sich auf dem neuen iPhone mit demselben Apple Account bei iCloud an und öffnen Sie die App. Dann kommen die Einträge, die mit iCloud synchronisiert wurden. Wenn es mehrere getrennte Gruppen von Einträgen gibt, wählen Sie aus, welche Sie verwenden. Sie können das neue iPhone auch aus einem iCloud-Backup oder einem Backup auf dem Computer wiederherstellen oder den Schnellstart verwenden (Ihre Einträge werden mit übertragen, wenn Sie die App vor dem Backup oder der Übertragung auf dem alten iPhone auf die neueste Version aktualisiert und einmal geöffnet haben). Wenn Sie die App löschen, werden die Einträge auf Ihrem iPhone gelöscht, und der Entwickler kann sie nicht wiederherstellen. Mit iCloud synchronisierte Einträge bleiben dort und kommen zurück, wenn Sie die App erneut installieren und öffnen. Wenn Sie Habit Stamps Premium bereits gekauft haben, tippen Sie auf dem neuen iPhone auf „Käufe wiederherstellen“, um es zu nutzen.
+Ihre Einträge, Ihr Ziel und Ihre Belohnungseinstellungen werden auf Ihrem iPhone gespeichert. Sie werden nicht auf Servern des Entwicklers gespeichert. Wenn Sie „Mit iCloud synchronisieren“ in den Einstellungen der App einschalten (anfangs ist es ausgeschaltet), werden sie auch in Ihrer eigenen iCloud gespeichert und bleiben auf iPhones und iPads mit demselben Apple Account gleich. Melden Sie sich auf dem neuen iPhone mit demselben Apple Account bei iCloud an und öffnen Sie die App. Wenn in iCloud Einträge vorhanden sind, fragt die App beim ersten Öffnen, ob Sie sie verwenden möchten. Wählen Sie „Verwenden“, dann kommen die Einträge an und die Synchronisierung wird eingeschaltet. Wenn diese Frage nicht erscheint, schalten Sie „Mit iCloud synchronisieren“ in den Einstellungen der App ein. Wenn es mehrere getrennte Gruppen von Einträgen gibt, wählen Sie aus, welche Sie verwenden. Sie können das neue iPhone auch aus einem iCloud-Backup oder einem Backup auf dem Computer wiederherstellen oder den Schnellstart verwenden (Ihre Einträge werden mit übertragen, wenn Sie die App vor dem Backup oder der Übertragung auf dem alten iPhone auf die neueste Version aktualisiert und einmal geöffnet haben). Wenn Sie die App löschen, werden die Einträge auf Ihrem iPhone gelöscht, und der Entwickler kann sie nicht wiederherstellen. Mit iCloud synchronisierte Einträge bleiben dort. Um sie zurückzuholen, installieren und öffnen Sie die App erneut und wählen Sie „Verwenden“. Wenn Sie Habit Stamps Premium bereits gekauft haben, können Sie es auf einem neuen iPhone nutzen, das mit dem beim Kauf verwendeten Apple Account angemeldet ist. Falls es nicht verfügbar ist, tippen Sie auf „Käufe wiederherstellen“.
 
 <span id="contact"></span>
 

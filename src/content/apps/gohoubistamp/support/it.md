@@ -2,8 +2,8 @@
 title: Assistenza Habit Stamps
 description: Domande frequenti su Habit Stamps e come contattarci.
 lang: it
-updated: 2026-12-11
-sourceUpdated: 2026-12-11
+updated: 2026-12-24
+sourceUpdated: 2026-12-24
 ---
 
 <span id="restore"></span>
@@ -18,7 +18,7 @@ Nell’app, apra Impostazioni e tocchi « Ripristina acquisti ». Deve aver effe
 
 1. Nelle Impostazioni dell’app, in « Notifiche », controlli che « Promemoria giornaliero » sia attivo e che l’orario sia corretto.
 2. Nell’app Impostazioni dell’iPhone, vada in Notifiche → Habit Stamps e controlli che le notifiche siano consentite. I promemoria potrebbero non comparire mentre è attiva una full immersion.
-3. I promemoria vengono programmati sul suo iPhone. Se non apre l’app per almeno 30 giorni, i promemoria potrebbero interrompersi. Aprendo l’app vengono programmati di nuovo.
+3. I promemoria vengono programmati sul Suo iPhone. Se non apre l’app per almeno 30 giorni, i promemoria potrebbero interrompersi. Quando apre l’app, i promemoria vengono programmati di nuovo.
 
 <span id="widget"></span>
 
@@ -30,7 +30,7 @@ Il widget mostra ciò che registra nell’app. Quando registra una giornata o ca
 
 ## Come trasferisco le mie registrazioni su un nuovo iPhone?
 
-Le registrazioni, l’obiettivo e le impostazioni delle ricompense sono salvati sul suo iPhone. Non sono salvati sui server dello sviluppatore. Quando « Sincronizza con iCloud » è attivo nelle impostazioni dell’app (lo è fin dall’inizio), sono salvati anche nel suo iCloud e restano uguali sugli iPhone e iPad con lo stesso Apple Account. Sul nuovo iPhone, acceda a iCloud con lo stesso Apple Account e apra l’app. Arriveranno le registrazioni sincronizzate con iCloud. Se ci sono più gruppi di registrazioni separati, sceglierà quale usare. Può anche ripristinare il nuovo iPhone da un backup di iCloud o del computer, oppure usare Inizia subito (se prima del backup o del trasferimento ha aggiornato l’app all’ultima versione sul vecchio iPhone e l’ha aperta una volta, vengono trasferite anche le registrazioni). Se elimina l’app, le registrazioni sul suo iPhone vengono eliminate e lo sviluppatore non può recuperarle. Le registrazioni sincronizzate con iCloud restano lì e tornano quando reinstalla e apre l’app. Se ha già acquistato Habit Stamps Premium, per usarlo sul nuovo iPhone tocchi « Ripristina acquisti ».
+Le registrazioni, l’obiettivo e le impostazioni delle ricompense sono salvati sul Suo iPhone. Non sono salvati sui server dello sviluppatore. Se attiva « Sincronizza con iCloud » nelle impostazioni dell’app (all’inizio è disattivato), sono salvati anche nel Suo iCloud e restano uguali sugli iPhone e iPad con lo stesso Apple Account. Sul nuovo iPhone, acceda a iCloud con lo stesso Apple Account e apra l’app. Se in iCloud ci sono registrazioni, alla prima apertura l’app Le chiede se vuole usarle. Scelga « Usa »: le registrazioni arrivano e la sincronizzazione si attiva. Se questa domanda non compare, attivi « Sincronizza con iCloud » nelle impostazioni dell’app. Se ci sono più gruppi di registrazioni separati, sceglierà quale usare. Può anche ripristinare il nuovo iPhone da un backup di iCloud o del computer, oppure usare Inizia subito (se prima del backup o del trasferimento ha aggiornato l’app all’ultima versione sul vecchio iPhone e l’ha aperta una volta, vengono trasferite anche le registrazioni). Se elimina l’app, le registrazioni sul Suo iPhone vengono eliminate e lo sviluppatore non può recuperarle. Le registrazioni sincronizzate con iCloud restano lì. Per riaverle, reinstalli e apra l’app e scelga « Usa ». Se ha già acquistato Habit Stamps Premium, può usarlo su un nuovo iPhone con lo stesso Apple Account usato per l’acquisto. Se non è disponibile, tocchi « Ripristina acquisti ».
 
 <span id="contact"></span>
 
