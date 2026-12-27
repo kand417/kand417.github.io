@@ -6,7 +6,7 @@ export const SITE: Site = {
   // スパム対策として、完成したアドレスは HTML に書かず、ブラウザで組み立てて表示する
   EMAIL: { USER: "contact", DOMAIN: "kand417.com" },
   NUM_POSTS_ON_HOMEPAGE: 5,
-  NUM_PROJECTS_ON_HOMEPAGE: 3,
+  NUM_PROJECTS_ON_HOMEPAGE: 10,
 };
 
 export const HOME: Metadata = {
