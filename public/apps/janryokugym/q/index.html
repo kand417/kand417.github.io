@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>この手、何を切る？｜雀力ジム</title>
+<meta name="description" content="シェアされた麻雀の「何切る」を、アプリなしで、その場で解けるページ。どの牌を切っても「なぜ」が返ります。">
+<link rel="canonical" href="https://kand417.com/apps/janryokugym/q/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="雀力ジム">
+<meta property="og:title" content="この手、何を切る？｜雀力ジム">
+<meta property="og:description" content="アプリなしで、その場で解けます。どの牌を切っても「なぜ」が返ります。">
+<meta property="og:url" content="https://kand417.com/apps/janryokugym/q/">
+<meta property="og:image" content="https://kand417.com/apps/janryokugym/q/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2E8DE8">
+<meta name="apple-itunes-app" content="app-id=6851520644">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="line-seed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<main>
+  <div id="quiz">
+    <header><h1><span>この手、</span><span>何を切る？</span></h1><p id="ask"></p></header>
+    <section class="felt" aria-label="卓" id="table"></section>
+    <section class="dock" id="dock" aria-label="手牌">
+      <div class="facts" id="facts"></div>
+      <div class="hand" id="hand" role="radiogroup" aria-label="切る牌を選ぶ"></div>
+      <button type="button" class="bt m" id="cut" disabled></button>
+      <p class="tip" id="tip"></p>
+    </section>
+    <section class="paper" id="answer" aria-live="polite" hidden></section>
+  </div>
+  <div class="paper lost-page" id="lost" hidden>
+    <h2>この問題は開けません</h2>
+    <p>リンクの途中が切れているか、書き換わっています。投稿のリンクを、もう一度開いてみてください。</p>
+    <a class="bt m" href="#">見本の問題を解く</a>
+  </div>
+  <noscript><p class="paper">このページは、JavaScript を使って判定します。設定で有効にすると解けます。</p></noscript>
+  <footer>
+    <img src="icon.png" alt="" width="44" height="44">
+    <p><b>雀力ジム</b>毎日数分の、麻雀「何切る」トレーニング</p>
+    <p class="links"><a href="/projects/janryokugym/">アプリの紹介</a><a href="/apps/janryokugym/support/ja/">サポート</a><a href="/apps/janryokugym/privacy/ja/">プライバシー</a></p>
+    <p class="sm">問題の中身はリンクに入っていて、サーバーには送りません。Cookie もアクセス解析も使っていません。</p>
+  </footer>
+</main>
+<script src="q.js"></script>
+</body>
+</html>
